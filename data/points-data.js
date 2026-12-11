@@ -53,20 +53,28 @@ window.POINT_DETAILS = {
       'En el ángulo ungueal radial del pulgar, aproximadamente a 0,1 cun (1 mm) de la esquina de la uña.',
     functions: [
       {
-        title: 'Naturaleza Jing-Pozo · extremo distal donde cambia la polaridad',
-        text: 'Como punto Jing-Pozo (井), aquí el qi del canal del Pulmón es más superficial, estrecho y dinámico — justo donde el Yin del Pulmón gira hacia el Yang del Intestino Grueso. Según la lógica clásica de los Jing-Pozo («tratar arriba pinchando abajo/distal»), estimular o sangrar el extremo más periférico del meridiano ejerce una tracción inmediata que drena el exceso atrapado en el extremo superior del canal y desbloquea los orificios.'
+        title: 'Naturaleza Jing-Pozo · extremo distal y reanimación de emergencia',
+        text: 'Como punto Jing-Pozo (井), aquí el qi del canal del Pulmón es más superficial, estrecho y dinámico — justo donde el Yin del Pulmón gira hacia el Yang del Intestino Grueso. El Língshū indica: «Para enfermedades en las vísceras, trate con puntos jing-pozo». Por la lógica de tratar arriba desde el extremo distal, sangrar P-11 con aguja de tres filos drena el calor visceral, draga el qi y la sangre estancados en canales y vasos, resuelve la constricción y abre los orificios: resucitación tras desmayo/síncope, golpe de calor, inflamaciones agudas con dolor repentino y severo, convulsiones febriles, fiebre alta con delirio e irregularidades agudas de cualquiera de las vísceras.'
       },
       {
         title: 'Trayecto hacia la garganta · punto distal maestro del Calor agudo',
-        text: 'El canal principal del Pulmón asciende desde los pulmones directamente por la tráquea y la garganta antes de emerger al tórax. Cuando el Viento-Calor externo o el Calor del Pulmón y Estómago se concentran con violencia en la garganta (dolor agudo, hinchazón marcada, amigdalitis supurativa, dificultad para tragar), sangrar P-11 abre una válvula de descarga en la punta del canal que vacía el Calor y descongestiona la faringe con rapidez.'
+        text: 'El canal principal del Pulmón asciende desde los pulmones directamente por la tráquea y la garganta antes de emerger al tórax. Cuando el Viento-Calor externo o el Calor del Pulmón y Estómago se concentran con violencia en la faringe (dolor agudo, hinchazón marcada, amigdalitis supurativa, dificultad para tragar), sangrar P-11 abre una válvula de descarga en la punta del canal que vacía el Calor y descongestiona la garganta con rapidez.'
       },
       {
-        title: 'Reanimación, fiebre alta y el plano del Shen (Punto Fantasma)',
-        text: 'El Clásico de las Dificultades señala que los puntos Jing-Pozo tratan la «plenitud debajo del Corazón» (opresión epigástrica-torácica) y los cuadros súbitos de cierre de orificios por exceso: síncope, golpe de calor, convulsiones febriles y fiebre alta con delirio. Bajo su nombre alternativo Guǐ-xìn (uno de los Trece Puntos Fantasma de Sūn Sī-miǎo), drena el Calor-Flema que asciende a perturbar el Shen en la agitación maníaca aguda.'
+        title: 'Hipertensión por Madera hiperactiva (Madera en canal Metal)',
+        text: 'En los Cinco Movimientos, el Metal controla y modera a la Madera. Como punto Madera dentro de un canal de Metal, P-11 frena y hace descender la Madera hiperactiva que asciende sin control, por lo que resulta eficaz para reducir la presión arterial alta asociada a ascenso de Yang o Fuego de Hígado.'
+      },
+      {
+        title: 'Secuelas de ACV · colaterales y qi a contracorriente',
+        text: 'Al ubicarse en el extremo terminal donde los colaterales del canal son más superficiales, el sangrado de P-11 desbloquea los vasos colaterales y vigoriza la circulación sanguínea del miembro superior: es muy efectivo para el entumecimiento del brazo tras un accidente cerebrovascular y para corregir el qi a contracorriente.'
+      },
+      {
+        title: 'Plenitud debajo del Corazón y Punto Fantasma (trastornos del Shen)',
+        text: 'El Clásico de las Dificultades afirma que los puntos pozo tratan «plenitud debajo del Corazón» (ápice del epigastrio y región torácica), especialmente plenitud del Corazón con sudoración. Bajo su nombre alternativo Guǐ-xìn («Fe Fantasma»), integra los Trece Puntos Fantasma de Sūn Sī-miǎo: drena el Calor-Flema que perturba el Shen en manía, agitación del Corazón y epilepsia.'
       },
       {
         title: 'Diferencial en el canal · P-11 vs. P-10',
-        text: 'Aunque ambos aclaran el Calor en la garganta, P-11 es un punto de exceso agudo y urgencia (amigdalitis explosiva, fiebre alta, mejor mediante micro-sangrado), mientras que P-10 (Ying-Manantial) se prefiere cuando el Calor afecta la voz (afonía/ronquera), cursa con tos seca o con sangre, o responde a Calor por deficiencia de Yin donde el sangrado debilitaría al paciente.'
+        text: 'Aunque ambos aclaran el Calor en la garganta, P-11 es el punto de exceso agudo y urgencia (amigdalitis explosiva, fiebre alta, cierre de orificios, preferentemente por micro-sangrado), mientras que P-10 (Ying-Manantial) se elige cuando el Calor compromete la voz (afonía/ronquera), cursa con tos seca o con sangre, o responde a Calor por deficiencia de Yin donde sangrar debilitaría al paciente.'
       }
     ]
   },
@@ -118,19 +126,31 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Ying-Manantial · aclara Calor por exceso y por deficiencia de Yin',
-        text: 'El Clásico de las Dificultades establece que los puntos Ying-Manantial «tratan el calor en el cuerpo». P-10 es el gran refrigerante del canal del Pulmón: a diferencia de P-11 (que solo drena exceso violento), P-10 actúa tanto en Calor-plenitud (Viento-Calor o Fuego pulmonar con garganta inflamada y tos) como en Calor por deficiencia de Yin (calor en las palmas, fiebre vespertina, boca seca, tos seca o hemoptisis), refrescando el canal sin agotar en exceso los líquidos.'
+        text: 'El Clásico de las Dificultades establece que los puntos Ying-Manantial «tratan el calor en el cuerpo». P-10 es el gran refrigerante del canal del Pulmón: elimina el Calor-Fuego por exceso y el calor pulmonar causado por Viento externo que ataca al Pulmón y al Wei Qi, y a diferencia de P-11 también refresca el Calor por deficiencia de Yin (calor en las palmas, fiebre vespertina, sequedad bucal, tos seca o hemoptisis) sin agotar los líquidos.'
       },
       {
-        title: 'Garganta y voz · acción específica sobre la fonación',
-        text: 'El Pulmón aporta el impulso aéreo de la voz y su meridiano recorre directamente la laringe y la faringe. Cuando el Calor o la Sequedad consumen los líquidos pulmonares y resecan las cuerdas vocales, aparecen ronquera, pérdida súbita de la voz (afonía) y ardor faríngeo. P-10 enfría y alivia la vía respiratoria alta, devolviendo claridad a la voz.'
+        title: 'Garganta, voz y vía respiratoria alta',
+        text: 'El Pulmón aporta el impulso aéreo de la voz y su canal recorre directamente la laringe y la faringe. Cuando el Calor o la Sequedad queman los líquidos pulmonares, aparecen hinchazón y dolor agudo de garganta, amigdalitis aguda, ronquera o pérdida de voz (afonía) — en dolor de garganta por calor patógeno se potencia combinándolo con SJ-2 (Yè-mén). Actúa sobre toda la vía respiratoria: resfriado común, bronquitis, neumonía, asma, jadeo y tos con sangre.'
       },
       {
-        title: 'Trayecto interno · por qué influye en Estómago, tórax y lactancia',
-        text: 'Una acción que suele sorprender es su utilidad en calor de Estómago, opresión del pecho, dolor abdominal o absceso mamario. El mecanismo está en el recorrido interno del canal: el meridiano del Pulmón nace en el Jiao Medio (Estómago), asciende por el cardias y el diafragma y atraviesa el tórax antes de salir al brazo. Al aclarar el Calor en este eje, P-10 calma el Calor que asciende desde el Estómago hacia el pecho y el Pulmón.'
+        title: 'Punto Fuego · resonancia con el Corazón y el tórax',
+        text: 'En los Cinco Movimientos, el Fuego corresponde al Corazón y el Pulmón rodea y sostiene al Corazón mediante el Zong Qi en el pecho. Como punto Fuego del canal del Pulmón, P-10 despeja el Calor que asciende a agitar el tórax y fortalece la armonía Pulmón–Corazón, siendo útil en opresión y dolor torácico, agitación emocional o miedo/tristeza ligados al calor en el pecho.'
+      },
+      {
+        title: 'Fiebre y sudoración espontánea (control de los poros)',
+        text: 'El Pulmón gobierna el Wei Qi y la apertura/cierre de los poros: al aclarar el Calor que fuerza la salida de los líquidos, P-10 reduce la fiebre y controla la sudoración espontánea. La combinación clásica P-10 + R-7 (Fù-liū) potencia el control del sudor; en aplicación clínica como punto único para sudoración espontánea se emplea punción perpendicular a 0,8 cun (izquierdo en hombres, derecho en mujeres, 20–30 min).'
+      },
+      {
+        title: 'Trayecto interno · por qué influye en Estómago, abdomen y mama',
+        text: 'El canal interno del Pulmón nace en el Jiao Medio (Estómago), asciende a través del cardias y el diafragma y cruza el pecho antes de salir al brazo. Esto explica por qué un punto de la eminencia tenar rectifica el qi digestivo y trata calor o desarmonía del Estómago, movimientos intestinales irregulares, dolor abdominal, opresión torácica y mastitis o absceso mamario con fiebre.'
+      },
+      {
+        title: 'Sangrado de colaterales · usos clínicos clásicos',
+        text: 'La eminencia tenar posee una red densa de vénulas superficiales del canal del Pulmón. Sangrar P-10 (o las venas finas que protruyen cerca del punto) libera estasis sanguínea y calor atrapado en el tórax y el Jiao Medio: resulta eficaz en mastitis con fiebre, hematomas y dolor en tórax y costillas (lado afectado en cuadros leves, bilateral en graves), distensión lumbar con dolor torácico y cólera en climas cálidos.'
       },
       {
         title: 'Diferencial en el canal · P-10 vs. P-11 y P-5',
-        text: 'Frente a P-11 (sangrado para amigdalitis aguda severa y reanimación), P-10 se punza en problemas de garganta con afonía, tos seca o calor por deficiencia de Yin. Frente a P-5 (He-Mar Agua, que drena sobre todo Flema-Calor densa y húmeda en el pecho), P-10 es más específico cuando el Calor es más seco, ardiente o alto (faringe, voz, sangre en el esputo, calor palmar).'
+        text: 'Frente a P-11 (sangrado para amigdalitis explosiva y reanimación), P-10 se punza en garganta con afonía, tos seca o Calor por deficiencia de Yin. Frente a P-5 (He-Mar Agua, que drena sobre todo Flema-Calor densa y húmeda en el pecho), P-10 es más específico cuando el Calor es más seco, ardiente o alto (faringe, voz, sangre en el esputo, calor palmar).'
       }
     ]
   },
@@ -182,19 +202,27 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Yuan-Fuente + Shu-Arroyo + Tierra (Madre) · el gran tonificante',
-        text: 'P-9 concentra tres jerarquías que explican por qué es el punto tonificante más potente del canal en el brazo. Como Yuan-Fuente, accede al qi original (Yuan Qi) para nutrir al órgano Zang en profundidad; como punto Tierra (Madre del Metal), aplica la regla clásica «en deficiencia, tonificar a la Madre», apoyando al Bazo/Estómago para que generen y eleven qi hacia el Pulmón. Por ello reconstruye tanto el qi (voz débil, disnea al esfuerzo, fatiga) como el yin del Pulmón (tos seca crónica, garganta seca).'
+        text: 'P-9 concentra tres jerarquías que explican su potencia tonificante: como Yuan-Fuente accede al qi original (Yuan Qi) para nutrir al órgano Zang; como Shu-Arroyo y punto Tierra (Madre del Metal), aplica el principio «en deficiencia, tonificar a la Madre» (Tierra genera Metal). Al regular la función gastrointestinal del Bazo y Estómago, suplementa la Tierra para generar Metal — clave en deficiencia de qi y yin del Pulmón (voz débil, disnea, tos seca crónica, pleuresía, debilidad cardíaca) y en mala digestión por deficiencia de Bazo-Estómago.'
       },
       {
-        title: 'Transforma la Flema desde su raíz (eje Bazo–Pulmón)',
-        text: 'En MTC, «el Bazo es la fuente de la Flema y el Pulmón el recipiente donde se almacena». Al ser el punto Tierra del canal del Pulmón, P-9 no solo hace descender el qi pulmonar para calmar tos crónica y asma, sino que fortalece el eje Tierra–Metal para transformar la Flema húmeda desde su origen digestivo — clave en bronquitis o asma crónicos sobre un terreno de deficiencia.'
+        title: 'Detiene la tos y transforma la Flema desde su raíz (Bazo → Pulmón)',
+        text: 'En MTC, «el Bazo es la fuente de la Flema y el Pulmón el recipiente donde se almacena». Al unir el descenso del qi pulmonar con la tonificación de la Tierra, P-9 difunde el Pulmón, dirige el flujo inverso hacia abajo, calma espasmos bronquiales y transforma la flema desde su origen digestivo: muy efectivo en bronquitis crónica geriátrica, asma por deficiencia y opresión torácica con flema mal expectorada.'
       },
       {
-        title: 'Reunión de los Vasos (Huì) · el eje Pulmón–Zong Qi–Corazón',
-        text: 'El Clásico de las Dificultades afirma que «los vasos se reúnen en Tàiyuān». Fisiológicamente, el Pulmón gobierna el Zong Qi (qi pectoral de reunión), que atraviesa el Corazón para impulsar la sangre por los Cien Vasos (Bǎi Mài); además, P-9 se sitúa justo sobre la arteria radial donde se toma el pulso global (Cùnkǒu). Cuando la deficiencia de qi pulmonar impide mover la sangre, aparecen pulso débil, irregular o ausente, palpitaciones y opresión torácica: P-9 armoniza el impulso del qi sobre la circulación.'
+        title: 'Resfriado común y síntomas exteriores (Humedad-Tierra)',
+        text: 'Los puntos Shu-Arroyo tratan la pesadez corporal y el dolor articular (Clásico de las Dificultades), y como punto Yuan/Tierra P-9 resulta muy eficaz en el resfriado común acompañado de pesadez del cuerpo por Humedad y dolores articulares. Combinar con IG-20 (Yíngxiāng) cuando predomina la congestión nasal.'
       },
       {
-        title: 'Diferencial en el canal · P-9 vs. P-5 y V-13',
-        text: 'P-9 es la elección central cuando la tos, el asma o la flema tienen base de deficiencia crónica, mientras que P-5 (Hijo) drena cuadros agudos de exceso y Flema-Calor. Emparejado con V-13 (Shu dorsal, combinación Yuan + Shu), constituye el eje clásico más sólido para tonificar un Pulmón debilitado.'
+        title: 'Armoniza el Estómago · trayecto interno y relación Tierra',
+        text: 'Porque el canal del Pulmón nace en el Jiao Medio (Estómago) y P-9 es su punto Tierra, armoniza el qi gástrico cuando se rebela hacia arriba provocando eructos e hipo, y alivia síntomas de calor ascendiendo por el eje del Estómago: dolor de muelas, obstrucción visual superficial, ojos enrojecidos y dolor torácico.'
+      },
+      {
+        title: 'Reunión de los Vasos (Huì) · Zong Qi, pulso y trastornos vasculares',
+        text: '«Los vasos se reúnen en Tàiyuān». El Pulmón gobierna el Zong Qi (qi pectoral de reunión), que impulsa al Corazón y la circulación sanguínea a través de los Cien Vasos (Bǎi Mài); además, P-9 coincide con la arteria radial donde se evalúa el pulso global (Cùnkǒu). Cuando el Zong Qi es deficiente y la sangre se estanca en pecho y Corazón, aparecen opresión, agitación, dolor cardíaco con pulso entrecortado y, en casos graves, delirio maníaco. Punto esencial en alteraciones del pulso (pulso oculto o ausente), palpitaciones, taquicardia, latidos prematuros, angitis trombótica (trombosis dolorosa del gastrocnemio), trombosis cerebral, regulación de la presión arterial y hemorragias (hemorragia cerebral y hemoptisis).'
+      },
+      {
+        title: 'Combinaciones clásicas y diferencial · P-9 vs. P-5 y V-13',
+        text: 'Por la función del Pulmón como Fuente Superior del Agua y su eje con el pecho: P-9 + Pc-5 trata el «qi de la fosa de la ciruela» (sensación de nudo en la garganta); con B-9 y E-36 trata retención urinaria; y con B-6 incontinencia urinaria. Dentro del canal, P-9 (Madre) es el pilar en deficiencia crónica (especialmente junto a V-13, pareja Yuan + Shu), mientras que P-5 (Hijo) drena cuadros agudos de exceso y Flema-Calor.'
       }
     ]
   },
@@ -245,20 +273,20 @@ window.POINT_DETAILS = {
       'A 1 cun proximal a P-9, en el lado radial de la arteria radial.',
     functions: [
       {
-        title: 'Jing-Río + Metal en canal Metal (punto Ben-Raíz)',
-        text: 'P-8 es el punto Metal dentro de un canal de Metal (punto horario o raíz), lo que le confiere la resonancia más pura con la función esencial del Pulmón: claridad, purificación y descenso. Como punto Jing-Río (经), el qi discurre aquí amplio y profundo como un río encauzado; los clásicos indican los Jing-Río precisamente para «tos y disnea con escalofríos y fiebre» (Nànjīng) y para «enfermedades que alteran la voz y los sonidos» (Língshū).'
+        title: 'Jing-Río + verdadero punto Metal (Ben-Raíz)',
+        text: 'P-8 es el punto Metal dentro de un canal de Metal (punto horario o raíz), lo que le confiere la resonancia más pura con la función esencial del Pulmón: claridad, purificación y descenso. Como punto Jing-Río (经), el qi discurre aquí amplio y profundo como un río encauzado; según el Nànjīng, los Jing-Río tratan específicamente «tos y jadeo con escalofríos o fiebre», acción que P-8 ejerce con gran fuerza.'
       },
       {
-        title: 'Restaura el descenso del qi pulmonar · cuadros externos e internos',
-        text: 'Cuando un patógeno externo (Viento-Frío o Viento-Calor) o una obstrucción interna invierten el descenso fisiológico del Pulmón, el qi sube a contracorriente provocando tos paroxística, jadeo, opresión de pecho o fiebre sin sudoración. P-8 restablece el descenso ordenado del qi del Pulmón tanto en síndromes exteriores agudos como en tos rebelde persistente.'
+        title: 'Patógenos externos, fiebre respiratoria y fiebres oscilantes',
+        text: 'Cuando un patógeno externo (especialmente Viento-Frío o Viento-Calor en resfriado común) invierte el descenso del Pulmón, el qi asciende provocando fiebre respiratoria, tos y jadeo. P-8 restablece el descenso ordenado tanto en adultos como en bronquitis pediátrica aguda, y también se indica en fiebres con grandes oscilaciones diurnas (tipo malaria).'
       },
       {
-        title: 'Voz, garganta y razón de la contraindicación de moxa',
-        text: 'Al unir la afinidad clásica de los Jing-Río por los cambios de sonido con el paso del meridiano por la laringe, P-8 trata la pérdida súbita de la voz, el dolor de garganta y la tos que corta el aliento. Su localización muy superficial pegada a la arteria radial —sumada a su naturaleza Metal pura— explica por qué los clásicos prohíben la moxibustión aquí: el calor directo dañaría el yin pulmonar y el vaso.'
+        title: 'Tos a contracorriente, voz y contraindicación clásica de moxa',
+        text: 'El Língshū indica: «Para enfermedades con cambios en los sonidos, trate con puntos jing-río». Al unir esa regla con el paso del canal por la laringe, P-8 es sobresaliente cuando el paciente tose sin poder recuperar el aliento (tos a contracorriente) y en tos con mutismo o pérdida súbita de la voz, donde detiene la tos y restaura el habla. Su localización superficial junto a la arteria radial —sumada a su naturaleza Metal pura— explica por qué los textos clásicos prohíben la moxibustión aquí (el calor dañaría el yin pulmonar y el vaso).'
       },
       {
         title: 'Diferencial en el canal · P-8 vs. P-7, P-9 y P-5',
-        text: 'P-8 es el regulador neutro y puro del descenso del qi pulmonar: no posee la proyección exterior y cefálica de P-7 (Luo), no tonifica la deficiencia como P-9 (Yuan/Madre) ni drena Flema-Calor húmeda como P-5 (He-Mar/Agua). Se elige cuando el núcleo del cuadro es el qi rebelde puro del Pulmón (tos, sibilancias, alteración vocal, escalofríos con fiebre).'
+        text: 'P-8 es el regulador neutro y puro del descenso del qi pulmonar: no tiene la proyección exterior y cefálica de P-7 (Luo), no tonifica la deficiencia como P-9 (Yuan/Madre) ni drena Flema-Calor húmeda como P-5 (He-Mar/Agua). Se elige cuando el núcleo del cuadro es el qi rebelde puro del Pulmón (tos, sibilancias, alteración vocal y fiebre con escalofríos).'
       }
     ]
   },
@@ -309,20 +337,28 @@ window.POINT_DETAILS = {
       'En el pliegue cubital del codo, en la depresión radial al tendón del bíceps braquial.',
     functions: [
       {
-        title: 'He-Mar + Agua (Punto Hijo) · drenar el exceso y enfriar el Pulmón',
-        text: 'Como punto He-Mar (合), el qi del canal se profundiza aquí como un río que desemboca en un pantano hacia el interior del órgano; como punto Agua (Hijo del Metal), aplica el principio clásico «en exceso, drenar al Hijo». Por eso P-5 es el punto principal del meridiano para eliminar Calor y Flema-Calor por exceso en el Pulmón (tos productiva espesa, asma aguda, fiebre, plenitud torácica, Fuego de Hígado invadiendo el Pulmón) y, por su naturaleza Agua, también refresca y humedece el Calor por deficiencia de yin.'
+        title: 'He-Mar + Agua (Punto Hijo) · rectifica el qi rebelde y drena el exceso',
+        text: 'Como punto He-Mar (合), el qi del canal se profundiza aquí como un río que desemboca en un pantano hacia el interior del órgano y rectifica con fuerza el qi rebelde (tos y sibilancias — con resultados sobresalientes cuando la sensación deqi llega hasta la palma). Como punto Agua (Hijo del Metal), aplica «en exceso, drenar al Hijo»: elimina todo patrón de Calor-plenitud pulmonar (por tabaco, alimentos grasos/picantes/alcohol, flema-humedad transformada en flema-calor, fuego del hígado o viento-frío/calor que se transforman), tratando tos con flema espesa, agitación, plenitud torácica, asma, neumonía, amigdalitis, dolor de garganta, epistaxis, dolor de muelas y urticaria. Gracias a su naturaleza Agua, también refresca el Calor por deficiencia de yin pulmonar y renal (fiebre intermitente, sequedad bucal y lingual).'
       },
       {
-        title: 'He-Mar y trayecto interno · por qué trata vómitos y diarrea aguda',
-        text: 'El Clásico de las Dificultades afirma que los puntos He-Mar tratan «qi rebelde y diarrea». En P-5 el porqué nace del trayecto interno del meridiano: el canal del Pulmón se origina en el Jiao Medio (Estómago) y desciende a conectarse con el Intestino Grueso antes de subir al pecho. Cuando el Calor o la turbidez bloquean ese eje (gastritis aguda, vómitos, diarrea intensa tipo cólera, distensión abdominal), P-5 —a menudo sangrado junto a V-40— desciende el qi rebelde y drena el Calor.'
+        title: 'Eje Metal–Agua y «Fuente Superior del Agua» · Pulmón, Riñón y micción',
+        text: 'Como punto Agua de un canal Metal, trata simultáneamente el Pulmón (purificación y descenso) y el Riñón (recepción del qi): sobresaliente en opresión torácica con sabor amargo, disnea, sibilancias y fiebre acompañando cuadros pulmonares, bronquiales o cardíacos. Además, al ser el Pulmón la Fuente Superior del Agua (Shàngyuán zhī Shuǐ), P-5 hace descender los líquidos estancados hacia el Riñón y la Vejiga; emparejado con R-7 (punto Metal de canal Agua, generación mutua Metal–Agua) fortalece ambos órganos y trata edema, incontinencia urinaria, micción frecuente y retención urinaria con lumbalgia.'
       },
       {
-        title: '«Fuente Superior del Agua» · por qué regula edema y micción',
-        text: 'En fisiología MTC, el Pulmón es la Fuente Superior del Agua (Shàngyuán zhī Shuǐ): difunde los líquidos puros y hace descender los fluidos hacia el Riñón y la Vejiga. Si el Calor o el estancamiento pulmonar impiden este descenso, el agua se estanca arriba (edema) o altera el control inferior (enuresis, micción frecuente o retención urinaria). Al ser el punto Agua del Pulmón, P-5 desbloquea ese descenso hídrico y armoniza el eje Metal–Agua junto a puntos de Riñón como R-7.'
+        title: 'He-Mar y trayecto interno · gastritis aguda, cólera y psiquismo',
+        text: 'El Clásico de las Dificultades indica que los puntos He-Mar tratan «qi rebelde y diarrea». En P-5 el mecanismo reside en el recorrido interno del meridiano, que nace en el Estómago y desciende a conectarse con el Intestino Grueso antes de subir al pecho: por ello es sumamente eficaz en gastritis aguda con vómitos, diarrea y dolor abdominal, y clásicamente se sangra junto a V-40 en cuadros de cólera. El sangrado también drena el Calor-Flema que perturba el Shen en enfermedades mentales maníacas y ayuda a reducir la presión arterial.'
       },
       {
-        title: 'Acción tendinosa local y diferencial · P-5 vs. P-9 y P-10',
-        text: 'Al situarse en el pliegue del codo junto al tendón del bíceps braquial, P-5 relaja los tendones y despeja la obstrucción del canal en codo, antebrazo y hombro. Dentro del canal es la contraparte directa de P-9: mientras P-9 (Madre) tonifica la deficiencia crónica, P-5 (Hijo) drena el exceso y la Flema-Calor; frente a P-10 (Calor más seco y alto en garganta/voz), P-5 domina el Calor húmedo y profundo del tórax.'
+        title: 'Sangrado clásico · tórax, Corazón, Jiao Superior y hombro',
+        text: 'Al situarse en una gran articulación donde confluyen qi y sangre del canal, sangrar P-5 elimina la estasis sanguínea pulmonar y, por la estrecha relación Pulmón–Corazón en el pecho, calma la opresión y el dolor torácico, las enfermedades cardíacas, la disnea y el dolor Bi del hombro («hombro congelado»). Despeja además el Jiao Superior en enfermedades de ojos y nariz por exceso y síntomas derivados de hipertensión.'
+      },
+      {
+        title: 'Tendones y articulaciones · acción local sobre brazo, codo y hombro',
+        text: 'Localizado en el pliegue cubital directamente junto al gran tendón del bíceps braquial, P-5 relaja los tendones y desbloquea el canal en espasmos, tendones tensos o debilitados, rigidez de extremidades y tronco, calambres de mano y brazo, dolor de codo y periartrosis del hombro («hombro de cincuenta años», sincronizando la puntura con la respiración). En codo de tenista se inserta dirigiendo la aguja hacia los tendones.'
+      },
+      {
+        title: 'Diferencial en el canal · P-5 vs. P-9 y P-10',
+        text: 'Dentro del canal es el espejo opuesto de P-9: mientras P-9 (Madre) tonifica la deficiencia crónica, P-5 (Hijo) drena el exceso y la Flema-Calor. Frente a P-10 (Calor más seco y alto en garganta, voz y palmas), P-5 domina el Calor húmedo, profundo y productivo en el tórax y los pasajes del agua.'
       }
     ]
   },
@@ -372,20 +408,20 @@ window.POINT_DETAILS = {
       'A 7 cun proximal al pliegue de la muñeca, sobre la línea que une P-9 (Tàiyuān) con P-5 (Chǐzé).',
     functions: [
       {
-        title: 'Xi-Hendidura en canal Yin · cuadros agudos y control de la sangre',
-        text: 'Los puntos Xi-Hendidura (郄) son grietas profundas donde el qi y la sangre del canal se acumulan en mayor densidad, por lo que resuelven obstrucciones agudas y dolor intenso. En los canales Yin, además, los puntos Xi actúan de forma específica sobre la sangre: P-6 es el punto principal del meridiano para detener hemorragias pulmonares (hemoptisis por Viento-Sequedad, Flema-Calor o Fuego de Hígado que daña los vasos del Pulmón).'
+        title: 'Xi-Hendidura en canal Yin · crisis agudas y control de la sangre',
+        text: 'Los puntos Xi-Hendidura (郄) son grietas profundas donde el qi y la sangre del canal se acumulan en mayor densidad, por lo que resuelven condiciones agudas y dolor intenso. En la práctica clínica, su uso principal es la tos aguda, las sibilancias o el asma de cualquier etiología. Además, en canales Yin los puntos Xi regulan específicamente la sangre: P-6 es el punto principal del meridiano para todo tipo de sangrado pulmonar (hemoptisis por Viento-Sequedad, Viento-Calor, Flema-Calor o desarmonía Hígado–Pulmón).'
       },
       {
         title: 'Relación Pulmón–Intestino Grueso · por qué trata hemorroides sangrantes',
-        text: 'Una indicación clásica llamativa de P-6 son las hemorroides inflamadas y sangrantes. El mecanismo combina dos leyes: el Pulmón forma pareja Interno–Externo (Biao–Li) con el Intestino Grueso —y su canal interno desciende hasta él—, de modo que el Calor en sangre puede drenar hacia el recto; al ser el Xi-Hendidura Yin de esta pareja, P-6 aclara el Calor sanguíneo y frena el sangrado hemorroidal a distancia.'
+        text: 'Una indicación clásica muy particular de P-6 son las hemorroides inflamadas y sangrantes. El mecanismo une dos leyes: el Pulmón forma pareja Interno–Externo (Biao–Li) con el Intestino Grueso —y su canal interno desciende hasta él—, de modo que el Calor en sangre puede drenar hacia el recto; al ser el Xi-Hendidura Yin de esa pareja, P-6 aclara el Calor sanguíneo y frena el sangrado hemorroidal a distancia.'
       },
       {
         title: 'Pulmón, poros y Wei Qi · por qué trata fiebre sin sudoración',
-        text: 'El Pulmón gobierna la piel, el qi defensivo (Wei Qi) y la apertura y cierre de los poros. Cuando un patógeno externo (Viento-Calor o Viento-Sequedad) obstruye de golpe la capa superficial e impide abrir los poros, aparecen enfermedades febriles sin sudoración junto con tos aguda, sibilancias, dolor faríngeo o afonía súbita. Como punto Xi, P-6 rompe esa obstrucción aguda, libera la superficie y restaura el descenso del qi.'
+        text: 'El Pulmón gobierna la piel, el qi defensivo (Wei Qi) y la apertura y cierre de los poros. Cuando el Viento-Calor o Viento-Sequedad externos se alojan en la capa superficial y obstruyen los poros, producen enfermedades febriles sin sudoración; al penetrar al canal desencadenan tos aguda, sibilancias, inflamación y dolor de garganta y pérdida de voz. Como punto Xi, P-6 rompe esa obstrucción aguda y libera la superficie.'
       },
       {
         title: 'Obstrucción del canal y diferencial · P-6 vs. P-7 y P-5',
-        text: 'Localmente desbloquea el estancamiento agudo a lo largo del canal en codo y antebrazo (dolor intenso, dificultad para levantar el brazo o mover los dedos). Frente a P-7 (más amplio para Viento externo, cabeza/nuca y Ren Mai), P-6 se elige cuando el cuadro pulmonar es agudo, espasmódico o cursa con sangrado; frente a P-5 (Flema-Calor húmeda), P-6 sobresale en cuadros agudos secos o hemorrágicos.'
+        text: 'Localmente desbloquea la obstrucción aguda de qi a lo largo del canal del Pulmón: dolor intenso en codo y brazo superior, dificultad para flexionar y extender los dedos e incapacidad para levantar el brazo por encima de la cabeza. Frente a P-7 (más amplio para Viento externo, cabeza/nuca y Ren Mai), P-6 se elige cuando el cuadro pulmonar es agudo, espasmódico o cursa con sangrado; frente a P-5 (Flema-Calor húmeda), P-6 sobresale en cuadros agudos secos o hemorrágicos.'
       }
     ]
   },
@@ -1121,24 +1157,28 @@ window.POINT_DETAILS = {
       'A 1,5 cun proximal al pliegue de la muñeca, en el borde radial del antebrazo, en una hendidura entre los tendones del braquiorradial y del extensor largo del pulgar.',
     functions: [
       {
-        title: 'Punto Luo y bifurcación del canal · por qué llega a cabeza y nuca',
-        text: 'El canal principal del Pulmón no asciende más allá de la garganta, y sin embargo P-7 es uno de los Cuatro Puntos de Comando de Gāo Wǔ para cabeza y nuca (y una de las Estrellas Celestiales de Mǎ Dān-yáng). El porqué es doble: primero, en P-7 el vaso Luo se bifurca bruscamente («secuencia rota») hacia el canal acoplado del Intestino Grueso (IG-1), que sí sube a cuello, cara y cabeza; segundo, P-7 expulsa y pacifica el Viento, patógeno Yang que ataca lo alto del cuerpo (cefalea, migraña, rigidez cervical, parálisis facial).'
+        title: 'Punto Luo y bifurcación · por qué comanda cabeza y nuca',
+        text: 'El canal principal del Pulmón no asciende más allá de la garganta, y sin embargo P-7 es uno de los Cuatro Puntos de Comando de Gāo Wǔ para cabeza y nuca. El porqué es doble: primero, en P-7 el vaso Luo se bifurca bruscamente («secuencia rota») hacia el canal acoplado del Intestino Grueso (IG-1), que sí sube a cuello, cara y cabeza; segundo, expulsa y pacifica el Viento, patógeno Yang que asciende a lo alto del cuerpo. Por ello Mǎ Dān-yáng lo incluyó en las 11 Estrellas Celestiales (cefaleas unilaterales, obstrucción dolorosa por viento, entumecimiento de todo el cuerpo, obstrucción de flema en la parte superior del cuerpo y trismo) y la Oda del Río Obstruido en los ocho métodos terapéuticos (cabeza, flema rebelde y garganta seca).'
       },
       {
         title: 'El punto más exterior del Pulmón · Wei Qi y liberación del Viento',
-        text: 'El Pulmón (Taiyin, «la apertura» de los canales Yin) es el Zang más vulnerable al ataque externo porque gobierna la piel y el Wei Qi. Cuando el Viento (con Frío, Calor o Sequedad) bloquea la superficie, altera tres funciones del Pulmón a la vez: la difusión (escalofríos, fiebre, cefalea, dolor cervical), el descenso (tos, sibilancias, congestión nasal) y los pasajes del agua (hinchazón aguda de cara o extremidades). P-7 es el punto principal del canal para liberar el Exterior y restablecer los tres procesos.'
+        text: 'El Pulmón (Taiyin, «la apertura» de los canales Yin) es el Zang más vulnerable al ataque externo porque gobierna la piel y el Wei Qi. El Viento patógeno (con Frío, Calor o Sequedad) interfiere con tres funciones a la vez: (1) obstruye la difusión y el Wei Qi → escalofríos, fiebre, cefalea, dolor de cuello, hombros y espalda; (2) bloquea el descenso → tos, sibilancias, asma y congestión nasal; (3) trastorna los pasajes del agua → hinchazón aguda de cara o extremidades. P-7 es el punto del canal con mayor acción externa para liberar el Exterior y restablecer los tres procesos.'
       },
       {
         title: 'Confluente del Ren Mai · el puente hacia el Jiao Inferior y la Vejiga',
-        text: 'Como punto Confluente (de apertura) del Ren Mai —vaso extraordinario que recorre la línea media anterior desde el periné hasta la garganta—, P-7 enlaza el Pulmón (Fuente Superior del Agua) con el útero, los órganos genitales y la Vejiga. Esto explica por qué un punto de la muñeca regula el descenso de líquidos hacia la Vejiga y trata retención urinaria, micción ardorosa, hematuria, dolor genital y retención de loquios, especialmente en pareja con R-6.'
+        text: 'Como punto Confluente (de apertura) del Ren Mai —línea media anterior, útero y órganos genitourinarios—, P-7 enlaza el Pulmón (Fuente Superior del Agua) con el descenso de líquidos hacia la Vejiga y el Jiao Inferior. Por ello trata retención de loquios, dolor genital y trastornos urinarios (sangre en la orina, micción dolorosa, caliente o difícil), especialmente emparejado con R-6.'
       },
       {
         title: 'El pecho y el Po (alma corpórea) · liberar el qi emocional retenido',
-        text: 'Lièquē es también el nombre del dios chino del relámpago, imagen de cómo una descarga despeja el cielo encapotado. En la clínica de Deadman, el Pulmón alberga el Po (alma corpórea) y se contrae ante la pena, el duelo o la tristeza no expresada, estancando el qi en el pecho (opresión torácica, suspiros, nudo en la garganta, dificultad para soltar). P-7 dispersa ese estancamiento y devuelve amplitud tanto a la respiración como al plano emocional.'
+        text: 'Lièquē es también el nombre del dios chino del relámpago, imagen de cómo una tormenta despeja un cielo encapotado. En la clínica de Deadman, el Pulmón alberga el Po (alma corpórea) y se contrae ante la pena, el duelo o la tristeza contenida, estancando el qi en el pecho (opresión torácica, pesadez, suspiros, nudo en la garganta, dificultad para soltar). P-7 despeja ese estancamiento y devuelve amplitud tanto a la respiración como al plano emocional.'
       },
       {
-        title: 'Síndrome Luo y diferencial · P-7 vs. P-6 y P-8',
-        text: 'Según el Língshū, el vaso Luo del Pulmón en exceso produce calor en palmas y muñeca (o pecho caliente con sudoración), y en deficiencia ocasiona bostezos frecuentes, incontinencia urinaria o frío torácico con falta de aire. Dentro del canal, elige P-7 cuando predomine el Viento externo, la cabeza/nuca, el Ren Mai o la opresión emocional; frente a P-6 (crisis aguda o hemorragia) y P-8 (descenso puro del qi pulmonar sin acción cefálica).'
+        title: 'Trastornos del canal y síndrome Luo (exceso y deficiencia)',
+        text: 'Localmente y por su ramal hacia el Intestino Grueso trata calor en las palmas, dolor de hombro y particularmente dolor en la articulación del pulgar y del dedo índice. En el síndrome del vaso Luo: el exceso produce calor en pecho y espalda, calor en palmas/muñeca, sudoración e hinchazón repentina de las cuatro extremidades; la deficiencia ocasiona escalofríos y frío en pecho y espalda, qi disminuido, falta de aire, bostezos frecuentes o incontinencia urinaria.'
+      },
+      {
+        title: 'Diferencial en el canal · P-7 vs. P-6 y P-8',
+        text: 'Dentro del canal, elige P-7 cuando predomine el Viento externo, la proyección hacia cabeza y nuca, el eje del Ren Mai o la opresión emocional del pecho; frente a P-6 (crisis pulmonar aguda, espasmo o hemorragia) y P-8 (descenso puro del qi pulmonar sin acción cefálica ni exterior amplia).'
       }
     ]
   },
