@@ -1232,6 +1232,7 @@ window.POINT_DETAILS = {
   'E-45': {
     name: 'Lìduì',
     spanish: 'Intercambio Severo',
+    image: 'assets/img/points/E-45.jpg',
     chinese: '厲兌',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Metal</b> (Hijo) del Estómago. Distal en el ángulo ungueal <em>lateral</em> del <b>2.º dedo</b> del pie. Punto de emergencia para fiebres altas y trastornos del Shen; técnica preferente <em>sangrado</em>.',
     locationSteps: [
@@ -1299,6 +1300,7 @@ window.POINT_DETAILS = {
   'E-44': {
     name: 'Nèitíng',
     spanish: 'Patio Interior',
+    image: 'assets/img/points/E-44.jpg',
     chinese: '內庭',
     clinicalKey: '<b>Ying-Manantial</b> y <b>Agua</b> del Estómago: el punto <em>«agua sobre tierra ardiente»</em>. Apaga el Fuego de Estómago como echar agua sobre brasas — más eficaz que E-45 para <em>Calor</em> en lugar de Fuego ardiente puro.',
     locationSteps: [
@@ -1366,6 +1368,7 @@ window.POINT_DETAILS = {
   'E-43': {
     name: 'Xiàngǔ',
     spanish: 'Valle Hundido',
+    image: 'assets/img/points/E-43.jpg',
     chinese: '陷谷',
     clinicalKey: '<b>Shu-Arroyo</b> y <b>Madera</b> del Estómago. Como Madera sobre Tierra, <em>restringe la hiperactividad</em> del Estómago. Acción distintiva: <em>elimina edema facial</em> como punto distal del canal que recorre toda la cara.',
     locationSteps: [
@@ -1433,6 +1436,7 @@ window.POINT_DETAILS = {
   'E-41': {
     name: 'Jiěxī',
     spanish: 'Valle Liberado',
+    image: 'assets/img/points/E-41.jpg',
     chinese: '解溪',
     clinicalKey: '<b>Jing-Río</b>, <b>Fuego</b> y <b>Punto Madre</b> del Estómago. Único punto distal del canal que <em>tonifica</em> (añade leña al fuego digestivo). Punto local cardinal para el <b>tobillo</b>.',
     locationSteps: [
@@ -1504,6 +1508,7 @@ window.POINT_DETAILS = {
   'E-36': {
     name: 'Zúsānlǐ',
     spanish: 'Tres Distancias del Pie',
+    image: 'assets/img/points/E-36.jpg',
     chinese: '足三里',
     clinicalKey: '<b>He-Mar</b>, <b>Tierra</b> y <em>Punto de Comando del Abdomen</em>. El <em>punto más importante del cuerpo para tonificar qi y sangre</em>. Estrella Celestial de Mǎ Dān-yáng — «doce veces eficaz y nunca erróneo».',
     locationSteps: [
