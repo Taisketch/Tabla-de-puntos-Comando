@@ -1,0 +1,9 @@
+# Respaldo original de Claude Design y PDFs pesados (se conservan localmente, fuera de Git)
+project/
+*.zip
+
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
