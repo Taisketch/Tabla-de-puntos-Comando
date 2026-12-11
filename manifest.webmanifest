@@ -1,0 +1,18 @@
+{
+  "name": "Gran Tabla de Puntos Comandos · MTC",
+  "short_name": "Puntos MTC",
+  "description": "Lámina interactiva de estudio de Medicina Tradicional China: Cinco Shu Antiguos, Puntos Comando (XI, LUO, YUAN, MU, SHU), Vasos Extraordinarios y Reloj Energético.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f2df",
+  "theme_color": "#a8312a",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
