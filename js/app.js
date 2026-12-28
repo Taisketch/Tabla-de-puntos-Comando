@@ -659,40 +659,534 @@ requestAnimationFrame(() => {
     'Jing-Pozo':'井', 'Ying-Manantial':'荥', 'Shu-Arroyo':'输', 'Jing-Río':'经', 'He-Mar':'合'
   };
 
-  const orbit = document.getElementById('maOrbit');
-  const silWrap = document.getElementById('maSilhouette');
-  const app    = document.getElementById('mobileApp');
-  const detail = document.getElementById('maDetail');
-  if(!orbit || !app || !detail) return;
+  const orbit      = document.getElementById('maOrbit');
+  const stage      = document.getElementById('maStage');
+  const silWrap    = document.getElementById('maSilhouette');
+  const app        = document.getElementById('mobileApp');
+  const detail     = document.getElementById('maDetail');
+  const hud        = document.getElementById('maActiveHud');
+  const ambGlow    = document.getElementById('maAmbientGlow');
+  const starCanvas = document.getElementById('maStarfield');
+  const nameEl     = document.getElementById('maActiveName');
+  const orgEl      = document.getElementById('maActiveOrg');
+  const pillEl     = document.getElementById('maActivePill');
+  const enterBtn   = document.getElementById('maEnterBtn');
+  const prevBtn    = document.getElementById('maPrevBtn');
+  const nextBtn    = document.getElementById('maNextBtn');
+  const dotsWrap   = document.getElementById('maDots');
+  const ellIn      = document.getElementById('maOrbitEllipse');
+  const ellOut     = document.getElementById('maOrbitEllipseOuter');
+  if(!orbit || !stage || !app || !detail) return;
 
-  const SILHOUETTE = `
-    <img src="assets/img/body-silhouette.png" style="width:100%;height:100%;object-fit:contain;display:block" alt="">`;
-  silWrap.innerHTML = SILHOUETTE;
+  /* ---------- Cosmic constellation human body SVG ---------- */
+  const COSMIC_BODY_SVG = `
+  <svg viewBox="0 0 260 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="cbFill" x1="50%" y1="0%" x2="50%" y2="100%">
+        <stop offset="0%" stop-color="#2c3e80" stop-opacity="0.92"/>
+        <stop offset="32%" stop-color="#242964" stop-opacity="0.90"/>
+        <stop offset="68%" stop-color="#17234e" stop-opacity="0.92"/>
+        <stop offset="100%" stop-color="#0d1534" stop-opacity="0.86"/>
+      </linearGradient>
+      <radialGradient id="cbCoreGlow" cx="50%" cy="52%" r="36%">
+        <stop offset="0%" stop-color="#f7d894" stop-opacity="0.52"/>
+        <stop offset="38%" stop-color="#b892ff" stop-opacity="0.22"/>
+        <stop offset="100%" stop-color="#1f3170" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="cbHeartGlow" cx="50%" cy="32%" r="22%">
+        <stop offset="0%" stop-color="#d8e8ff" stop-opacity="0.45"/>
+        <stop offset="55%" stop-color="#6fa2ff" stop-opacity="0.14"/>
+        <stop offset="100%" stop-color="#1f3170" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="cbHeadGlow" cx="50%" cy="11%" r="16%">
+        <stop offset="0%" stop-color="#f5e2ba" stop-opacity="0.52"/>
+        <stop offset="60%" stop-color="#7c9bff" stop-opacity="0.14"/>
+        <stop offset="100%" stop-color="#1f3170" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="cbRim" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#b7d2ff" stop-opacity="0.85"/>
+        <stop offset="50%" stop-color="#e8c784" stop-opacity="0.55"/>
+        <stop offset="100%" stop-color="#7c9aff" stop-opacity="0.72"/>
+      </linearGradient>
+      <filter id="cbSoft" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur stdDeviation="5" result="blur"/>
+        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
 
-  function yinYangSVG(color, polarity){
-    const base = polarity === 'yin' ? darkenColor(color, 0.28) : lightenColor(color, 0.22);
-    const light = lightenColor(base, 0.62);
-    const dark  = darkenColor(base, 0.15);
-    return `<svg viewBox="0 0 100 100">
-      <circle cx="50" cy="50" r="48" fill="${light}"/>
-      <path d="M50,2 A24,24 0 0,1 50,50 A24,24 0 0,0 50,98 A48,48 0 0,1 50,2 Z" fill="${dark}"/>
-      <circle cx="50" cy="26" r="9" fill="${light}"/>
-      <circle cx="50" cy="74" r="9" fill="${dark}"/>
-      <circle cx="50" cy="50" r="48" fill="none" stroke="${darkenColor(base,0.3)}" stroke-width="2"/>
+    <!-- outer subtle celestial halo -->
+    <ellipse cx="130" cy="240" rx="92" ry="205" fill="rgba(78,108,210,0.08)"/>
+    <circle cx="130" cy="54" r="44" fill="rgba(216,178,110,0.09)"/>
+
+    <!-- standing human silhouette -->
+    <path d="
+      M130 20
+      C144 20 155 31 155 48
+      C155 61 149 71 141 75
+      L141 89
+      C145 96 168 100 183 111
+      C195 120 202 142 208 171
+      L221 224
+      C224 234 233 245 234 252
+      C235 256 230 258 227 254
+      L222 246
+      C220 252 223 263 219 266
+      C215 268 212 260 211 253
+      C209 258 206 266 203 265
+      C199 264 202 251 202 244
+      L190 198
+      L177 152
+      C175 162 174 176 171 194
+      C168 214 172 228 172 248
+      C172 268 168 308 165 344
+      L160 408
+      L161 439
+      C161 446 174 452 174 459
+      C174 464 162 465 153 464
+      C145 463 141 456 141 447
+      L137 354
+      L131 286
+      L129 286
+      L123 354
+      L119 447
+      C119 456 115 463 107 464
+      C98 465 86 464 86 459
+      C86 452 99 446 99 439
+      L100 408
+      L95 344
+      C92 308 88 268 88 248
+      C88 228 92 214 89 194
+      C86 176 85 162 83 152
+      L70 198
+      L58 244
+      C58 251 61 264 57 265
+      C54 266 51 258 49 253
+      C48 260 45 268 41 266
+      C37 263 40 252 38 246
+      L33 254
+      C30 258 25 256 26 252
+      C27 245 36 234 39 224
+      L52 171
+      C58 142 65 120 77 111
+      C92 100 115 96 119 89
+      L119 75
+      C111 71 105 61 105 48
+      C105 31 116 20 130 20 Z"
+      fill="url(#cbFill)" stroke="url(#cbRim)" stroke-width="1.45" stroke-linejoin="round"/>
+
+    <!-- internal celestial aura washes -->
+    <circle cx="130" cy="238" r="56" fill="url(#cbCoreGlow)"/>
+    <circle cx="130" cy="154" r="38" fill="url(#cbHeartGlow)"/>
+    <circle cx="130" cy="48"  r="26" fill="url(#cbHeadGlow)"/>
+
+    <!-- central golden meridian starlight axis & Dan Tian rings -->
+    <g stroke="#f0cf8c" stroke-opacity="0.58" stroke-width="0.9">
+      <line x1="130" y1="26" x2="130" y2="282"/>
+      <!-- upper arm star filaments -->
+      <path d="M130 124 L98 118 L72 152 L54 218 L47 254" stroke-opacity="0.40" stroke-dasharray="2 4"/>
+      <path d="M130 124 L162 118 L188 152 L206 218 L213 254" stroke-opacity="0.40" stroke-dasharray="2 4"/>
+      <!-- lower leg star filaments -->
+      <path d="M130 238 L108 278 L106 346 L109 412 L106 452" stroke-opacity="0.38" stroke-dasharray="2 4"/>
+      <path d="M130 238 L152 278 L154 346 L151 412 L154 452" stroke-opacity="0.38" stroke-dasharray="2 4"/>
+      <!-- subtle cosmic diamond around heart & solar plexus -->
+      <path d="M130 122 L156 154 L130 200 L104 154 Z" stroke-opacity="0.28"/>
+      <circle cx="130" cy="238" r="22" stroke-opacity="0.35" stroke-dasharray="3 4"/>
+      <circle cx="130" cy="238" r="11" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- glowing chakra / energy constellation nodes -->
+    <g filter="url(#cbSoft)">
+      <circle cx="130" cy="26"  r="2.4" fill="#fff4d6"/>
+      <circle cx="130" cy="48"  r="2.8" fill="#ffe7ad"/>
+      <circle cx="130" cy="96"  r="2.2" fill="#d8e8ff"/>
+      <circle cx="130" cy="154" r="3.4" fill="#fff6df"/>
+      <circle cx="130" cy="196" r="2.6" fill="#ffd98a"/>
+      <circle cx="130" cy="238" r="4.6" fill="#ffe9b0"/>
+    </g>
+    <!-- fine constellation stars across torso & limbs -->
+    <g fill="#e9f0ff" opacity="0.72">
+      <circle cx="98"  cy="118" r="1.7"/>
+      <circle cx="162" cy="118" r="1.7"/>
+      <circle cx="72"  cy="152" r="1.5"/>
+      <circle cx="188" cy="152" r="1.5"/>
+      <circle cx="54"  cy="218" r="1.3"/>
+      <circle cx="206" cy="218" r="1.3"/>
+      <circle cx="104" cy="154" r="1.3"/>
+      <circle cx="156" cy="154" r="1.3"/>
+      <circle cx="108" cy="278" r="1.6"/>
+      <circle cx="152" cy="278" r="1.6"/>
+      <circle cx="106" cy="346" r="1.8"/>
+      <circle cx="154" cy="346" r="1.8"/>
+      <circle cx="109" cy="412" r="1.5"/>
+      <circle cx="151" cy="412" r="1.5"/>
+      <circle cx="116" cy="182" r="1"/>
+      <circle cx="144" cy="182" r="1"/>
+      <circle cx="112" cy="224" r="1"/>
+      <circle cx="148" cy="224" r="1"/>
+      <circle cx="121" cy="60"  r="0.9"/>
+      <circle cx="139" cy="60"  r="0.9"/>
+    </g>
+  </svg>`;
+  if(silWrap) silWrap.innerHTML = COSMIC_BODY_SVG;
+
+  /* ---------- Five-Element Cosmic Orb Palettes ---------- */
+  const PLANET_PALETTE = {
+    Madera: {
+      yin:  { hi:'#6fd29a', mid:'#2c6e4b', deep:'#0d291b', rim:'#9ef0bd', glow:'rgba(68,180,118,0.55)', glowSoft:'rgba(68,180,118,0.22)', accent:'#78d89f', btnA:'rgba(47,122,79,0.55)', btnB:'rgba(20,62,38,0.72)' },
+      yang: { hi:'#94f0b4', mid:'#34915d', deep:'#123823', rim:'#bfffd4', glow:'rgba(92,216,142,0.58)', glowSoft:'rgba(92,216,142,0.24)', accent:'#94e8b4', btnA:'rgba(56,148,96,0.55)', btnB:'rgba(22,74,46,0.72)' },
+    },
+    Fuego: {
+      yin:  { hi:'#ff8e78', mid:'#a82b24', deep:'#3d0b0c', rim:'#ffb8a8', glow:'rgba(224,78,66,0.58)', glowSoft:'rgba(224,78,66,0.24)', accent:'#ff9482', btnA:'rgba(168,49,42,0.62)', btnB:'rgba(82,18,16,0.76)' },
+      yang: { hi:'#ffaa80', mid:'#cc3b28', deep:'#4c100a', rim:'#ffd0b2', glow:'rgba(244,98,64,0.62)', glowSoft:'rgba(244,98,64,0.25)', accent:'#ffa87d', btnA:'rgba(198,62,42,0.62)', btnB:'rgba(94,22,14,0.76)' },
+    },
+    Tierra: {
+      yin:  { hi:'#f7d683', mid:'#9e6d20', deep:'#3a2204', rim:'#ffebb3', glow:'rgba(218,162,62,0.56)', glowSoft:'rgba(218,162,62,0.22)', accent:'#f2cb72', btnA:'rgba(168,122,42,0.60)', btnB:'rgba(76,50,12,0.74)' },
+      yang: { hi:'#ffe498', mid:'#c48a28', deep:'#462a06', rim:'#fff2cc', glow:'rgba(242,188,76,0.62)', glowSoft:'rgba(242,188,76,0.26)', accent:'#ffd97d', btnA:'rgba(196,142,46,0.60)', btnB:'rgba(88,58,14,0.74)' },
+    },
+    Metal: {
+      yin:  { hi:'#eef2f8', mid:'#787e88', deep:'#282b33', rim:'#ffffff', glow:'rgba(202,212,232,0.52)', glowSoft:'rgba(202,212,232,0.22)', accent:'#dde4f0', btnA:'rgba(122,130,144,0.52)', btnB:'rgba(48,54,68,0.74)' },
+      yang: { hi:'#ffffff', mid:'#9ba2ae', deep:'#383e4a', rim:'#ffffff', glow:'rgba(224,232,248,0.58)', glowSoft:'rgba(224,232,248,0.25)', accent:'#f0f4ff', btnA:'rgba(150,158,174,0.52)', btnB:'rgba(62,68,84,0.74)' },
+    },
+    Agua: {
+      yin:  { hi:'#7cb6ff', mid:'#22477f', deep:'#09142c', rim:'#b4d6ff', glow:'rgba(74,140,235,0.58)', glowSoft:'rgba(74,140,235,0.24)', accent:'#88c0ff', btnA:'rgba(42,88,158,0.60)', btnB:'rgba(14,32,68,0.76)' },
+      yang: { hi:'#94ccff', mid:'#2b64a8', deep:'#0b1c3a', rim:'#cce6ff', glow:'rgba(98,172,255,0.62)', glowSoft:'rgba(98,172,255,0.25)', accent:'#9ad2ff', btnA:'rgba(52,112,184,0.60)', btnB:'rgba(18,44,86,0.76)' },
+    },
+  };
+
+  function getPalette(m){
+    const el = PLANET_PALETTE[m.elem] || PLANET_PALETTE.Metal;
+    return m.polarity === 'yang' ? el.yang : el.yin;
+  }
+
+  function planetOrbSVG(m){
+    const p = getPalette(m);
+    const id = 'pl-' + m.code;
+    return `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="${id}-bg" cx="34%" cy="28%" r="74%">
+          <stop offset="0%" stop-color="${p.hi}"/>
+          <stop offset="44%" stop-color="${p.mid}"/>
+          <stop offset="86%" stop-color="${p.deep}"/>
+          <stop offset="100%" stop-color="${p.rim}" stop-opacity="0.72"/>
+        </radialGradient>
+        <radialGradient id="${id}-neb" cx="68%" cy="72%" r="54%">
+          <stop offset="0%" stop-color="${p.hi}" stop-opacity="0.30"/>
+          <stop offset="100%" stop-color="${p.deep}" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="${id}-spec" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.78"/>
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </linearGradient>
+        <clipPath id="${id}-clip"><circle cx="70" cy="70" r="66"/></clipPath>
+      </defs>
+      <g clip-path="url(#${id}-clip)">
+        <circle cx="70" cy="70" r="66" fill="url(#${id}-bg)"/>
+        <circle cx="70" cy="70" r="66" fill="url(#${id}-neb)"/>
+        <!-- subtle internal Yin-Yang cosmic swirl -->
+        <g opacity="0.16" fill="${p.rim}">
+          <path d="M70,12 A29,29 0 0,1 70,70 A29,29 0 0,0 70,128 A58,58 0 0,1 70,12 Z"/>
+        </g>
+        <!-- delicate planetary latitude arc -->
+        <ellipse cx="70" cy="74" rx="64" ry="18" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1" transform="rotate(-14 70 70)"/>
+        <!-- subtle inner star dust -->
+        <circle cx="38" cy="86" r="1.4" fill="#fff" opacity="0.65"/>
+        <circle cx="102" cy="48" r="1.2" fill="#fff" opacity="0.58"/>
+        <circle cx="92" cy="96" r="1.6" fill="#fff" opacity="0.45"/>
+        <!-- glossy glass highlight crescent -->
+        <ellipse cx="48" cy="36" rx="22" ry="11" fill="url(#${id}-spec)" transform="rotate(-32 48 36)"/>
+        <circle cx="31" cy="52" r="4.2" fill="#fff" opacity="0.46"/>
+      </g>
+      <!-- centered meridian Hanzi -->
+      <text x="70" y="${m.org.length > 1 ? 79 : 83}" text-anchor="middle" font-family="Noto Serif, serif" font-size="${m.org.length > 1 ? 28 : 40}" font-weight="700" fill="#fffaf0" opacity="0.95" style="filter:drop-shadow(0 2px 6px rgba(0,0,0,0.45))">${m.org}</text>
+      <!-- subtle rim ring -->
+      <circle cx="70" cy="70" r="65.5" fill="none" stroke="${p.rim}" stroke-opacity="0.42" stroke-width="1.2"/>
     </svg>`;
   }
 
-  function orbHTML(m){
-    const c = ELEM_COLOR[m.elem];
-    const pol = m.polarity === 'yin' ? 'Yin' : 'Yang';
-    return `<div class="ma-orb" data-code="${m.code}">
-      <span class="nm">${m.name}</span>
-      <div class="sphere">${yinYangSVG(c, m.polarity)}</div>
-      <span class="ep">${m.elem} ${pol}</span>
-    </div>`;
+  /* ---------- Build 12 orbital spheres & dots ---------- */
+  const N = meridians.length;
+  const STEP = (Math.PI * 2) / N;
+
+  orbit.innerHTML = meridians.map((m, i) => {
+    const p = getPalette(m);
+    return `<button type="button" class="ma-orb" data-idx="${i}" data-code="${m.code}" aria-label="${m.name}" style="--orb-glow:${p.glow};--orb-glow-soft:${p.glowSoft};">
+      <div class="sphere">${planetOrbSVG(m)}</div>
+      <span class="orb-code">${m.code}</span>
+    </button>`;
+  }).join('');
+
+  if(dotsWrap){
+    dotsWrap.innerHTML = meridians.map((m, i) =>
+      `<button type="button" class="ma-dot" data-idx="${i}" aria-label="Ir a ${m.name}"></button>`
+    ).join('');
   }
 
-  orbit.innerHTML = meridians.map(orbHTML).join('');
+  const orbEls = Array.from(orbit.querySelectorAll('.ma-orb'));
+  const dotEls = dotsWrap ? Array.from(dotsWrap.querySelectorAll('.ma-dot')) : [];
+
+  /* ---------- 3D elliptical orbital physics ---------- */
+  let currentAngle = 0; // start with Pulmón front (index 0)
+  let targetAngle  = 0;
+  let activeIdx    = 0;
+  let isDragging   = false;
+  let dragStartX   = 0;
+  let dragStartAng = 0;
+  let lastX        = 0;
+  let lastTime     = 0;
+  let velocity     = 0; // radians / ms
+  let totalDragPx  = 0;
+  let wheelTimer   = null;
+  let orbitRaf     = null;
+
+  function mod(n, m){ return ((n % m) + m) % m; }
+
+  function updateHUD(idx){
+    const m = meridians[idx];
+    const p = getPalette(m);
+    const pol = m.polarity === 'yin' ? 'Yin' : 'Yang';
+    if(nameEl) nameEl.textContent = m.name;
+    if(orgEl)  orgEl.textContent  = m.org;
+    if(pillEl) pillEl.textContent = `${m.elem} ${pol} · ${m.hour} h`;
+    if(app){
+      app.style.setProperty('--active-accent', p.accent);
+      app.style.setProperty('--active-glow', p.glow);
+      app.style.setProperty('--active-btn-a', p.btnA);
+      app.style.setProperty('--active-btn-b', p.btnB);
+    }
+    if(ambGlow){
+      ambGlow.style.setProperty('--active-glow', p.glow);
+    }
+    orbEls.forEach((el, i) => el.classList.toggle('is-front', i === idx));
+    dotEls.forEach((el, i) => el.classList.toggle('active', i === idx));
+  }
+
+  function renderOrbit(){
+    const rect = stage.getBoundingClientRect();
+    const w = rect.width || window.innerWidth;
+    const h = rect.height || 420;
+    const isPhone = w < 520;
+    const rx = Math.min(w * (isPhone ? 0.42 : 0.42), 295);
+    const ry = Math.min(h * 0.145, 62);
+    const yCenter = isPhone ? 18 : 20;
+
+    // Keep SVG orbit ellipse aligned with dynamic rx/ry
+    if(ellIn && ellOut){
+      const sx = (rx / w) * 600;
+      const sy = (ry / h) * 420;
+      const cy = 210 + (yCenter / h) * 420;
+      ellIn.setAttribute('cy', cy.toFixed(1));
+      ellIn.setAttribute('rx', sx.toFixed(1));
+      ellIn.setAttribute('ry', sy.toFixed(1));
+      ellOut.setAttribute('cy', cy.toFixed(1));
+      ellOut.setAttribute('rx', (sx * 1.08).toFixed(1));
+      ellOut.setAttribute('ry', (sy * 1.12).toFixed(1));
+    }
+
+    for(let i = 0; i < N; i++){
+      const a = currentAngle - i * STEP;
+      const x = rx * Math.sin(a);
+      const depth = Math.cos(a); // +1 front, -1 back
+      const y = ry * depth + yCenter;
+      const depth01 = (depth + 1) * 0.5;
+      const scale = 0.33 + 0.67 * Math.pow(depth01, 1.52);
+      const opacity = 0.28 + 0.72 * Math.pow(depth01, 1.15);
+      const brightness = 0.52 + 0.56 * depth01;
+      // Strictly behind cosmic body (z-index: 10) when depth < 0, strictly in front when depth >= 0
+      const z = depth >= 0 ? Math.round(12 + depth * 18) : Math.round(1 + (depth + 1) * 8);
+
+      const el = orbEls[i];
+      el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${scale.toFixed(3)})`;
+      el.style.opacity = opacity.toFixed(3);
+      el.style.zIndex = String(z);
+      el.style.filter = `brightness(${brightness.toFixed(2)})`;
+      const codeLbl = el.querySelector('.orb-code');
+      if(codeLbl){
+        codeLbl.style.opacity = (i === activeIdx || depth < 0.15) ? '0' : (depth01 * 0.9).toFixed(2);
+      }
+    }
+
+    const nearest = mod(Math.round(currentAngle / STEP), N);
+    if(nearest !== activeIdx){
+      activeIdx = nearest;
+      updateHUD(activeIdx);
+    }
+  }
+
+  function stepAnimation(){
+    orbitRaf = null;
+    if(!isDragging){
+      const diff = targetAngle - currentAngle;
+      if(Math.abs(diff) > 0.0008){
+        currentAngle += diff * 0.14;
+        renderOrbit();
+        orbitRaf = requestAnimationFrame(stepAnimation);
+        return;
+      }
+      currentAngle = targetAngle;
+    }
+    renderOrbit();
+  }
+
+  function kickAnim(){
+    if(!orbitRaf) orbitRaf = requestAnimationFrame(stepAnimation);
+  }
+
+  function goToIndex(idx){
+    const curFloat = currentAngle / STEP;
+    const curMod = mod(Math.round(curFloat), N);
+    let delta = idx - curMod;
+    if(delta > N / 2) delta -= N;
+    if(delta < -N / 2) delta += N;
+    targetAngle = (Math.round(curFloat) + delta) * STEP;
+    kickAnim();
+  }
+
+  function stepBy(delta){
+    const base = Math.round(targetAngle / STEP);
+    targetAngle = (base + delta) * STEP;
+    kickAnim();
+  }
+
+  // Pointer drag-to-orbit on stage
+  stage.addEventListener('pointerdown', e => {
+    if(app.classList.contains('detail')) return;
+    isDragging = true;
+    totalDragPx = 0;
+    velocity = 0;
+    dragStartX = e.clientX;
+    lastX = e.clientX;
+    lastTime = performance.now();
+    dragStartAng = currentAngle;
+    stage.classList.add('dragging');
+  });
+
+  window.addEventListener('pointermove', e => {
+    if(!isDragging) return;
+    const dx = e.clientX - dragStartX;
+    totalDragPx = Math.max(totalDragPx, Math.abs(dx));
+    const rect = stage.getBoundingClientRect();
+    const rx = Math.max(120, Math.min(rect.width * 0.39, 260));
+    const now = performance.now();
+    const dt = Math.max(1, now - lastTime);
+    const stepRad = (e.clientX - lastX) / rx;
+    velocity = stepRad / dt;
+    lastX = e.clientX;
+    lastTime = now;
+    currentAngle = dragStartAng + dx / rx;
+    targetAngle = currentAngle;
+    renderOrbit();
+  });
+
+  function endDrag(){
+    if(!isDragging) return;
+    isDragging = false;
+    stage.classList.remove('dragging');
+    // Apply flick momentum before snapping to nearest meridian
+    const projected = currentAngle + Math.max(-1.6, Math.min(1.6, velocity * 260));
+    targetAngle = Math.round(projected / STEP) * STEP;
+    kickAnim();
+  }
+  window.addEventListener('pointerup', endDrag);
+  window.addEventListener('pointercancel', endDrag);
+
+  // Horizontal wheel / trackpad gesture support
+  stage.addEventListener('wheel', e => {
+    if(app.classList.contains('detail')) return;
+    const raw = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    if(Math.abs(raw) < 1) return;
+    e.preventDefault();
+    currentAngle -= raw * 0.0022;
+    targetAngle = currentAngle;
+    renderOrbit();
+    clearTimeout(wheelTimer);
+    wheelTimer = setTimeout(() => {
+      targetAngle = Math.round(currentAngle / STEP) * STEP;
+      kickAnim();
+    }, 110);
+  }, { passive: false });
+
+  // Click sphere: front opens channel, others spin smoothly to front
+  orbit.addEventListener('click', e => {
+    if(totalDragPx > 10) return;
+    const orb = e.target.closest('.ma-orb');
+    if(!orb) return;
+    const idx = parseInt(orb.getAttribute('data-idx'), 10);
+    if(idx === activeIdx){
+      openOrgan(orb.getAttribute('data-code'));
+    } else {
+      goToIndex(idx);
+    }
+  });
+
+  if(enterBtn) enterBtn.addEventListener('click', () => openOrgan(meridians[activeIdx].code));
+  if(prevBtn)  prevBtn.addEventListener('click',  () => stepBy(-1));
+  if(nextBtn)  nextBtn.addEventListener('click',  () => stepBy(1));
+  if(dotsWrap) dotsWrap.addEventListener('click', e => {
+    const dot = e.target.closest('.ma-dot');
+    if(dot) goToIndex(parseInt(dot.getAttribute('data-idx'), 10));
+  });
+
+  window.addEventListener('resize', () => {
+    if(!app.classList.contains('detail')) renderOrbit();
+  });
+
+  /* ---------- Twinkling cosmic starfield canvas ---------- */
+  (function initStarfield(){
+    if(!starCanvas) return;
+    const ctx = starCanvas.getContext('2d');
+    if(!ctx) return;
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let sw = 0, sh = 0, stars = [];
+
+    function seedStars(){
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      sw = window.innerWidth;
+      sh = window.innerHeight;
+      starCanvas.width  = Math.round(sw * dpr);
+      starCanvas.height = Math.round(sh * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const count = Math.min(165, Math.max(90, Math.round((sw * sh) / 5200)));
+      stars = Array.from({ length: count }, (_, idx) => {
+        const tint = idx % 7 === 0 ? '#ffe7b3' : (idx % 5 === 0 ? '#b7d4ff' : '#ffffff');
+        return {
+          x: Math.random() * sw,
+          y: Math.random() * sh,
+          r: 0.45 + Math.pow(Math.random(), 2.2) * 1.65,
+          a: 0.25 + Math.random() * 0.68,
+          phase: Math.random() * Math.PI * 2,
+          speed: 0.5 + Math.random() * 1.5,
+          tint,
+        };
+      });
+    }
+
+    function drawFrame(ts){
+      const mobileVisible = window.innerWidth <= 900 && !app.classList.contains('detail');
+      if(mobileVisible){
+        ctx.clearRect(0, 0, sw, sh);
+        const t = (ts || 0) * 0.001;
+        for(const s of stars){
+          const alpha = reduced ? s.a : s.a * (0.62 + 0.38 * Math.sin(t * s.speed + s.phase));
+          ctx.globalAlpha = alpha;
+          ctx.fillStyle = s.tint;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+      }
+      if(!reduced) requestAnimationFrame(drawFrame);
+    }
+
+    seedStars();
+    drawFrame(0);
+    window.addEventListener('resize', () => { seedStars(); if(reduced) drawFrame(0); });
+  })();
+
+  // Initial HUD & orbital layout
+  updateHUD(0);
+  renderOrbit();
+  requestAnimationFrame(renderOrbit);
 
   function rowHTML(point, glyph, bg, title, sub){
     if(!point) return '';
@@ -729,12 +1223,9 @@ requestAnimationFrame(() => {
   function closeOrgan(){
     app.classList.remove('detail');
     window.scrollTo(0, 0);
+    requestAnimationFrame(renderOrbit);
   }
 
-  orbit.addEventListener('click', e => {
-    const orb = e.target.closest('.ma-orb');
-    if(orb) openOrgan(orb.getAttribute('data-code'));
-  });
   detail.addEventListener('click', e => {
     if(e.target.closest('#maBack')){ closeOrgan(); return; }
     if(typeof openPointModal !== 'function') return;
