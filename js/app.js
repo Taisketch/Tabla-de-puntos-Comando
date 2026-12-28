@@ -1010,6 +1010,7 @@ document.getElementById('meridians').addEventListener('click', e => {
     if(app){
       app.style.setProperty('--active-accent', p.accent);
       app.style.setProperty('--active-glow', p.glow);
+      app.style.setProperty('--active-glow-soft', p.glowSoft);
       app.style.setProperty('--active-btn-a', p.btnA);
       app.style.setProperty('--active-btn-b', p.btnB);
     }
