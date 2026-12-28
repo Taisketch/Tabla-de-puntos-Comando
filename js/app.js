@@ -1257,12 +1257,27 @@ document.getElementById('meridians').addEventListener('click', e => {
   }
 
   function detailHTML(m){
+    const idx  = meridians.findIndex(x => x.code === m.code);
+    const prev = meridians[mod(idx - 1, N)];
+    const next = meridians[mod(idx + 1, N)];
     const cmd = COMMANDS[m.code] || {};
     const cmdRows = CMD_META
       .map(cm => rowHTML(cmd[cm.key], cm.ch, 'var(--cinnabar)', cm.label, cm.desc))
       .join('');
     return `
-      <button class="ma-back" id="maBack">‹ Meridianos</button>
+      <nav class="ma-detail-nav" aria-label="Navegación entre meridianos">
+        <button type="button" class="ma-nav-ch prev" data-nav-code="${prev.code}" aria-label="Ir a ${prev.name}">
+          <span class="arr" aria-hidden="true">‹</span>
+          <span class="ch-dot" style="background:${ELEM_COLOR[prev.elem]||'#221b14'}"></span>
+          <span class="ch-lbl">${prev.name}</span>
+        </button>
+        <button type="button" class="ma-back" id="maBack" aria-label="Volver a todos los meridianos">Meridianos</button>
+        <button type="button" class="ma-nav-ch next" data-nav-code="${next.code}" aria-label="Ir a ${next.name}">
+          <span class="ch-lbl">${next.name}</span>
+          <span class="ch-dot" style="background:${ELEM_COLOR[next.elem]||'#221b14'}"></span>
+          <span class="arr" aria-hidden="true">›</span>
+        </button>
+      </nav>
       <div class="ma-card-wrap">${buildMeridianCard(m, m.code + '-ma')}</div>
       <div class="ma-sec">
         <div class="ma-sec-h"><span class="t">Puntos Comando<small>命令穴</small></span><span class="ln"></span></div>
@@ -1273,8 +1288,13 @@ document.getElementById('meridians').addEventListener('click', e => {
   }
 
   function openOrgan(code){
-    const m = meridians.find(x => x.code === code);
-    if(!m) return;
+    const idx = meridians.findIndex(x => x.code === code);
+    if(idx < 0) return;
+    const m = meridians[idx];
+    activeIdx = idx;
+    currentAngle = idx * STEP;
+    targetAngle = currentAngle;
+    updateHUD(activeIdx);
     detail.innerHTML = detailHTML(m);
     app.classList.add('detail');
     window.scrollTo(0, 0);
@@ -1287,6 +1307,8 @@ document.getElementById('meridians').addEventListener('click', e => {
 
   detail.addEventListener('click', e => {
     if(e.target.closest('#maBack')){ closeOrgan(); return; }
+    const navBtn = e.target.closest('.ma-nav-ch[data-nav-code]');
+    if(navBtn){ openOrgan(navBtn.getAttribute('data-nav-code')); return; }
     if(handleCardInteractiveClick(e)) return;
     if(typeof openPointModal !== 'function') return;
     const sphere = e.target.closest('g.clickable');
