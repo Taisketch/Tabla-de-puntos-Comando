@@ -858,9 +858,29 @@ requestAnimationFrame(() => {
     return m.polarity === 'yang' ? el.yang : el.yin;
   }
 
+  const ORB_LABEL = {
+    P:  { lines: ['Pulmón'],               size: 22   },
+    IG: { lines: ['Intestino', 'Grueso'],  size: 17.5 },
+    E:  { lines: ['Estómago'],             size: 19   },
+    B:  { lines: ['Bazo'],                 size: 24   },
+    C:  { lines: ['Corazón'],              size: 20.5 },
+    ID: { lines: ['Intestino', 'Delgado'], size: 17.5 },
+    V:  { lines: ['Vejiga'],               size: 22.5 },
+    R:  { lines: ['Riñón'],                size: 23.5 },
+    Pc: { lines: ['Pericardio'],           size: 17.5 },
+    SJ: { lines: ['San Jiao'],             size: 19.5 },
+    VB: { lines: ['Vesícula', 'Biliar'],   size: 18.5 },
+    H:  { lines: ['Hígado'],               size: 22   },
+  };
+
   function planetOrbSVG(m){
     const p = getPalette(m);
     const id = 'pl-' + m.code;
+    const cfg = ORB_LABEL[m.code] || { lines: [m.name], size: 19 };
+    const textAttrs = `text-anchor="middle" font-family="Noto Serif, serif" font-size="${cfg.size}" font-weight="700" fill="#fffaf0" stroke="${p.deep}" stroke-opacity="0.62" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke" style="filter:drop-shadow(0 2px 5px rgba(0,0,0,0.6))"`;
+    const labelSVG = cfg.lines.length === 2
+      ? `<text x="70" ${textAttrs}><tspan x="70" y="66">${cfg.lines[0]}</tspan><tspan x="70" y="86">${cfg.lines[1]}</tspan></text>`
+      : `<text x="70" y="${(70 + cfg.size * 0.34).toFixed(1)}" ${textAttrs}>${cfg.lines[0]}</text>`;
     return `<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <radialGradient id="${id}-bg" cx="34%" cy="28%" r="74%">
@@ -896,8 +916,8 @@ requestAnimationFrame(() => {
         <ellipse cx="48" cy="36" rx="22" ry="11" fill="url(#${id}-spec)" transform="rotate(-32 48 36)"/>
         <circle cx="31" cy="52" r="4.2" fill="#fff" opacity="0.46"/>
       </g>
-      <!-- centered meridian Hanzi -->
-      <text x="70" y="${m.org.length > 1 ? 79 : 83}" text-anchor="middle" font-family="Noto Serif, serif" font-size="${m.org.length > 1 ? 28 : 40}" font-weight="700" fill="#fffaf0" opacity="0.95" style="filter:drop-shadow(0 2px 6px rgba(0,0,0,0.45))">${m.org}</text>
+      <!-- centered Spanish meridian name -->
+      ${labelSVG}
       <!-- subtle rim ring -->
       <circle cx="70" cy="70" r="65.5" fill="none" stroke="${p.rim}" stroke-opacity="0.42" stroke-width="1.2"/>
     </svg>`;
