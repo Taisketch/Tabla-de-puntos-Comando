@@ -175,6 +175,282 @@
     color: var(--cinnabar);
     letter-spacing: .1em;
   }
+
+  /* ---------- 3D flippable meridian card & Zang-Fu syndromes ---------- */
+  .meridian-flip {
+    perspective: 1200px;
+    height: 100%;
+  }
+  .meridian-flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform .62s cubic-bezier(.22, .68, .28, 1);
+  }
+  .meridian-flip.is-flipped .meridian-flip-inner {
+    transform: rotateY(180deg);
+  }
+  .meridian-face {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    box-sizing: border-box;
+  }
+  .meridian-front {
+    position: relative;
+    height: 100%;
+  }
+  .meridian-back {
+    position: absolute;
+    inset: 0;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: linear-gradient(180deg, #faf3e1 0%, #f1e6cc 100%);
+  }
+  .meridian-flip:not(.is-flipped) .meridian-back { pointer-events: none; }
+  .meridian-flip.is-flipped .meridian-front { pointer-events: none; }
+  .meridian-flip.is-flipped .meridian-back { pointer-events: auto; }
+
+  .meridian-head-r {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex: none;
+  }
+  .card-flip-btn {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 999px;
+    border: 1px solid rgba(168, 122, 42, .45);
+    background: rgba(255, 255, 255, .65);
+    color: var(--ink-soft);
+    cursor: pointer;
+    white-space: nowrap;
+    line-height: 1.25;
+    transition: background .15s ease, color .15s ease, border-color .15s ease, transform .1s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .card-flip-btn:hover {
+    background: rgba(168, 122, 42, .14);
+    border-color: var(--gold-deep);
+    color: var(--ink);
+  }
+  .card-flip-btn:active { transform: scale(.96); }
+  .card-flip-btn.is-back {
+    border-color: rgba(168, 49, 42, .45);
+    color: var(--cinnabar-deep);
+    background: rgba(168, 49, 42, .07);
+  }
+  .card-flip-btn.is-back:hover {
+    background: rgba(168, 49, 42, .15);
+    border-color: var(--cinnabar);
+  }
+
+  .syn-head {
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+    flex: none;
+  }
+  .syn-ch {
+    font-family: 'Noto Serif', serif;
+    font-weight: 500;
+    font-size: 13px;
+    color: var(--cinnabar);
+    margin-left: 3px;
+  }
+  .syn-sub {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8.5px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    flex: none;
+  }
+  .syn-physio {
+    margin: 4px 0 9px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule-soft);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 13px;
+    line-height: 1.28;
+    color: var(--ink-soft);
+    flex: none;
+  }
+  .syn-list {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-right: 3px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(168, 122, 42, .45) transparent;
+  }
+  .syn-list::-webkit-scrollbar { width: 4px; }
+  .syn-list::-webkit-scrollbar-thumb {
+    background: rgba(168, 122, 42, .42);
+    border-radius: 4px;
+  }
+
+  .syn-item {
+    border: 1px solid var(--rule-soft);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, .52);
+    transition: border-color .15s ease, background .15s ease;
+  }
+  .syn-item.open {
+    border-color: var(--rule);
+    background: rgba(255, 255, 255, .82);
+  }
+  .syn-toggle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 7px 8px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    text-align: left;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .syn-t-main {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 1px;
+  }
+  .syn-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    font-size: 13.5px;
+    line-height: 1.15;
+    color: var(--ink);
+  }
+  .syn-zh {
+    font-family: 'Noto Serif', serif;
+    font-size: 9.5px;
+    color: var(--ink-mute);
+    line-height: 1.2;
+  }
+  .syn-t-right {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex: none;
+  }
+  .syn-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8px;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    padding: 2px 5px;
+    border-radius: 999px;
+    border: 1px solid currentColor;
+    line-height: 1.2;
+  }
+  .syn-badge.type-insuficiencia {
+    color: #2a4d7a;
+    background: rgba(42, 77, 122, .08);
+  }
+  .syn-badge.type-exceso {
+    color: #a8312a;
+    background: rgba(168, 49, 42, .09);
+  }
+  .syn-badge.type-mixto {
+    color: #6c4a7a;
+    background: rgba(108, 74, 122, .09);
+  }
+  .syn-chev {
+    font-size: 11px;
+    color: var(--ink-mute);
+    transition: transform .2s ease;
+  }
+  .syn-item.open .syn-chev {
+    transform: rotate(180deg);
+    color: var(--cinnabar);
+  }
+
+  .syn-body {
+    display: none;
+    padding: 2px 9px 9px;
+    border-top: 1px solid rgba(184, 156, 106, .35);
+  }
+  .syn-item.open .syn-body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .syn-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+  .syn-lbl {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--cinnabar);
+    font-weight: 500;
+  }
+  .syn-txt {
+    margin: 0;
+    font-family: 'Noto Serif', serif;
+    font-size: 10.5px;
+    line-height: 1.38;
+    color: var(--ink-soft);
+  }
+  .syn-tp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    padding: 5px 6px;
+    border-radius: 3px;
+    background: rgba(235, 224, 196, .38);
+    border: 1px solid rgba(184, 156, 106, .28);
+  }
+  .syn-points {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 2px;
+  }
+  .syn-pt {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9.5px;
+    font-weight: 500;
+    padding: 2px 6px;
+    border-radius: 3px;
+    border: 1px solid var(--rule-soft);
+    background: rgba(255, 255, 255, .55);
+    color: var(--ink-soft);
+    line-height: 1.25;
+  }
+  .syn-pt.clickable {
+    border-color: rgba(168, 49, 42, .45);
+    color: var(--cinnabar-deep);
+    background: rgba(168, 49, 42, .06);
+    cursor: pointer;
+    transition: background .15s ease, color .15s ease, border-color .15s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .syn-pt.clickable:hover {
+    background: var(--cinnabar);
+    border-color: var(--cinnabar);
+    color: #fffaf0;
+  }
   .yinyang {
     font-family: 'JetBrains Mono', monospace;
     font-size: 9px; letter-spacing: .15em;
@@ -1215,6 +1491,7 @@
 
   @media (prefers-reduced-motion: reduce) {
     .ma-silhouette-fixed { animation: none; }
+    .meridian-flip-inner { transition: none; }
   }
 
   /* detail view */
@@ -1263,9 +1540,15 @@
 
   /* meridian diagram card reused inside the mobile detail view */
   .ma-card-wrap { margin-bottom: 24px; }
+  .ma-card-wrap .meridian-flip { min-height: 540px; }
   .ma-card-wrap .meridian { padding: 20px 16px 22px; border-radius: 6px; }
   .ma-card-wrap .shu-circle { max-width: 300px; }
   .ma-card-wrap .meridian-name { font-size: 25px; }
+  .ma-card-wrap .card-flip-btn { font-size: 10px; padding: 5px 10px; }
+  .ma-card-wrap .syn-toggle { padding: 9px 10px; }
+  .ma-card-wrap .syn-name { font-size: 15.5px; }
+  .ma-card-wrap .syn-txt { font-size: 12px; }
+  .ma-card-wrap .syn-pt { padding: 4px 9px; font-size: 11px; }
 
   /* point modal → full-screen on phones */
   @media (max-width: 560px) {

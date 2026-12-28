@@ -293,38 +293,130 @@ function buildCircle(m, uid){
   `;
 }
 
+const SYN_TYPE_LABEL = {
+  insuficiencia: 'Insuf.',
+  exceso: 'Exceso',
+  mixto: 'Mixto',
+};
+
+function buildSyndromesBack(m, _borderColor, _accent){
+  const data = (window.ORGAN_SYNDROMES || {})[m.code];
+  const details = window.POINT_DETAILS || {};
+  if(!data || !Array.isArray(data.syndromes) || !data.syndromes.length){
+    return `
+      <div class="meridian meridian-face meridian-back" style="border:2px solid ${_borderColor};box-shadow:0 0 0 1px ${lightenColor(_borderColor,0.7)} inset;--card-accent:${_accent};">
+        <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
+        <div class="meridian-head syn-head">
+          <span class="meridian-name">${m.name} <small class="syn-ch">${m.org||''}</small></span>
+          <button type="button" class="card-flip-btn is-back" aria-label="Volver a puntos de ${m.name}">↺ Puntos</button>
+        </div>
+        <p class="syn-physio">Síndromes en preparación.</p>
+      </div>`;
+  }
+  const itemsHTML = data.syndromes.map((s) => {
+    const typeKey = SYN_TYPE_LABEL[s.type] ? s.type : 'mixto';
+    const ptsHTML = (s.points || []).map(pt => {
+      if(details[pt]){
+        return `<button type="button" class="syn-pt clickable" data-point="${pt}">${pt}</button>`;
+      }
+      return `<span class="syn-pt">${pt}</span>`;
+    }).join('');
+    return `
+      <div class="syn-item">
+        <button type="button" class="syn-toggle" aria-expanded="false">
+          <span class="syn-t-main">
+            <span class="syn-name">${s.name}</span>
+            <span class="syn-zh">${s.chinese}</span>
+          </span>
+          <span class="syn-t-right">
+            <span class="syn-badge type-${typeKey}">${SYN_TYPE_LABEL[typeKey]}</span>
+            <span class="syn-chev" aria-hidden="true">▾</span>
+          </span>
+        </button>
+        <div class="syn-body">
+          <div class="syn-row">
+            <span class="syn-lbl">Mecanismo</span>
+            <p class="syn-txt">${s.mechanism}</p>
+          </div>
+          <div class="syn-row">
+            <span class="syn-lbl">Signos clave</span>
+            <p class="syn-txt">${s.signs}</p>
+          </div>
+          <div class="syn-tp-grid">
+            <div class="syn-row">
+              <span class="syn-lbl">Lengua</span>
+              <p class="syn-txt">${s.tongue}</p>
+            </div>
+            <div class="syn-row">
+              <span class="syn-lbl">Pulso</span>
+              <p class="syn-txt">${s.pulse}</p>
+            </div>
+          </div>
+          <div class="syn-row">
+            <span class="syn-lbl">Principio</span>
+            <p class="syn-txt">${s.principle}</p>
+          </div>
+          <div class="syn-row">
+            <span class="syn-lbl">Puntos</span>
+            <div class="syn-points">${ptsHTML}</div>
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+  return `
+    <div class="meridian meridian-face meridian-back" style="border:2px solid ${_borderColor};box-shadow:0 0 0 1px ${lightenColor(_borderColor,0.7)} inset;--card-accent:${_accent};">
+      <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
+      <div class="meridian-head syn-head">
+        <span class="meridian-name">${data.organ} <small class="syn-ch">${data.chinese}</small></span>
+        <button type="button" class="card-flip-btn is-back" aria-label="Volver a puntos de ${m.name}">↺ Puntos</button>
+      </div>
+      <div class="syn-sub">Síndromes Zang-Fu · ${data.syndromes.length} patrones</div>
+      <p class="syn-physio">${data.physiology}</p>
+      <div class="syn-list">${itemsHTML}</div>
+    </div>`;
+}
+
 function buildMeridianCard(m, uid){
   const _c = ELEM_COLOR[m.elem];
   const _borderColor = lightenColor(_c, 0.22);
+  const _accent = darkenColor(_c, 0.1);
   return `
-    <div class="meridian" style="border:2px solid ${_borderColor};box-shadow:0 0 0 1px ${lightenColor(_borderColor,0.7)} inset;--card-accent:${darkenColor(_c,0.1)};">
-      <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
-      <div class="meridian-head">
-        <span class="meridian-name">${m.name}</span>
-        <span class="meridian-code">${m.code}</span>
-      </div>
-      <div class="yinyang ${m.polarity}">
-        <span class="dot"></span>
-        <span>${m.polarity}</span>
-        <span style="opacity:.4">·</span>
-        <span class="elem">${m.elem}</span>
-        <span class="hour">${m.hour}</span>
-      </div>
-      <div class="shu-circle">${buildCircle(m, uid)}</div>
-      <div class="shu-points">
-        ${sortShuList(m.shu, m.polarity).map(s=>{
-          const d = (window.POINT_DETAILS||{})[s.p] || {};
-          const hasDetail = !!d.name;
-          const lblHtml = d.chinese
-            ? `<span class="ch-name">${d.chinese}</span><span class="py-name">${d.name||''}</span>`
-            : (ROLE_SHORT[s.role]||s.role);
-          const cls = hasDetail ? 'shu-row clickable' : 'shu-row';
-          const dataAttr = hasDetail ? `data-point="${s.p}"` : '';
-          return `
-          <span class="lbl ${cls}" ${dataAttr}><span class="swatch" style="background:${ELEM_COLOR[s.el]||'#221b14'}"></span>${lblHtml}</span>
-          <span class="val ${cls}" style="color:${ELEM_COLOR[s.el]||'#221b14'}" ${dataAttr}>${s.p}</span>
-        `;
-        }).join('')}
+    <div class="meridian-flip" data-meridian="${m.code}">
+      <div class="meridian-flip-inner">
+        <div class="meridian meridian-face meridian-front" style="border:2px solid ${_borderColor};box-shadow:0 0 0 1px ${lightenColor(_borderColor,0.7)} inset;--card-accent:${_accent};">
+          <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
+          <div class="meridian-head">
+            <span class="meridian-name">${m.name}</span>
+            <span class="meridian-head-r">
+              <span class="meridian-code">${m.code}</span>
+              <button type="button" class="card-flip-btn" aria-pressed="false" aria-label="Ver síndromes de ${m.name}">↻ Síndromes</button>
+            </span>
+          </div>
+          <div class="yinyang ${m.polarity}">
+            <span class="dot"></span>
+            <span>${m.polarity}</span>
+            <span style="opacity:.4">·</span>
+            <span class="elem">${m.elem}</span>
+            <span class="hour">${m.hour}</span>
+          </div>
+          <div class="shu-circle">${buildCircle(m, uid)}</div>
+          <div class="shu-points">
+            ${sortShuList(m.shu, m.polarity).map(s=>{
+              const d = (window.POINT_DETAILS||{})[s.p] || {};
+              const hasDetail = !!d.name;
+              const lblHtml = d.chinese
+                ? `<span class="ch-name">${d.chinese}</span><span class="py-name">${d.name||''}</span>`
+                : (ROLE_SHORT[s.role]||s.role);
+              const cls = hasDetail ? 'shu-row clickable' : 'shu-row';
+              const dataAttr = hasDetail ? `data-point="${s.p}"` : '';
+              return `
+              <span class="lbl ${cls}" ${dataAttr}><span class="swatch" style="background:${ELEM_COLOR[s.el]||'#221b14'}"></span>${lblHtml}</span>
+              <span class="val ${cls}" style="color:${ELEM_COLOR[s.el]||'#221b14'}" ${dataAttr}>${s.p}</span>
+            `;
+            }).join('')}
+          </div>
+        </div>
+        ${buildSyndromesBack(m, _borderColor, _accent)}
       </div>
     </div>
   `;
@@ -579,8 +671,49 @@ modalClose.addEventListener('click', closePointModal);
 modal.addEventListener('click', e => { if(e.target === modal) closePointModal(); });
 document.addEventListener('keydown', e => { if(e.key === 'Escape') closePointModal(); });
 
-// Delegate clicks on shu dots / list rows
+// Shared handler for card flip, syndrome accordion, and clickable syndrome point pills
+function handleCardInteractiveClick(e){
+  const flipBtn = e.target.closest('.card-flip-btn');
+  if(flipBtn){
+    const wrap = flipBtn.closest('.meridian-flip');
+    if(wrap){
+      const flipped = wrap.classList.toggle('is-flipped');
+      const frontBtn = wrap.querySelector('.meridian-front .card-flip-btn');
+      if(frontBtn) frontBtn.setAttribute('aria-pressed', flipped ? 'true' : 'false');
+    }
+    return true;
+  }
+  const synToggle = e.target.closest('.syn-toggle');
+  if(synToggle){
+    const item = synToggle.closest('.syn-item');
+    const list = synToggle.closest('.syn-list');
+    if(item && list){
+      const willOpen = !item.classList.contains('open');
+      list.querySelectorAll('.syn-item').forEach(el => {
+        el.classList.remove('open');
+        const btn = el.querySelector('.syn-toggle');
+        if(btn) btn.setAttribute('aria-expanded', 'false');
+      });
+      if(willOpen){
+        item.classList.add('open');
+        synToggle.setAttribute('aria-expanded', 'true');
+        requestAnimationFrame(() => item.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
+      }
+    }
+    return true;
+  }
+  const synPt = e.target.closest('.syn-pt.clickable[data-point]');
+  if(synPt){
+    const code = synPt.getAttribute('data-point');
+    if(code && typeof openPointModal === 'function') openPointModal(code, 'full');
+    return true;
+  }
+  return false;
+}
+
+// Delegate clicks on shu dots / list rows / card flip / syndromes
 document.getElementById('meridians').addEventListener('click', e => {
+  if (handleCardInteractiveClick(e)) return;
   const sphere = e.target.closest('g.clickable');
   if (sphere) {
     const code = sphere.getAttribute('data-point');
@@ -619,17 +752,6 @@ document.getElementById('meridians').addEventListener('click', e => {
     if(td){ openPointModal(td.getAttribute('data-point'), 'full'); }
   });
 })();
-
-// Hint badge over P meridian card
-requestAnimationFrame(() => {
-  const pCard = document.querySelector('#meridians .meridian:first-child .meridian-head');
-  if(pCard && !pCard.querySelector('.pm-hint')){
-    const hint = document.createElement('span');
-    hint.className = 'pm-hint';
-    hint.textContent = 'Click → detalles';
-    pCard.appendChild(hint);
-  }
-});
 
 /* ===================== MOBILE APP ===================== */
 (function(){
@@ -1165,6 +1287,7 @@ requestAnimationFrame(() => {
 
   detail.addEventListener('click', e => {
     if(e.target.closest('#maBack')){ closeOrgan(); return; }
+    if(handleCardInteractiveClick(e)) return;
     if(typeof openPointModal !== 'function') return;
     const sphere = e.target.closest('g.clickable');
     if(sphere && sphere.getAttribute('data-point')){ openPointModal(sphere.getAttribute('data-point'), 'full'); return; }
