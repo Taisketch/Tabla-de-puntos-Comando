@@ -404,14 +404,15 @@ function buildMeridianCard(m, uid){
             ${sortShuList(m.shu, m.polarity).map(s=>{
               const d = (window.POINT_DETAILS||{})[s.p] || {};
               const hasDetail = !!d.name;
+              const elColor = ELEM_COLOR[s.el] || '#221b14';
               const lblHtml = d.chinese
                 ? `<span class="ch-name">${d.chinese}</span><span class="py-name">${d.name||''}</span>`
                 : (ROLE_SHORT[s.role]||s.role);
               const cls = hasDetail ? 'shu-row clickable' : 'shu-row';
               const dataAttr = hasDetail ? `data-point="${s.p}"` : '';
               return `
-              <span class="lbl ${cls}" ${dataAttr}><span class="swatch" style="background:${ELEM_COLOR[s.el]||'#221b14'}"></span>${lblHtml}</span>
-              <span class="val ${cls}" style="color:${ELEM_COLOR[s.el]||'#221b14'}" ${dataAttr}>${s.p}</span>
+              <span class="lbl ${cls}" style="--el-c:${elColor}" ${dataAttr}><span class="swatch" style="background:${elColor}"></span>${lblHtml}</span>
+              <span class="val ${cls}" style="--orb-hi:${lightenColor(elColor, 0.50)};--orb-mid:${elColor};--orb-deep:${darkenColor(elColor, 0.38)};--orb-ring:${darkenColor(elColor, 0.25)};" ${dataAttr}>${s.p}</span>
             `;
             }).join('')}
           </div>
