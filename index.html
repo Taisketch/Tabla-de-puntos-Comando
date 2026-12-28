@@ -208,19 +208,50 @@
 
   </main>
 
-  <!-- ============== MOBILE APP (≤820px) ============== -->
+  <!-- ============== MOBILE APP (≤900px) ============== -->
   <div class="mobile-app" id="mobileApp">
     <div class="ma">
       <div class="ma-home" id="maHome">
+        <canvas class="ma-starfield" id="maStarfield" aria-hidden="true"></canvas>
+        <div class="ma-nebula-bg" aria-hidden="true"></div>
         <div class="ma-mast">
           <div class="eyebrow">命令穴 · Mìng Lìng Xué</div>
           <h1>Doce <em>Meridianos</em></h1>
           <div class="sub">Cinco Transportes Shu · Puntos Comando</div>
-          <div class="ma-hint">Deslice ↔ y toque una esfera</div>
         </div>
-        <div class="ma-stage">
-          <div class="ma-silhouette-fixed" id="maSilhouette"></div>
+        <div class="ma-stage" id="maStage">
+          <div class="ma-ambient-glow" id="maAmbientGlow" aria-hidden="true"></div>
+          <svg class="ma-orbit-track" id="maOrbitTrack" viewBox="0 0 600 420" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="orbitTrackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="rgba(216,178,110,0.06)"/>
+                <stop offset="25%" stop-color="rgba(216,178,110,0.28)"/>
+                <stop offset="50%" stop-color="rgba(246,236,214,0.52)"/>
+                <stop offset="75%" stop-color="rgba(216,178,110,0.28)"/>
+                <stop offset="100%" stop-color="rgba(216,178,110,0.06)"/>
+              </linearGradient>
+            </defs>
+            <ellipse id="maOrbitEllipse" cx="300" cy="226" rx="230" ry="62" fill="none" stroke="url(#orbitTrackGrad)" stroke-width="1.2" stroke-dasharray="4 7"/>
+            <ellipse id="maOrbitEllipseOuter" cx="300" cy="226" rx="248" ry="69" fill="none" stroke="rgba(160,185,255,0.12)" stroke-width="0.8"/>
+          </svg>
+          <div class="ma-silhouette-fixed" id="maSilhouette" aria-hidden="true"></div>
           <div class="ma-orbit" id="maOrbit"></div>
+        </div>
+        <div class="ma-active-hud" id="maActiveHud">
+          <div class="ma-hud-meta">
+            <div class="ma-hud-title">
+              <span id="maActiveName">Pulmón</span>
+              <span class="ch" id="maActiveOrg">肺</span>
+            </div>
+            <div class="ma-hud-pill" id="maActivePill">Metal Yin · 03 — 05</div>
+          </div>
+          <div class="ma-hud-controls">
+            <button class="ma-arrow" id="maPrevBtn" type="button" aria-label="Meridiano anterior">‹</button>
+            <button class="ma-enter-btn" id="maEnterBtn" type="button">Explorar canal <span aria-hidden="true">→</span></button>
+            <button class="ma-arrow" id="maNextBtn" type="button" aria-label="Meridiano siguiente">›</button>
+          </div>
+          <div class="ma-dots" id="maDots" aria-label="Indicador de meridianos"></div>
+          <div class="ma-hint">Desliza ↔ para girar la órbita · Toca la esfera frontal</div>
         </div>
       </div>
       <div class="ma-detail" id="maDetail"></div>
