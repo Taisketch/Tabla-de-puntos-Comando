@@ -678,156 +678,73 @@ requestAnimationFrame(() => {
   const ellOut     = document.getElementById('maOrbitEllipseOuter');
   if(!orbit || !stage || !app || !detail) return;
 
-  /* ---------- Cosmic constellation human body SVG ---------- */
-  const COSMIC_BODY_SVG = `
-  <svg viewBox="0 0 260 480" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="cbFill" x1="50%" y1="0%" x2="50%" y2="100%">
-        <stop offset="0%" stop-color="#2c3e80" stop-opacity="0.92"/>
-        <stop offset="32%" stop-color="#242964" stop-opacity="0.90"/>
-        <stop offset="68%" stop-color="#17234e" stop-opacity="0.92"/>
-        <stop offset="100%" stop-color="#0d1534" stop-opacity="0.86"/>
-      </linearGradient>
-      <radialGradient id="cbCoreGlow" cx="50%" cy="52%" r="36%">
-        <stop offset="0%" stop-color="#f7d894" stop-opacity="0.52"/>
-        <stop offset="38%" stop-color="#b892ff" stop-opacity="0.22"/>
-        <stop offset="100%" stop-color="#1f3170" stop-opacity="0"/>
-      </radialGradient>
-      <radialGradient id="cbHeartGlow" cx="50%" cy="32%" r="22%">
-        <stop offset="0%" stop-color="#d8e8ff" stop-opacity="0.45"/>
-        <stop offset="55%" stop-color="#6fa2ff" stop-opacity="0.14"/>
-        <stop offset="100%" stop-color="#1f3170" stop-opacity="0"/>
-      </radialGradient>
-      <radialGradient id="cbHeadGlow" cx="50%" cy="11%" r="16%">
-        <stop offset="0%" stop-color="#f5e2ba" stop-opacity="0.52"/>
-        <stop offset="60%" stop-color="#7c9bff" stop-opacity="0.14"/>
-        <stop offset="100%" stop-color="#1f3170" stop-opacity="0"/>
-      </radialGradient>
-      <linearGradient id="cbRim" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#b7d2ff" stop-opacity="0.85"/>
-        <stop offset="50%" stop-color="#e8c784" stop-opacity="0.55"/>
-        <stop offset="100%" stop-color="#7c9aff" stop-opacity="0.72"/>
-      </linearGradient>
-      <filter id="cbSoft" x="-30%" y="-30%" width="160%" height="160%">
-        <feGaussianBlur stdDeviation="5" result="blur"/>
-        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-      </filter>
-    </defs>
+  /* ---------- Realistic cosmic nebula human body + aligned constellation overlay ---------- */
+  const COSMIC_BODY_HTML = `
+    <img class="cosmic-body-img" src="assets/img/cosmic-body.png" alt="">
+    <svg class="cosmic-body-overlay" viewBox="0 0 600 956" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <filter id="cbSoft" x="-80%" y="-80%" width="260%" height="260%">
+          <feGaussianBlur stdDeviation="4.5" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
 
-    <!-- outer subtle celestial halo -->
-    <ellipse cx="130" cy="240" rx="92" ry="205" fill="rgba(78,108,210,0.08)"/>
-    <circle cx="130" cy="54" r="44" fill="rgba(216,178,110,0.09)"/>
+      <!-- central golden meridian axis & harmonic rings -->
+      <g stroke="#f0cf8c" stroke-opacity="0.60" stroke-width="1.35">
+        <line x1="300" y1="34" x2="300" y2="545"/>
+        <!-- delicate arm star filaments -->
+        <path d="M300 212 L210 212 L178 305 L152 352 L99 412 L60 444" stroke-opacity="0.45" stroke-dasharray="4 7"/>
+        <path d="M300 212 L391 212 L423 305 L449 352 L502 412 L541 444" stroke-opacity="0.45" stroke-dasharray="4 7"/>
+        <!-- delicate leg star filaments -->
+        <path d="M300 462 L258 520 L261 615 L263 688 L264 765 L273 868 L271 922" stroke-opacity="0.42" stroke-dasharray="4 7"/>
+        <path d="M300 462 L343 520 L340 615 L338 688 L337 765 L328 868 L330 922" stroke-opacity="0.42" stroke-dasharray="4 7"/>
+        <!-- subtle sacred diamond around chest & solar plexus -->
+        <path d="M300 212 L348 272 L300 365 L252 272 Z" stroke-opacity="0.34"/>
+        <!-- harmonic energy rings -->
+        <circle cx="300" cy="272" r="24" stroke-opacity="0.32" stroke-dasharray="3 6"/>
+        <circle cx="300" cy="462" r="36" stroke-opacity="0.40" stroke-dasharray="4 6"/>
+        <circle cx="300" cy="462" r="18" stroke-opacity="0.62"/>
+      </g>
 
-    <!-- standing human silhouette -->
-    <path d="
-      M130 20
-      C144 20 155 31 155 48
-      C155 61 149 71 141 75
-      L141 89
-      C145 96 168 100 183 111
-      C195 120 202 142 208 171
-      L221 224
-      C224 234 233 245 234 252
-      C235 256 230 258 227 254
-      L222 246
-      C220 252 223 263 219 266
-      C215 268 212 260 211 253
-      C209 258 206 266 203 265
-      C199 264 202 251 202 244
-      L190 198
-      L177 152
-      C175 162 174 176 171 194
-      C168 214 172 228 172 248
-      C172 268 168 308 165 344
-      L160 408
-      L161 439
-      C161 446 174 452 174 459
-      C174 464 162 465 153 464
-      C145 463 141 456 141 447
-      L137 354
-      L131 286
-      L129 286
-      L123 354
-      L119 447
-      C119 456 115 463 107 464
-      C98 465 86 464 86 459
-      C86 452 99 446 99 439
-      L100 408
-      L95 344
-      C92 308 88 268 88 248
-      C88 228 92 214 89 194
-      C86 176 85 162 83 152
-      L70 198
-      L58 244
-      C58 251 61 264 57 265
-      C54 266 51 258 49 253
-      C48 260 45 268 41 266
-      C37 263 40 252 38 246
-      L33 254
-      C30 258 25 256 26 252
-      C27 245 36 234 39 224
-      L52 171
-      C58 142 65 120 77 111
-      C92 100 115 96 119 89
-      L119 75
-      C111 71 105 61 105 48
-      C105 31 116 20 130 20 Z"
-      fill="url(#cbFill)" stroke="url(#cbRim)" stroke-width="1.45" stroke-linejoin="round"/>
+      <!-- glowing primary energy nodes -->
+      <g filter="url(#cbSoft)">
+        <circle cx="300" cy="34"  r="3.8" fill="#fff4d6"/>
+        <circle cx="300" cy="78"  r="4.4" fill="#ffe7ad"/>
+        <circle cx="300" cy="178" r="3.8" fill="#d8e8ff"/>
+        <circle cx="300" cy="272" r="5.6" fill="#fff6df"/>
+        <circle cx="300" cy="365" r="4.6" fill="#ffd98a"/>
+        <circle cx="300" cy="462" r="7.8" fill="#ffe9b0"/>
+      </g>
 
-    <!-- internal celestial aura washes -->
-    <circle cx="130" cy="238" r="56" fill="url(#cbCoreGlow)"/>
-    <circle cx="130" cy="154" r="38" fill="url(#cbHeartGlow)"/>
-    <circle cx="130" cy="48"  r="26" fill="url(#cbHeadGlow)"/>
-
-    <!-- central golden meridian starlight axis & Dan Tian rings -->
-    <g stroke="#f0cf8c" stroke-opacity="0.58" stroke-width="0.9">
-      <line x1="130" y1="26" x2="130" y2="282"/>
-      <!-- upper arm star filaments -->
-      <path d="M130 124 L98 118 L72 152 L54 218 L47 254" stroke-opacity="0.40" stroke-dasharray="2 4"/>
-      <path d="M130 124 L162 118 L188 152 L206 218 L213 254" stroke-opacity="0.40" stroke-dasharray="2 4"/>
-      <!-- lower leg star filaments -->
-      <path d="M130 238 L108 278 L106 346 L109 412 L106 452" stroke-opacity="0.38" stroke-dasharray="2 4"/>
-      <path d="M130 238 L152 278 L154 346 L151 412 L154 452" stroke-opacity="0.38" stroke-dasharray="2 4"/>
-      <!-- subtle cosmic diamond around heart & solar plexus -->
-      <path d="M130 122 L156 154 L130 200 L104 154 Z" stroke-opacity="0.28"/>
-      <circle cx="130" cy="238" r="22" stroke-opacity="0.35" stroke-dasharray="3 4"/>
-      <circle cx="130" cy="238" r="11" stroke-opacity="0.55"/>
-    </g>
-
-    <!-- glowing chakra / energy constellation nodes -->
-    <g filter="url(#cbSoft)">
-      <circle cx="130" cy="26"  r="2.4" fill="#fff4d6"/>
-      <circle cx="130" cy="48"  r="2.8" fill="#ffe7ad"/>
-      <circle cx="130" cy="96"  r="2.2" fill="#d8e8ff"/>
-      <circle cx="130" cy="154" r="3.4" fill="#fff6df"/>
-      <circle cx="130" cy="196" r="2.6" fill="#ffd98a"/>
-      <circle cx="130" cy="238" r="4.6" fill="#ffe9b0"/>
-    </g>
-    <!-- fine constellation stars across torso & limbs -->
-    <g fill="#e9f0ff" opacity="0.72">
-      <circle cx="98"  cy="118" r="1.7"/>
-      <circle cx="162" cy="118" r="1.7"/>
-      <circle cx="72"  cy="152" r="1.5"/>
-      <circle cx="188" cy="152" r="1.5"/>
-      <circle cx="54"  cy="218" r="1.3"/>
-      <circle cx="206" cy="218" r="1.3"/>
-      <circle cx="104" cy="154" r="1.3"/>
-      <circle cx="156" cy="154" r="1.3"/>
-      <circle cx="108" cy="278" r="1.6"/>
-      <circle cx="152" cy="278" r="1.6"/>
-      <circle cx="106" cy="346" r="1.8"/>
-      <circle cx="154" cy="346" r="1.8"/>
-      <circle cx="109" cy="412" r="1.5"/>
-      <circle cx="151" cy="412" r="1.5"/>
-      <circle cx="116" cy="182" r="1"/>
-      <circle cx="144" cy="182" r="1"/>
-      <circle cx="112" cy="224" r="1"/>
-      <circle cx="148" cy="224" r="1"/>
-      <circle cx="121" cy="60"  r="0.9"/>
-      <circle cx="139" cy="60"  r="0.9"/>
-    </g>
-  </svg>`;
-  if(silWrap) silWrap.innerHTML = COSMIC_BODY_SVG;
+      <!-- fine constellation star dots along joints & limbs -->
+      <g fill="#f0f5ff" opacity="0.82">
+        <circle cx="210" cy="212" r="2.8"/>
+        <circle cx="391" cy="212" r="2.8"/>
+        <circle cx="178" cy="305" r="2.2"/>
+        <circle cx="423" cy="305" r="2.2"/>
+        <circle cx="152" cy="352" r="2.5"/>
+        <circle cx="449" cy="352" r="2.5"/>
+        <circle cx="99"  cy="412" r="2.2"/>
+        <circle cx="502" cy="412" r="2.2"/>
+        <circle cx="60"  cy="444" r="2.6"/>
+        <circle cx="541" cy="444" r="2.6"/>
+        <circle cx="252" cy="272" r="2.0"/>
+        <circle cx="348" cy="272" r="2.0"/>
+        <circle cx="258" cy="520" r="2.5"/>
+        <circle cx="343" cy="520" r="2.5"/>
+        <circle cx="261" cy="615" r="2.2"/>
+        <circle cx="340" cy="615" r="2.2"/>
+        <circle cx="263" cy="688" r="2.8"/>
+        <circle cx="338" cy="688" r="2.8"/>
+        <circle cx="264" cy="765" r="2.2"/>
+        <circle cx="337" cy="765" r="2.2"/>
+        <circle cx="273" cy="868" r="2.5"/>
+        <circle cx="328" cy="868" r="2.5"/>
+        <circle cx="271" cy="922" r="2.2"/>
+        <circle cx="330" cy="922" r="2.2"/>
+      </g>
+    </svg>`;
+  if(silWrap) silWrap.innerHTML = COSMIC_BODY_HTML;
 
   /* ---------- Five-Element Cosmic Orb Palettes ---------- */
   const PLANET_PALETTE = {
@@ -987,7 +904,7 @@ requestAnimationFrame(() => {
     const isPhone = w < 520;
     const rx = Math.min(w * (isPhone ? 0.42 : 0.42), 295);
     const ry = Math.min(h * 0.145, 62);
-    const yCenter = isPhone ? 18 : 20;
+    const yCenter = isPhone ? 14 : 16;
 
     // Keep SVG orbit ellipse aligned with dynamic rx/ry
     if(ellIn && ellOut){
