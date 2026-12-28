@@ -852,6 +852,7 @@
   /* ---------- modal ---------- */
   .point-modal-backdrop {
     position: fixed; inset: 0;
+    box-sizing: border-box;
     background: rgba(34, 27, 20, 0.55);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
@@ -863,11 +864,14 @@
   }
   .point-modal-backdrop.open { opacity: 1; pointer-events: auto; }
   .point-modal {
+    box-sizing: border-box;
     background: var(--paper);
     border: 1px solid var(--rule);
     max-width: 720px; width: 100%;
-    max-height: 88vh;
+    max-height: 100%;
     overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
     box-shadow: 0 30px 80px rgba(40,20,10,.5);
     position: relative;
     transform: translateY(16px) scale(.985);
@@ -883,7 +887,7 @@
     color: var(--ink-soft);
     display: grid; place-items: center;
     font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 500;
-    line-height: 1; z-index: 2;
+    line-height: 1; z-index: 6;
   }
   .point-modal-close:hover { background: rgba(168,49,42,.12); color: var(--cinnabar); border-color: var(--cinnabar); }
   .pm-nav-btn {
@@ -1718,14 +1722,6 @@
   .ma-card-wrap .syn-txt { font-size: 12px; }
   .ma-card-wrap .syn-pt { padding: 4px 9px; font-size: 11px; }
 
-  /* point modal → full-screen on phones */
-  @media (max-width: 560px) {
-    .point-modal-backdrop { padding: 10px; }
-    .point-modal { max-width: 100%; max-height: calc(100vh - 20px); min-height: 0; border: 1px solid var(--rule); border-radius: 10px; }
-    .point-modal-header { padding: calc(30px + env(safe-area-inset-top, 0px)) 22px 18px 22px; }
-    .point-modal-close { top: calc(12px + env(safe-area-inset-top, 0px)); right: 12px; }
-  }
-
   /* ---------- responsive ---------- */
   @media (max-width: 1100px) {
     .page { padding: 36px 32px 60px; }
@@ -1749,11 +1745,26 @@
     .legend { grid-template-columns: 1fr 1fr; gap: 14px; }
     section { margin-top: 40px; }
     .section-head h2 { font-size: 22px; }
-    .point-modal-header { padding: calc(24px + env(safe-area-inset-top, 0px)) 56px 18px 24px; }
+    .point-modal-header { padding: 24px 58px 18px 24px; }
     .pm-section { padding: 18px 24px; }
     .pm-title { font-size: 28px; gap: 10px; }
     .pm-title .ch { font-size: 24px; }
     .pm-title .code { font-size: 18px; }
+  }
+  /* point modal → framed cleanly inside mobile dynamic viewport */
+  @media (max-width: 560px) {
+    .point-modal-backdrop {
+      padding: calc(12px + env(safe-area-inset-top, 0px)) 10px calc(12px + env(safe-area-inset-bottom, 0px));
+    }
+    .point-modal {
+      max-width: 100%;
+      max-height: 100%;
+      min-height: 0;
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+    }
+    .point-modal-header { padding: 20px 56px 16px 20px; }
+    .point-modal-close { top: 12px; right: 12px; border-radius: 6px; }
   }
   @media (max-width: 520px) {
     .diagram-wrap { grid-template-columns: 1fr; }
