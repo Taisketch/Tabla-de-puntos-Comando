@@ -567,7 +567,7 @@ window.POINT_DETAILS = {
       'El punto se aloja en la transición entre <b>matriz ungueal y piel</b>.'
     ],
     indications: [
-      'Dolor de muelas agudo (encía superior)',
+      'Dolor de muelas agudo (especialmente encía inferior)',
       'Amigdalitis severa, paperas',
       'Fiebre alta sin sudoración',
       'Pérdida de conciencia, síncope',
@@ -601,31 +601,35 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Jing-Pozo · transición Yin↔Yang · acción rápida sobre la cabeza',
-        text: 'Esta clasificación lo sitúa en el origen del canal, donde el qi del Intestino Grueso «brota» y cambia de polaridad. Los Jing-Pozo son los más potentes y rápidos para actuar sobre el extremo opuesto del canal. El canal del Intestino Grueso asciende por el cuello, atraviesa la cara y termina junto a la nariz: IG-1 es punto de primera línea para drenar el Calor y el Fuego del canal Yang Ming de cara y garganta. Como todos los Jing-Pozo, tiene además la capacidad de restaurar la conciencia en emergencias.'
+        text: 'Esta clasificación lo sitúa en el origen del canal, donde el qi del Intestino Grueso «brota» y cambia de polaridad (del Yin del Pulmón al Yang del IG). Los Jing-Pozo son los más potentes y rápidos para actuar sobre el extremo opuesto del canal: el Intestino Grueso asciende por el cuello, entra en las encías y dientes inferiores, atraviesa la cara y termina junto a la nariz (y comparte eje Yang Ming con el Estómago, que llega a la encía superior). Por eso IG-1 es punto de primera línea para drenar el Calor y el Fuego del Yang Ming en cara, dientes y garganta, además de restaurar la conciencia en emergencias.'
       },
       {
         title: 'Metal dentro de Metal · Punto Raíz (Ben)',
-        text: 'El Intestino Grueso es el canal Yang acoplado al Pulmón, ambos pertenecientes al Metal. IG-1 es el punto Metal del canal de Metal — esta correspondencia le confiere una naturaleza Metal extremadamente fuerte y pura: capacidad inigualable para drenar el Fuego y el Calor por exceso.'
+        text: 'El Intestino Grueso es el canal Yang acoplado al Pulmón, ambos pertenecientes al Metal. IG-1 es el punto Metal del canal de Metal — esta doble correspondencia le confiere una naturaleza Metal extremadamente fuerte y pura, con una capacidad excepcional para descender y drenar el Fuego y el Calor por exceso.'
       },
       {
-        title: 'Aclara Calor y Fuego del Yang Ming · cara y garganta (acción principal)',
-        text: 'El canal Yang Ming (IG y Estómago) tiene «abundante qi y abundante sangre»: propenso a generar Calor y Fuego intensos que ascienden por el canal. Como Jing-Pozo en el extremo distal, IG-1 actúa como válvula de liberación de emergencia: el sangrado «tira» del Calor patológico hacia abajo y afuera, aliviando inflamación, hinchazón y dolor agudo de cara, boca y garganta de forma casi inmediata. Indicado en dolor de muelas agudo y gingivitis (especialmente encía superior), amigdalitis severa y paperas, hinchazón facial, obstrucción nasal y pólipos nasales (el Pulmón se abre en la nariz — al drenar el Calor del sistema Metal, despeja la obstrucción).'
+        title: 'Aclara Calor y Fuego del Yang Ming · cara, dientes y garganta (acción principal)',
+        text: 'El canal Yang Ming (IG y Estómago) tiene «abundante qi y abundante sangre»: es propenso a generar Calor y Fuego intensos que ascienden por el canal. Como Jing-Pozo en el extremo distal, IG-1 actúa como válvula de liberación de emergencia: el sangrado «tira» del Calor patológico hacia abajo y afuera, aliviando inflamación, hinchazón y dolor agudo de cara, boca y garganta de forma casi inmediata. Indicado en dolor de muelas agudo y gingivitis (especialmente encía inferior — recorrido directo del IG —, apoyando también la superior por el eje Yang Ming), amigdalitis severa y paperas, hinchazón facial, obstrucción nasal y pólipos nasales (el Pulmón se abre en la nariz: al drenar el Calor del sistema Metal, despeja la obstrucción).'
       },
       {
         title: 'Libera el exterior · promueve la sudoración',
-        text: 'Esta función proviene de su fuerte naturaleza Metal (punto Metal de un canal Metal). El sistema Metal (Pulmón/IG) gobierna piel, poros y Wei Qi (qi defensivo). En enfermedad febril aguda, el factor patógeno puede quedar atrapado en el exterior bloqueando los poros e impidiendo la sudoración (manteniendo la fiebre alta). IG-1 activa la función del sistema Metal de «abrir los poros» induciendo la sudoración: el sudor permite que el patógeno sea expulsado y la fiebre se «rompe». Indicado en enfermedad febril aguda sin sudoración (punto clave para inducir la sudoración y resolver la fiebre).'
+        text: 'Esta función proviene de su fuerte naturaleza Metal (punto Metal de un canal Metal). El sistema Metal (Pulmón/IG) gobierna piel, poros y Wei Qi (qi defensivo). En enfermedad febril aguda, el factor patógeno puede quedar atrapado en el exterior bloqueando los poros e impidiendo la sudoración (manteniendo la fiebre alta). IG-1 activa la función del sistema Metal de «abrir los poros» induciendo la sudoración: el sudor permite expulsar el patógeno y «rompe» la fiebre. Indicado en enfermedad febril aguda sin sudoración.'
       },
       {
         title: 'Reanima · despeja la mente (abre los orificios)',
-        text: 'Función clásica de los Jing-Pozo. La pérdida de conciencia se considera bloqueo agudo de los «orificios» (los sentidos) por factores como Viento, Flema o Fuego que impiden al Shen manifestarse. La estimulación fuerte de IG-1 (típicamente sangrado) provoca un «shock» que rompe el bloqueo agudo, restablece la conexión Yin-Yang y permite que el Shen «despierte». Indicado en pérdida de conciencia (desmayo) como medida de emergencia para reanimar, y crisis aguda de manía-depresión (agitación aguda) para calmar la mente.'
+        text: 'Función clásica de los Jing-Pozo. La pérdida de conciencia se considera bloqueo agudo de los «orificios» (los sentidos) por Viento, Flema o Fuego que impiden al Shen manifestarse. La estimulación fuerte de IG-1 (típicamente sangrado) provoca un estímulo vigoroso que rompe el bloqueo agudo, restablece la conexión Yin-Yang y permite que el Shen «despierte». Indicado en pérdida de conciencia (desmayo / síncope) como medida de emergencia para reanimar, y en crisis aguda de manía-depresión (agitación aguda) para calmar la mente.'
       },
       {
         title: 'Aclara Calor de los órganos Yang Ming y Pulmón',
-        text: 'Por su potente naturaleza Metal, IG-1 puede drenar el Calor por exceso directamente de sus órganos relacionados. Cuando el Calor «quema» el Pulmón, causa tos y disnea; cuando «seca» el Intestino Grueso, consume los fluidos y causa estreñimiento. IG-1 actúa drenando este Calor patológico desde la fuente restaurando la función normal de los órganos. Indicado en tos y disnea por Calor pulmonar; estreñimiento por Calor Seco intestinal; bruxismo nocturno y trastornos del sueño por Calor de Estómago Yang Ming ascendente (a menudo combinado con E-45 para drenar este Calor).'
+        text: 'Por su potente naturaleza Metal, IG-1 drena el Calor por exceso directamente de sus órganos relacionados. Cuando el Calor «quema» el Pulmón, causa tos y disnea; cuando «seca» el Intestino Grueso, consume los fluidos y causa estreñimiento. IG-1 actúa drenando este Calor patológico desde la fuente y restaurando la función normal: indicado en tos y disnea por Calor pulmonar, estreñimiento por Calor Seco intestinal, y bruxismo nocturno o trastornos del sueño por Calor de Estómago Yang Ming ascendente (combinado clásicamente con E-45).'
       },
       {
-        title: 'Activa el canal · alivia el dolor (local y distal)',
-        text: 'Como Jing-Pozo, fuerte acción para desobstruir el estancamiento de qi y sangre a lo largo de todo el canal. Indicado en dolor, enrojecimiento, hinchazón y rigidez del dedo índice y dorso de la mano (punto local); dolor en hombro y espalda como punto distal a lo largo del canal, especialmente dolor en la séptima vértebra cervical (C7), para lo cual se suele sangrar.'
+        title: 'Activa el canal · alivia el dolor local y en C7 (cruce con Du Mai)',
+        text: 'Como Jing-Pozo, tiene fuerte acción para desobstruir el estancamiento de qi y sangre a lo largo de todo el canal: dolor, enrojecimiento, hinchazón y rigidez del dedo índice y dorso de la mano (local), y dolor en hombro y espalda (distal). El mecanismo clásico de su efecto sobre la séptima vértebra cervical (C7) está en el trayecto del canal: el meridiano del IG asciende por el hombro y cruza hasta Du-14 (bajo C7) para reunirse con el Du Mai antes de descender a la fosa supraclavicular; por ello sangrar IG-1 alivia el dolor agudo en C7.'
+      },
+      {
+        title: 'Diferencial en el canal · IG-1 vs. P-11 e IG-2',
+        text: 'Frente a P-11 (más específico para amigdalitis/faringe pulmonar y reanimación por Calor en el Pulmón), IG-1 se prioriza en sangrado de emergencia cuando predominan paperas, hinchazón facial, dolor dental agudo inferior, fiebre sin sudoración o dolor en C7. Frente a IG-2 (Ying-Manantial que se punza sin necesidad de sangrar), IG-1 se reserva para los cuadros más agudos, explosivos y de urgencia.'
       }
     ]
   },
@@ -677,23 +681,27 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Ying-Manantial · función inherente de aclarar Calor',
-        text: 'Los Ying-Manantial se sitúan donde el qi del canal fluye con rapidez: función principal e inherente de aclarar el Calor. Puntos de primera elección para tratar síndromes febriles e inflamatorios.'
+        text: 'Los Ying-Manantial se sitúan donde el qi del canal fluye con rapidez: el Clásico de las Dificultades establece su función principal e inherente de aclarar el Calor. Son puntos de primera elección para tratar síndromes febriles e inflamatorios.'
       },
       {
         title: 'Agua sobre Metal · Punto Hijo del IG',
-        text: 'El Intestino Grueso pertenece al Metal. Según la teoría Wu Xing, el Metal genera el Agua: IG-2 es el punto Hijo del canal. Principio terapéutico clave: «en los casos de exceso, drena al hijo». Esto refuerza enormemente la capacidad de IG-2 para sedar y drenar el exceso de Calor y Fuego del sistema Yang Ming — su naturaleza de Agua le permite «apagar» el Fuego patológico.'
+        text: 'El Intestino Grueso pertenece al Metal. Según la teoría Wu Xing, el Metal genera el Agua: IG-2 es el punto Hijo del canal. Bajo el principio terapéutico «en los casos de exceso, drena al hijo», su naturaleza Agua refuerza enormemente su capacidad para sedar el exceso y «apagar» el Fuego patológico del sistema Yang Ming.'
       },
       {
-        title: 'Aclara Calor y Fuego del Yang Ming · cara y garganta (función principal)',
-        text: 'El canal Yang Ming, rico en qi y sangre, acumula Calor intenso que asciende manifestándose en cara, boca, dientes, encías y garganta. Como Ying-Manantial (enfriador) y punto Hijo (drenaje), IG-2 es extremadamente eficaz para drenar este Calor ascendente: actúa como potente punto distal que «tira» del Calor hacia abajo y lo expulsa del canal, reduciendo inflamación, hinchazón y dolor en el extremo opuesto (la cabeza). Indicado en dolor de muelas e inflamación de encías (punto distal clave para el dolor agudo por Fuego, especialmente en la mandíbula inferior — recorrido del canal), dolor de garganta agudo (faringitis, amigdalitis) con garganta roja, hinchada y dolorosa por Calor-Fuego, sangrado nasal (epistaxis) por Calor en el Yang Ming que «quema» los vasos, ojos rojos y dolorosos (drena el Calor que asciende a los ojos).'
+        title: 'Aclara Calor y Fuego del Yang Ming · cara, dientes y garganta (función principal)',
+        text: 'El canal Yang Ming, rico en qi y sangre, acumula Calor intenso que asciende hacia la mandíbula, la boca, los dientes, las encías, la nariz y los ojos (donde el meridiano cruza y se une al eje facial). Como Ying-Manantial (enfriador) y punto Hijo (drenaje), IG-2 «tira» del Calor ascendente hacia abajo reduciendo inflamación, hinchazón y dolor en el extremo opuesto. Indicado en dolor de muelas e inflamación de encías (especialmente mandíbula inferior — recorrido directo del canal), dolor de garganta agudo (faringitis, amigdalitis roja y dolorosa), sangrado nasal (epistaxis) por Calor en el Yang Ming que «quema» los vasos, y ojos rojos y dolorosos.'
       },
       {
-        title: 'Expulsa Viento-Calor · libera el exterior',
-        text: 'El sistema Metal (Pulmón/IG) gobierna el Exterior (piel y poros). Los patógenos externos como el Viento-Calor a menudo invaden este sistema causando fiebre y dolor de garganta. Como Ying-Manantial del canal Yang Ming, IG-2 puede aclarar el Calor patógeno del Exterior ayudando al Pulmón (su canal acoplado) a dispersar el patógeno. Indicado en fiebre con aversión leve al frío y dolor de garganta (síntomas típicos de invasión de Viento-Calor — IG-2 ayuda a «ventilar» el Calor), rinitis aguda y congestión nasal por Calor en el canal.'
+        title: 'Expulsa Viento-Calor · libera el exterior y la cara',
+        text: 'El sistema Metal (Pulmón/IG) gobierna el Exterior (piel y poros). Los patógenos externos como el Viento-Calor suelen invadir este sistema causando fiebre y dolor de garganta, o bloquear los colaterales faciales (desviación de boca y ojos en parálisis facial aguda por Viento-Calor). Como Ying-Manantial del canal Yang Ming, IG-2 ayuda al Pulmón (su par acoplado) a «ventilar» y dispersar el Calor superficial. Indicado en fiebre con aversión leve al frío y dolor de garganta, rinitis aguda y congestión nasal por Calor en el canal.'
       },
       {
         title: 'Aclara Calor-Humedad de los intestinos',
-        text: 'Como Ying-Manantial y punto Agua, tiene capacidad de aclarar el Calor y drenar la Humedad-Calor. El Calor-Humedad en el Intestino Grueso interrumpe su función de absorción de fluidos y transporte de desechos causando diarrea, dolor y sensación de ardor. La naturaleza Agua de IG-2 ayuda a «lavar» y enfriar el intestino, drenando los factores patógenos. Indicado en diarrea o disentería con moco y sangre (especialmente con ardor anal, heces malolientes y fiebre — signos de Calor-Humedad), estreñimiento por Calor Seco (como Agua, humedece el intestino cuando el Calor ha secado los fluidos facilitando la evacuación).'
+        text: 'Como Ying-Manantial y punto Agua, aclara el Calor y drena la Humedad-Calor que interrumpe la absorción de líquidos y el transporte de desechos en el Intestino Grueso. Su naturaleza Agua ayuda a «lavar» y enfriar el intestino: indicado en diarrea o disentería con moco y sangre (especialmente con ardor anal, heces malolientes y fiebre), y en estreñimiento por Calor Seco (humedece el intestino cuando el Calor ha consumido los fluidos facilitando la evacuación).'
+      },
+      {
+        title: 'Diferencial en el canal · IG-2 vs. IG-1, IG-3 y E-44',
+        text: 'Para dolor dental por Calor: IG-2 corresponde a la mandíbula inferior (trayecto del IG) y E-44 a la encía superior (trayecto del Estómago). Frente a IG-1 (sangrado para emergencias explosivas, paperas o pérdida de conciencia), IG-2 se punza suavemente para drenar Calor subagudo, epistaxis o ardor. Frente a IG-3 (que destaca cuando hay hinchazón, pesadez y Bi articular), IG-2 es más específico para enfriar Fuego puro.'
       }
     ]
   },
@@ -745,23 +753,27 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Shu-Arroyo · síndrome Bi y plenitud del cuerpo',
-        text: 'Los Shu-Arroyo son donde el qi del canal fluye con más fuerza y profundidad, como un arroyo que «vierte» su contenido (注 zhù). Es aquí donde el qi defensivo (Wei Qi) se reúne. Por esta razón, el Clásico de las Dificultades establece que los Shu-Arroyo son primordiales para tratar la «pesadez corporal y el dolor en las articulaciones» (síndrome Bi): su estimulación moviliza el qi y la sangre en el canal para expulsar factores patógenos.'
+        text: 'Los Shu-Arroyo son donde el qi del canal fluye con más fuerza y profundidad, como un arroyo que «vierte» su contenido (注 zhù), y donde el qi defensivo (Wei Qi) se reúne. Por eso el Clásico de las Dificultades establece que son primordiales para tratar la «pesadez corporal y el dolor en las articulaciones» (síndrome Bi): su estimulación moviliza el qi y la sangre para expulsar factores patógenos atrapados en los tejidos.'
       },
       {
         title: 'Madera sobre Metal · controla y rectifica el qi rebelde',
-        text: 'El IG pertenece al Metal. Según los Cinco Movimientos, el Metal controla la Madera. Esta relación le otorga a IG-3 una poderosa capacidad para regular y someter el qi rebelde (contraflujo) dentro del canal Yang Ming. Su naturaleza de Madera (asociada con el Hígado y el «libre flujo») le da la capacidad de mover y desatascar el qi cuando está estancado.'
+        text: 'El IG pertenece al Metal. Según los Cinco Movimientos, el Metal controla la Madera. Esta relación otorga a IG-3 capacidad para regular y someter el qi rebelde (contraflujo) dentro del Yang Ming, mientras su naturaleza Madera (asociada al libre flujo del Hígado y a los ojos) moviliza el qi estancado y despeja la hinchazón y la tensión.'
       },
       {
-        title: 'Aclara Calor · beneficia garganta y dientes (acción principal)',
-        text: 'Como Shu-Arroyo, fuerte capacidad para movilizar el qi y desobstruir el canal. Su estimulación actúa como punto distal que «tira» del Calor y el Fuego hacia abajo, alejándolo del extremo opuesto del canal (cabeza y cara). Como Madera (movimiento) en canal Metal (descenso), promueve activamente la eliminación del Calor que causa inflamación, hinchazón y dolor agudo en garganta y encías. Indicado en dolor de muelas agudo e inflamación de encías (punto distal clave para drenar el Fuego del Yang Ming, especialmente en la mandíbula inferior); dolor de garganta agudo (obstrucción dolorosa) y amigdalitis (despeja eficazmente el Calor y la hinchazón); hinchazón y enrojecimiento de los dedos y dorso de la mano (trata el dolor articular y la obstrucción local).'
+        title: 'Aclara Calor · beneficia garganta, dientes y ojos (acción principal)',
+        text: 'Como Shu-Arroyo con fuerte acción movilizadora, IG-3 actúa como punto distal que «tira» del Calor y la inflamación hacia abajo desde la cabeza y la cara. Por su resonancia Madera, Deadman destaca además su utilidad especial en ojos hinchados y dolorosos y en cabeza pesada u embotada (somnolencia por Humedad-Calor en el Yang Ming). Indicado en dolor de muelas agudo e inflamación de encías (especialmente mandíbula inferior), dolor de garganta agudo y amigdalitis con obstrucción e hinchazón, e hinchazón/enrojecimiento de los dedos y dorso de la mano.'
       },
       {
         title: 'Elimina la plenitud · trata diarrea y distensión',
-        text: 'Función derivada tanto de su naturaleza Shu-Arroyo como Madera. El órgano Intestino Grueso (Fu) debe estar «lleno, pero no repleto», y su función principal es descender lo turbio. Cuando el qi se estanca (a menudo por Humedad-Calor), esta función de descenso falla resultando en distensión abdominal, borborigmos (ruidos intestinales) y diarrea (el cuerpo intenta expulsar el estancamiento). Con su naturaleza Madera (libre flujo), IG-3 restaura el movimiento descendente del qi del Intestino Grueso. Además, los Shu-Arroyo tratan la «plenitud bajo el Corazón» (distensión epigástrica y abdominal). IG-3 rectifica el qi del Fu, forzando la Humedad-Calor y la turbidez a moverse hacia abajo y afuera. Indicado en diarrea y disentería (especialmente con sensación de plenitud y urgencia indicando bloqueo de qi en el intestino), distensión abdominal y borborigmos.'
+        text: 'El órgano Intestino Grueso (Fu) debe estar «lleno, pero no repleto», y su función esencial es descender lo turbio. Cuando el qi se estanca (a menudo por Humedad-Calor), falla el descenso y aparecen «plenitud bajo el Corazón», distensión abdominal, borborigmos (ruidos intestinales) y diarrea o disentería con plenitud y urgencia (el cuerpo intenta expulsar el bloqueo). Con su naturaleza Madera (libre flujo), IG-3 restaura el movimiento descendente y fuerza la salida de la turbidez y la Humedad-Calor.'
       },
       {
-        title: 'Trata el síndrome Bi (obstrucción dolorosa)',
-        text: 'Función clásica de los Shu-Arroyo: el Wei Qi se reúne en ellos. El síndrome Bi es causado por factores patógenos (Viento, Frío, Humedad) que invaden los canales y articulaciones obstruyendo el flujo de qi y sangre. Al estimular IG-3, se moviliza el Wei Qi para expulsar estos patógenos. Indicado en dolor y rigidez en las articulaciones de mano, muñeca, codo y hombro (abre todo el canal para aliviar el dolor articular a lo largo de su recorrido).'
+        title: 'Trata el síndrome Bi (obstrucción dolorosa del miembro superior)',
+        text: 'Al reunir el Wei Qi propio de los Shu-Arroyo, IG-3 expulsa Viento, Frío y Humedad que obstruyen el flujo de qi y sangre en las articulaciones. Resulta clave para dolor, rigidez e inflamación de los dedos (dificultad para flexionar o extender), dorso de la mano, muñeca, codo y hombro a lo largo del recorrido Yang Ming.'
+      },
+      {
+        title: 'Diferencial en el canal · IG-3 vs. IG-2 e IG-4',
+        text: 'Frente a IG-2 (más enfocado en enfriar Calor puro, fiebre o epistaxis), IG-3 sobresale cuando predominan hinchazón, pesadez y obstrucción (dorso de la mano y dedos hinchados, ojos inflamados, somnolencia por Humedad-Calor, diarrea con plenitud y borborigmos). Frente a IG-4 (punto maestro de amplio alcance sistémico en cara y exterior), IG-3 ofrece un efecto más concentrado sobre el dorso de la mano y la rigidez articular.'
       }
     ]
   },
@@ -813,27 +825,31 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Jing-Río · río caudaloso del canal',
-        text: 'Los Jing-Río son donde el qi del canal fluye de manera amplia, profunda y fuerte, como un río caudaloso. Potentes para movilizar qi y sangre, tratar enfermedades de los tendones y huesos (como la muñeca) y clásicamente tratar enfermedades de la voz, tos y sensaciones alternantes de frío y calor (invasiones externas).'
+        text: 'Los Jing-Río son donde el qi del canal fluye de manera amplia, profunda y fuerte, como un río caudaloso. Son potentes para movilizar qi y sangre, tratar enfermedades de tendones y huesos (como la muñeca) y clásicamente tratar trastornos de la voz, tos y sensaciones alternantes de frío y calor (invasiones externas).'
       },
       {
         title: 'Fuego sobre Metal · capacidad excepcional para drenar Fuego',
-        text: 'El Intestino Grueso pertenece al Metal. Según los Cinco Movimientos, el Fuego controla o «funde» al Metal. Esta relación de control le confiere a IG-5 una capacidad excepcionalmente fuerte para aclarar y drenar el Fuego y el Calor por exceso del canal Yang Ming: punto de naturaleza caliente en un canal que de por sí es propenso al Calor — ideal para tratar el Fuego patológico.'
+        text: 'El Intestino Grueso pertenece al Metal. Según los Cinco Movimientos, el Fuego controla o «funde» al Metal. Esta relación de control otorga a IG-5 una capacidad excepcionalmente fuerte para aclarar y drenar el Fuego y el Calor por exceso del canal Yang Ming — ideal cuando el cuadro pasa de Calor moderado a Fuego ardiente e intenso.'
       },
       {
-        title: 'Aclara el Fuego del Yang Ming · beneficia la garganta (acción principal)',
-        text: 'El Calor y el Fuego patológico ascienden violentamente a la cabeza, cara, ojos, boca y garganta. Como punto Fuego del canal y Jing-Río, IG-5 actúa como potente punto distal para «drenar» este Fuego hacia abajo y afuera: «tira» del Calor patológico desde el extremo opuesto, reduciendo inflamación aguda, enrojecimiento, hinchazón y dolor intenso. Su naturaleza Fuego lo hace especialmente efectivo para el Fuego (dolor agudo y ardiente) en lugar de solo Calor general. Indicado en dolor de muelas agudo con inflamación de encías (punto clave para el dolor dental severo por Fuego de Yang Ming), dolor de garganta severo (amigdalitis, faringitis) con garganta muy roja, hinchada y dolorosa (Fuego tóxico), ojos rojos dolorosos y cefalea frontal (drena el Fuego que asciende a cabeza y ojos), dolor facial (la palpación de un pulso fuerte en IG-5 puede confirmar exceso de Yang Ming).'
+        title: 'Aclara el Fuego del Yang Ming · garganta, cara y oídos (acción principal)',
+        text: 'El Fuego patológico asciende violentamente por el Yang Ming hacia cabeza, cara, ojos, oídos, boca y garganta. Como Jing-Río y punto Fuego, IG-5 actúa como potente drenaje distal que «tira» del Fuego hacia abajo y reduce el dolor agudo y ardiente. Indicado en dolor de muelas agudo con encías inflamadas, dolor de garganta severo (amigdalitis/faringitis por Fuego tóxico), ojos rojos dolorosos, cefalea frontal, tinnitus o sordera aguda por Fuego Yang Ming (resonancia del canal hacia la mandíbula y el oído) y dolor facial. Clínicamente, palpar un pulso fuerte en IG-5 puede confirmar exceso en el canal Yang Ming.'
       },
       {
         title: 'Expulsa Viento-Calor · libera el exterior',
-        text: 'Como Jing-Río, IG-5 está clásicamente indicado para «Calor y Frío» (síntomas de invasión externa). El Metal (Pulmón/IG) gobierna el Exterior. Como punto Fuego del canal Metal, es excelente para drenar el Viento-Calor que ha invadido la superficie (Wei Qi) y el Jiao Superior. Indicado en fiebre alta, dolor de garganta y cefalea en el contexto de invasión aguda de Viento-Calor.'
+        text: 'Como Jing-Río está clásicamente indicado para «Calor y Frío» (invasiones externas). Como el sistema Metal (Pulmón/IG) gobierna el Exterior y el Wei Qi, IG-5 dispersa eficazmente el Viento-Calor que invade la superficie y el Jiao Superior: fiebre alta, dolor de garganta y cefalea aguda.'
       },
       {
         title: 'Calma el Shen en Fuego Yang Ming',
-        text: 'El Fuego intenso del canal Yang Ming puede ascender y «acosar» al Shen causando agitación mental severa, manía o delirio. Este Calor ascendente perturba el Jiao Superior e impide que el Shen se asiente. Al drenar potentemente el Fuego del Yang Ming (la fuente de la perturbación), IG-5 elimina el Calor que está agitando el Corazón, «enfría el sistema» y calma la hiperactividad del Shen. Indicado en manía, agitación y delirio febril (clásicamente cuando el paciente «ve fantasmas» — indicación clásica que denota perturbación severa del Shen por Fuego), ansiedad e insomnio por Fuego de Yang Ming.'
+        text: 'El Fuego intenso del Yang Ming puede ascender y «acosar» al Shen (el clásico «viendo fantasmas» que expresa perturbación mental severa por Fuego). Al drenar el Fuego desde el canal que alimenta el calor del Jiao Superior, IG-5 enfría el sistema y asienta la mente: indicado en manía, agitación, delirio febril, ansiedad e insomnio por Fuego de Yang Ming.'
       },
       {
-        title: 'Activa el canal · alivia dolor de muñeca (síndrome Bi)',
-        text: 'Función como punto local. Como Jing-Río (que trata huesos y tendones) y Fuego (aclara inflamación), ideal para tratar el síndrome Bi de la muñeca: vigoriza el flujo de qi y sangre en la articulación del carpo disipando el estancamiento y reduciendo la inflamación. Indicado en dolor, hinchazón, enrojecimiento y restricción de movimiento en la muñeca (específicamente en la tabaquera anatómica, como en la tenosinovitis), debilidad de muñeca (al activar el qi del canal fortalece los tendones locales).'
+        title: 'Activa el canal · tabaquera anatómica y muñeca (síndrome Bi)',
+        text: 'Anatómicamente se aloja en el centro de la tabaquera anatómica, justo entre los tendones del extensor corto y el extensor largo del pulgar. Como Jing-Río (que trata huesos y tendones) y Fuego (que despeja inflamación local), vigoriza qi y sangre en la articulación del carpo: ideal para dolor, hinchazón y restricción de la muñeca, tenosinovitis de De Quervain (combinado con P-7) y debilidad de muñeca.'
+      },
+      {
+        title: 'Diferencial en el canal · IG-5 vs. IG-2, IG-4 e IG-11',
+        text: 'Frente a IG-2 (Calor más distal y moderado o epistaxis), IG-5 se elige cuando el dolor es agudo, ardiente y tipo Fuego o cuando hay agitación del Shen (manía/delirio). Frente a IG-11 (fiebre sistémica del nivel Qi y piel), IG-5 concentra su acción en garganta por Fuego tóxico, tinnitus por Fuego y patología tendinosa local de la muñeca (De Quervain).'
       }
     ]
   },
@@ -885,23 +901,27 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'He-Mar + Tierra · acción profunda sobre el sistema Yang Ming',
-        text: 'Los He-Mar son donde el qi del canal fluye profundamente, como un río que desemboca en el mar: poderosa acción descendente y conexión directa con los órganos. Como Tierra en canal de Metal (Tierra genera Metal), IG-11 es el punto Madre del canal: capacidad para tonificar la deficiencia del canal Metal (Pulmón/IG). Sin embargo, su acción más famosa es la de drenar el exceso de Fuego/Calor — la Tierra (estable) puede «controlar» y «apagar» el Fuego patológico que afecta al Metal o al Yang Ming.'
+        text: 'Los He-Mar son donde el qi del canal fluye profundamente, como un río que desemboca en el mar: poderosa acción descendente y conexión directa con las vísceras. Como Tierra en canal de Metal (Tierra genera Metal), IG-11 es el punto Madre del canal — capaz de tonificar la deficiencia del Yang Ming —, aunque su fama clínica indiscutible reside en drenar el exceso de Calor y Fuego sistémico: la Tierra estable contiene y apaga el Calor que desborda el sistema Yang Ming.'
       },
       {
-        title: 'Aclara Calor y Fuego (acción principal · el punto antipirético más importante)',
-        text: 'El canal Yang Ming es conocido por tener «abundante qi y sangre» y es la principal vía por la que el Calor patógeno (interno o externo) se manifiesta. Como He-Mar (acción profunda y descendente) y Tierra (estabilizadora y enfriadora), IG-11 actúa como una gran compuerta para drenar y ventilar el Calor de todo el sistema Yang Ming. Su estimulación provoca una fuerte respuesta de enfriamiento sistémico eliminando el Fuego patológico que asciende a la cara o quema los órganos internos. Indicado en fiebre alta de cualquier origen (drena el Calor del nivel qi rompiendo la fiebre, sea de origen externo o interno — el punto antipirético más importante de la acupuntura); dolor de garganta severo, amigdalitis, ojos rojos y dolorosos, dolor de muelas (el canal Yang Ming asciende a la cara — alivia inflamación y dolor en cabeza y sentidos); hipertensión por ascenso de Yang o Fuego (especialmente de Hígado) por su potente acción descendente y enfriadora.'
+        title: 'Aclara Calor y Fuego · nivel Qi (el antipirético más importante)',
+        text: 'Según los clásicos, el Yang Ming posee «abundante qi y sangre», y en la teoría de enfermedades febriles (Wen Bing) es la gran vía del Calor en el nivel Qi. Como He-Mar (profundo y descendente) y Tierra (enfriadora y estabilizadora), IG-11 actúa como gran compuerta de enfriamiento sistémico. Indicado en fiebre alta de cualquier origen (interna o externa — el punto antipirético más importante de la acupuntura), dolor de garganta severo, amigdalitis, ojos rojos dolorosos, dolor de muelas, y en hipertensión por ascenso de Yang o Fuego (especialmente de Hígado) por su potente vector descendente.'
       },
       {
-        title: 'Enfría la sangre (Xue) · trata trastornos de la piel',
-        text: 'La piel es gobernada por el Metal (Pulmón/IG). Muchas enfermedades cutáneas se deben a Calor patógeno que ha penetrado al nivel de la sangre causando inflamación, enrojecimiento y picazón. Como punto más potente para aclarar el Calor del sistema Yang Ming (que tiene «abundante sangre»), IG-11 puede enfriar eficazmente la sangre, eliminando el Calor que está «hirviendo» la sangre y causando las manifestaciones cutáneas. Indicado en urticaria, eccema, acné, psoriasis y herpes zóster (tipo Calor) — punto dermatológico fundamental que reduce enrojecimiento, inflamación y picazón.'
+        title: 'Enfría la sangre (Xue) · trastornos de la piel',
+        text: 'El mecanismo es doble: el Metal (Pulmón/IG) gobierna la piel y el Yang Ming abunda en sangre. Cuando el Calor patógeno penetra al nivel de la sangre, produce inflamación, enrojecimiento y picazón cutánea; al enfriar la sangre del Yang Ming, IG-11 apaga la raíz del cuadro dermatológico. Punto dermatológico fundamental en urticaria, eccema, acné, psoriasis y herpes zóster (tipo Calor).'
       },
       {
-        title: 'Drena Humedad · alivia la picazón',
-        text: 'El Calor a menudo se combina con la Humedad (Humedad-Calor) creando condiciones pegajosas y difíciles de tratar. Como He-Mar (trata las vísceras Fu) y Tierra (gobierna la transformación de la Humedad), IG-11 tiene fuerte capacidad para regular el Jiao Medio y «secar» la Humedad: enfría el componente de Calor y promueve la transformación del componente de Humedad. Indicado en prurito por Viento o Humedad-Calor (punto principal para aliviar la picazón), diarrea por Humedad-Calor (trata el desorden del órgano Fu del Intestino Grueso).'
+        title: 'Drena Humedad-Calor · alivia el prurito y despeja nódulos',
+        text: 'El Calor a menudo se mezcla con la Humedad generando cuadros pegajosos y persistentes. Como He-Mar (trata vísceras Fu) y Tierra (transforma la Humedad), IG-11 regula el Jiao Medio y seca la Humedad mientras enfría el Calor: indicado en prurito generalizado por Viento o Humedad-Calor, diarrea por Humedad-Calor y, según la experiencia clásica recogida por Deadman, en escrófula o nódulos de Flema-Calor en el cuello.'
       },
       {
-        title: 'Activa el canal · síndrome Bi y Wei',
-        text: 'Como He-Mar, fuerte influencia sobre todo el canal del Intestino Grueso. Mueve vigorosamente el qi y la sangre disipando la obstrucción (síndrome Bi) por Viento, Frío, Humedad o Calor — punto local/distal clave para el dolor en la extremidad superior. Además, como Punto Madre (Tierra genera Metal), tiene acción tonificante sobre el canal Yang Ming, esencial para tratar el síndrome Wei (atrofia) donde los músculos se debilitan por falta de nutrición. Indicado en dolor, rigidez y espasmo de codo (codo de tenista), brazo y hombro (punto local fundamental para inflamación y dolor), atrofia muscular del brazo y dificultad para moverlo (tonifica qi y sangre del Yang Ming para nutrir y fortalecer músculos y tendones).'
+        title: 'Activa el canal · síndrome Bi y síndrome Wei (atrofia)',
+        text: 'Como He-Mar moviliza vigorosamente qi y sangre en toda la extremidad superior, disipando el síndrome Bi por Viento, Frío, Humedad o Calor: dolor, rigidez y espasmo de codo (codo de tenista), brazo y hombro. Además, como Punto Madre (Tierra genera Metal) en el canal Yang Ming rico en qi y sangre nutritiva, es esencial para el síndrome Wei (atrofia o debilidad muscular del brazo) al nutrir y fortalecer músculos y tendones.'
+      },
+      {
+        title: 'Diferencial en el canal · IG-11 vs. IG-4 e IG-5',
+        text: 'Frente a IG-4 (más dispersante en superficie/exterior, cabeza, boca y movilización general del Qi), IG-11 trabaja más profundamente sobre fiebre alta del nivel Qi, sangre/piel (urticaria, eccema, psoriasis), hipertensión y codo/atrofia muscular. Frente a IG-5 (más focalizado en Fuego ardiente de garganta/muñeca/Shen), IG-11 es la herramienta sistémica de enfriamiento.'
       }
     ]
   },
@@ -951,24 +971,28 @@ window.POINT_DETAILS = {
       'En el antebrazo, a 3 cun proximal al pliegue de la muñeca (IG-5), sobre la línea que une IG-5 con IG-11.',
     functions: [
       {
-        title: 'Luo · puente Pulmón ↔ Intestino Grueso',
-        text: 'Los Luo son portales que conectan un canal con su par acoplado interior-exterior. IG-6 conecta el canal del Intestino Grueso (Yang Ming) con su par, el Pulmón (Tai Yin). Esta conexión es la base de su función más importante: regular el metabolismo de los fluidos. Además, los Luo tienen influencia especial sobre la red de colaterales (microcirculación) y la sangre, y son clave para tratar desórdenes que afectan a los órganos de los sentidos en el extremo opuesto del canal.'
+        title: 'Luo · puente anatómico IG ↔ Pulmón, dientes y oído',
+        text: 'Los Luo conectan un canal con su par acoplado interior-exterior. Según el trayecto clásico descrito por Deadman, el vaso Luo que nace en IG-6 se separa hacia el Pulmón (Tai Yin) mientras asciende por el brazo y el hombro hasta la mandíbula, donde se divide para penetrar en los dientes y entrar directamente en el oído. Este único recorrido anatómico explica por qué un punto del antebrazo trata a la vez edema agudo, tinnitus y sensibilidad dental al frío.'
       },
       {
         title: 'Regula los pasajes del agua · trata el edema (función más distintiva)',
-        text: 'El Pulmón (Metal), su órgano acoplado, gobierna la «regulación de los pasajes del agua» (通調水道 tōng tiáo shuǐ dào): es responsable de descender y dispersar los fluidos por todo el cuerpo. El Intestino Grueso (Metal) asiste en esta función en el Jiao Inferior reabsorbiendo fluidos. Cuando la función de dispersión y descenso del Pulmón falla (a menudo por un patógeno externo), los fluidos no pueden moverse y se acumulan en la superficie causando edema, especialmente en la parte superior del cuerpo. Como Luo, IG-6 es el interruptor que activa esta relación Pulmón–IG: su estimulación restaura la función del Pulmón de regular los pasajes del agua promoviendo la diuresis para drenar el edema — actúa como un diurético potente tratando la raíz del desequilibrio de fluidos. Indicado en edema facial y generalizado (especialmente en condiciones agudas con hinchazón y dificultad para orinar), micción dificultosa por falla del Pulmón en descender los fluidos a la Vejiga, ascitis (acumulación de líquido abdominal — punto de apoyo).'
+        text: 'El Pulmón (Metal) gobierna la «regulación de los pasajes del agua» (通調水道 tōng tiáo shuǐ dào), dispersando y descendiendo los fluidos hacia la Vejiga; el Intestino Grueso (Metal) colabora reabsorbiendo líquidos en el Jiao Inferior. Cuando un patógeno bloquea la dispersión y el descenso pulmonar, los líquidos se estancan en la superficie causando edema (sobre todo facial y en la mitad superior). Como Luo, IG-6 activa la pareja Pulmón–IG y restaura la diuresis: indicado en edema facial y generalizado agudo, micción dificultosa por fallo del descenso pulmonar y como punto de apoyo en ascitis.'
       },
       {
-        title: 'Expulsa Viento-Calor · aclara el Yang Ming (cara y oídos)',
-        text: 'El canal del IG (Yang Ming) asciende a la cara, y su vaso Luo (que se origina en IG-6) viaja hacia la mandíbula y se conecta con el oído. El canal Yang Ming es propenso a acumular Calor y Viento-Calor que ascienden y causan inflamación en los órganos de los sentidos. Como punto distal del canal, IG-6 drena este Calor patológico desde el extremo opuesto del canal, desobstruyendo y aliviando la inflamación y el dolor en cara y, específicamente, oídos. Indicado en tinnitus y sordera (especialmente de aparición aguda y tipo Exceso — la conexión Luo directa al oído lo hace muy eficaz), dolor de muelas, hinchazón facial, parálisis facial (drena Calor y Viento del Yang Ming en la cara), dolor de garganta y epistaxis (aclara Calor del Jiao Superior).'
+        title: 'Expulsa Viento-Calor · aclara cara, mandíbula y oídos',
+        text: 'Por el ascenso directo del vaso Luo del IG hacia la mandíbula y el oído, IG-6 drena eficazmente el Viento-Calor y el Calor Yang Ming que inflaman los órganos de los sentidos. Indicado en tinnitus y sordera de aparición aguda (tipo Exceso), dolor de muelas, hinchazón facial, parálisis facial, dolor de garganta y epistaxis.'
       },
       {
-        title: 'Trata síndromes de deficiencia del canal (Luo clásico)',
-        text: 'Para el Intestino Grueso, el síndrome de deficiencia se manifiesta como «sensibilidad dental al frío y obstrucción del diafragma». El qi y la sangre nutritiva no fluyen adecuadamente por los colaterales del Yang Ming, que nutre los dientes (especialmente la mandíbula inferior): cuando el canal está deficiente, los dientes pierden su nutrición y se vuelven vulnerables y sensibles al Frío. Indicado en sensibilidad dental al frío y dolor dental de tipo sordo (IG-6 con moxa calienta y nutre el qi de los colaterales del canal); sensación de opresión u obstrucción en pecho/diafragma (la deficiencia en el colateral impide el flujo suave de qi en el pecho).'
+        title: 'Trata el síndrome clásico de deficiencia del colateral Luo',
+        text: 'En el Ling Shu, la deficiencia del colateral Luo del Intestino Grueso se manifiesta como «sensibilidad dental al frío y obstrucción o frío del diafragma». Cuando el qi y la sangre nutritiva no llegan con fluidez por el colateral hacia la dentadura inferior, los dientes se vuelven sensibles al frío y aparecen dolores sordos (en cuyo caso IG-6 con moxa calienta y nutre el colateral), además de sensación de opresión u obstrucción en pecho/diafragma.'
       },
       {
         title: 'Activa el canal · alivia el dolor de brazo y hombro',
-        text: 'Como punto importante en el antebrazo, IG-6 activa el flujo de qi y sangre en todo el canal del Intestino Grueso. Eficaz para tratar el síndrome Bi (obstrucción dolorosa) que afecta brazo, codo, muñeca y hombro: desobstruye el estancamiento (por Frío, Humedad o trauma). Indicado en dolor en codo, antebrazo y muñeca (alivia el dolor local y distal a lo largo del canal), dolor de hombro como punto distal para el dolor de hombro del canal Yang Ming.'
+        text: 'Como punto clave del antebrazo, moviliza qi y sangre en todo el canal del Intestino Grueso y despeja obstrucciones por Frío, Humedad o trauma (síndrome Bi): dolor en muñeca, antebrazo, codo y hombro (punto distal para el recorrido Yang Ming).'
+      },
+      {
+        title: 'Diferencial en el canal · IG-6 vs. IG-7 y P-7',
+        text: 'Frente a IG-7 (Xi-Hendidura para crisis agudas dolorosas, cólicos intestinales y Fuego tóxico), IG-6 se distingue por regular los pasajes del agua (edema agudo facial) y actuar sobre las ramas sensoriales del vaso Luo (tinnitus/sordera y sensibilidad dental al frío). Frente a P-7 (su par Luo en Pulmón, más respiratorio/nuca/exterior), IG-6 enfatiza la vía hídrica diurética y la región oído–dientes.'
       }
     ]
   },
@@ -1018,20 +1042,24 @@ window.POINT_DETAILS = {
       'En el lado radial del antebrazo, a 5 cun proximal al pliegue de la muñeca (IG-5), sobre la línea que une IG-5 con IG-11.',
     functions: [
       {
-        title: 'Xi-Hendidura · acumulación profunda para condiciones agudas',
-        text: 'Los Xi son lugares donde el qi y la sangre del canal se «acumulan» y se sumergen profundamente, como agua en una grieta profunda. Acción potente, rápida y penetrante para tratar condiciones agudas, severas y dolorosas que afectan al canal y su órgano Fu asociado. Los puntos de elección para desobstruir el estancamiento agudo de qi y sangre. Como Xi de un canal Yang, es particularmente eficaz para eliminar el Calor y el Fuego.'
+        title: 'Xi-Hendidura · «Flujo Caliente» para crisis agudas',
+        text: 'Los Xi son grietas donde el qi y la sangre se reúnen profundamente para actuar con rapidez en cuadros agudos, severos y dolorosos. Como subraya Deadman, su nombre «Flujo Caliente» (Wēnliū) refleja que moviliza la corriente Yang Ming tibia y abundante cuando ésta se estanca bruscamente — tanto en Fuego tóxico agudo como en espasmos súbitos por Frío o bloqueo de alimentos.'
       },
       {
-        title: 'Aclara el Fuego del Yang Ming · beneficia garganta y cara (acción principal)',
-        text: 'Como Xi del Intestino Grueso, IG-7 actúa como válvula de drenaje de alta potencia para el Fuego patológico: desbloquea vigorosamente el estancamiento agudo de Fuego-Tóxico en el Jiao Superior — antiinflamatorio y analgésico a distancia que «tira» del Calor desde la cabeza y la garganta. Indicado en dolor de garganta agudo, amigdalitis severa y paperas (alivia la hinchazón y el dolor agudo y ardiente al eliminar el Fuego del Yang Ming), dolor de muelas y odontalgia con inflamación facial (trata el dolor agudo por Fuego en cara y encías), faringitis crónica como signo diagnóstico — según la Teoría Aplicada de Canales del Dr. Wang Yu-Yi, la palpación de nódulos duros y sensibles (como granos de arroz) entre IG-7 e IG-10 puede ser signo de faringitis crónica.'
+        title: 'Aclara el Fuego del Yang Ming · garganta, boca y cara (acción principal)',
+        text: 'Como Xi de un canal Yang, IG-7 es válvula de drenaje de alta potencia para el Fuego tóxico agudo en el Jiao Superior, «tirando» del Calor desde la cabeza y la faringe. Indicado en dolor de garganta agudo, amigdalitis severa, paperas, estomatitis o inflamación de la lengua, y dolor de muelas con hinchazón facial. Signo diagnóstico clásico (Teoría Aplicada de Canales del Dr. Wang Yu-Yi): la palpación de nódulos duros y sensibles (como granos de arroz) entre IG-7 e IG-10 sugiere faringitis crónica.'
       },
       {
         title: 'Armoniza el Intestino Grueso · dolor abdominal agudo',
-        text: 'Como Xi de canal Yang, acción directa sobre su órgano Fu asociado en condiciones agudas de exceso. El dolor abdominal agudo, los cólicos, los borborigmos y la diarrea súbita a menudo se deben a un bloqueo repentino del qi en el intestino (por Calor o estancamiento de alimentos). IG-7 rompe este estancamiento agudo restaurando la función de «transporte y descenso» y aliviando el dolor espasmódico. Indicado en dolor abdominal agudo, cólicos intestinales y borborigmos (ruidos intestinales — alivia el dolor al desatascar el qi del IG); diarrea súbita.'
+        text: 'Los Xi de los canales Yang tienen acción directa sobre las crisis de su víscera Fu. Cuando el Calor o el estancamiento de alimentos bloquean de golpe el qi intestinal, aparecen dolor abdominal agudo, cólicos, borborigmos y diarrea súbita. IG-7 rompe el atasco y restaura el transporte y el descenso intestinal, aliviando el dolor espasmódico.'
       },
       {
-        title: 'Activa el canal · alivia el dolor de brazo y hombro',
-        text: 'Función estándar de los Xi-Hendidura: alivio rápido del dolor agudo del canal. Los Xi son los puntos más eficaces para tratar el dolor agudo a lo largo del canal donde se localizan. IG-7 desobstruye vigorosamente el estancamiento de qi y sangre en los músculos y tendones del antebrazo y el hombro proporcionando alivio rápido del dolor severo. Indicado en dolor agudo en antebrazo, codo y hombro especialmente cuando el dolor es de naturaleza aguda o tipo exceso.'
+        title: 'Activa el canal · alivia el dolor agudo de brazo y hombro',
+        text: 'Como punto Xi-Hendidura, desobstruye con rapidez el estancamiento agudo de qi y sangre en los músculos y tendones del antebrazo, el codo y el hombro, especialmente cuando el dolor es súbito y de tipo exceso.'
+      },
+      {
+        title: 'Diferencial en el canal · IG-7 vs. IG-6 e IG-11',
+        text: 'IG-7 es el punto de crisis aguda y dolor intenso (cólico intestinal súbito, amigdalitis explosiva, dolor agudo de antebrazo/codo). Frente a IG-6 (edema, oído y deficiencia Luo), IG-7 trata sobre todo plenitud dolorosa súbita. Frente a IG-11 (fiebre sistémica, dermatología y cuadros crónicos o subagudos), IG-7 actúa como desbloqueo de urgencia.'
       }
     ]
   },
@@ -1081,28 +1109,32 @@ window.POINT_DETAILS = {
       'En el dorso de la mano, en el punto más alto del músculo entre el primer y segundo huesos metacarpianos.',
     functions: [
       {
-        title: 'Yuán-Fuente · acceso al qi original del canal',
-        text: 'Designación más importante. Los Yuán-Fuente son donde el Qi Original (Yuan Qi) del cuerpo emerge y se concentra. Tienen conexión directa con el Sanjiao (que distribuye el Yuan Qi) y con el órgano Fu correspondiente (Intestino Grueso) y su órgano Yin acoplado (Pulmón). Esto le da a IG-4 capacidad profunda para regular el qi de todo el sistema Yang Ming y del Jiao Superior. Es además Punto de Comando (Gāo Wǔ) de la Cara y la Boca: designado clásicamente para tratar todos los desórdenes de cara, boca, dientes, ojos, nariz y mandíbula.'
+        title: 'Yuán-Fuente · acceso al Yuan Qi y Punto de Comando de la Cara y la Boca',
+        text: 'Como Yuán-Fuente, IG-4 es donde emerge y se concentra el Yuan Qi del canal (distribuido por el San Jiao), vinculando directamente al Intestino Grueso con su par Yin, el Pulmón. Esta jerarquía le da control profundo sobre todo el sistema Yang Ming y el Jiao Superior. Es además Punto de Comando (Gāo Wǔ) de la Cara y la Boca: referencia clásica para todo trastorno de cara, boca, dientes, ojos, nariz y mandíbula.'
       },
       {
-        title: 'Libera el exterior · expulsa el Viento · regula el Wei Qi',
-        text: 'Función clave en etapas agudas de enfermedades externas (resfriados, gripes). El canal del IG (Metal) está acoplado interior-exterior con el Pulmón (Metal): este sistema Metal gobierna el Exterior del cuerpo incluyendo piel, poros y Wei Qi (qi defensivo). Cuando un patógeno externo (Viento-Frío o Viento-Calor) invade, bloquea la superficie e impide la función del Wei Qi. Como Yuán-Fuente del Yang Ming, IG-4 tiene poderosa acción dispersante y ascendente: activa vigorosamente el Wei Qi — en Viento-Frío «abre» los poros para inducir sudoración y expulsar el Frío; en Viento-Calor «ventila» la superficie para dispersar el Calor. Indicado en resfriado común o gripe en etapa inicial (fiebre, escalofríos, aversión al frío, dolor corporal, estornudos, congestión nasal), cefalea occipital (punto distal principal para cefalea por Viento externo que ataca el canal Taiyang/Vejiga en la nuca).'
+        title: 'Libera el exterior · expulsa el Viento · regula el Wei Qi y la sudoración',
+        text: 'El sistema Metal (Pulmón/IG) gobierna piel, poros y Wei Qi. Cuando Viento-Frío o Viento-Calor bloquean la superficie, IG-4 activa el Wei Qi con acción dispersante: en Viento-Frío abre los poros para sudar y expulsar el frío; en Viento-Calor ventila la superficie para dispersar el calor (resfriado común o gripe inicial con fiebre, escalofríos, aversión al frío, dolor corporal, estornudos, congestión nasal y cefalea occipital). Como destaca Deadman, su combinación clásica IG-4 + R-7 (Fù-liū) permite una regulación bidireccional de la sudoración: induce el sudor si los poros están cerrados por Viento-Frío y lo detiene cuando hay sudoración espontánea o nocturna.'
       },
       {
-        title: 'Aclara el Calor del Yang Ming · alivia el dolor (Punto de Comando · función más famosa)',
-        text: 'El canal del IG asciende por el cuello, cruza la mandíbula, rodea la boca, atraviesa las encías y termina junto a la nariz. El canal Yang Ming, al ser rico en qi y sangre, es una «autopista» para el Calor y el Fuego que ascienden violentamente causando inflamación y dolor. Como Punto de Comando de la cara y Yuán-Fuente, IG-4 tiene capacidad inigualable para drenar el Fuego y el Calor de todo el recorrido del canal en cara y cabeza — antiinflamatorio y analgésico potente. Indicado en dolor de muelas (punto distal más importante para el dolor dental, especialmente de la mandíbula inferior — recorrido del canal), dolor de garganta y amigdalitis (drena el Fuego que inflama la garganta), trastornos faciales (ojos rojos y dolorosos, epistaxis, sinusitis, acné facial por Calor Yang Ming, neuralgia del trigémino, parálisis facial).'
+        title: 'Aclara el Calor del Yang Ming · cara, boca y garganta (función más famosa)',
+        text: 'El canal del IG asciende por el cuello, cruza la mandíbula, rodea la boca, atraviesa las encías y termina junto a la nariz; siendo Yang Ming (abundante qi y sangre), es una vía directa por donde el Calor y el Fuego se elevan. IG-4 actúa como antiinflamatorio y analgésico principal para toda la cabeza anterior: dolor de muelas (especialmente mandíbula inferior), dolor de garganta y amigdalitis, ojos rojos y dolorosos, epistaxis, sinusitis, acné facial por Calor Yang Ming, neuralgia del trigémino y parálisis facial.'
       },
       {
-        title: 'Mueve qi y sangre · detiene el dolor (analgésico general)',
-        text: 'IG-4 es conocido como el «gran eliminador» del dolor en cualquier parte del cuerpo siempre que el dolor se deba a estancamiento de qi y/o sangre. Esto se debe a su pertenencia al canal Yang Ming («abundante qi y sangre») y a su estatus de Yuán-Fuente (fuerte acción movilizadora): su estimulación promueve vigorosamente la circulación de qi y sangre en todos los canales. Combinado con H-3 (Tàichōng) forma «Las Cuatro Puertas» (Sì Guān): H-3 (Yuán del Hígado) abre y mueve el qi en los canales Yin y el Jiao Inferior, IG-4 (Yuán del Yang Ming) abre y mueve el qi en los canales Yang y el Jiao Superior. Juntos desobstruyen el estancamiento en todo el cuerpo aliviando el dolor bajo el principio de que «donde hay libre flujo, no hay dolor». Indicado en dolor de cualquier tipo (cefaleas, dolor abdominal, dismenorrea, dolor articular, dolor crónico por estancamiento), espasmos, calambres y contracciones (al mover qi y sangre nutre y relaja los tendones).'
+        title: 'Mueve qi y sangre · detiene el dolor («Las Cuatro Puertas»)',
+        text: 'Conocido como el «gran eliminador del dolor», su pertenencia al Yang Ming (abundante qi y sangre) y su rango Yuán-Fuente movilizan la circulación en todos los canales bajo el principio «donde hay libre flujo, no hay dolor». Combinado con H-3 (Tàichōng) forma «Las Cuatro Puertas» (Sì Guān): H-3 (Yuán del Hígado) abre los canales Yin y el Jiao Inferior, mientras IG-4 (Yuán del IG) abre los canales Yang y el Jiao Superior. Útil en cefaleas, dolor abdominal, dismenorrea, dolor articular o crónico por estancamiento, así como espasmos, calambres y contracturas.'
       },
       {
         title: 'Induce el parto · regula el útero',
-        text: 'Función derivada de su poderosa capacidad para mover vigorosamente qi y sangre. El útero (Bao Gong) depende del libre flujo de qi y sangre para sus funciones. IG-4 tiene una fuerte acción descendente que puede inducir contracciones uterinas: provoca un fuerte descenso del qi y la sangre hacia el Jiao Inferior — beneficioso para el parto estancado o la amenorrea (ausencia de menstruación por estancamiento de sangre), pero peligroso durante el embarazo. Indicado en parto difícil o prolongado (se usa con B-6 para estimular las contracciones y facilitar el parto), amenorrea por estancamiento de sangre (mueve la sangre estancada para reiniciar la menstruación).'
+        text: 'Por su potente acción descendente sobre qi y sangre hacia el Jiao Inferior, puede desencadenar contracciones uterinas: indicado en parto difícil o prolongado (combinado clásicamente con B-6 para estimular el descenso) y en amenorrea por estancamiento de sangre.'
       },
       {
-        title: '⚠ Contraindicación',
-        text: 'Totalmente contraindicado durante el embarazo debido a su potente efecto de inducir el parto.'
+        title: '⚠ Contraindicación absoluta',
+        text: 'Totalmente contraindicado durante el embarazo debido a su potente efecto descendente capaz de inducir contracciones uterinas y el parto.'
+      },
+      {
+        title: 'Diferencial en el canal · IG-4 vs. IG-11, P-7 e IG-1',
+        text: 'IG-4 lidera la dispersión superficial (resfriados, sudoración con R-7), la cara/boca y la movilización sistémica del Qi (con H-3). Frente a IG-11 (enfriador más profundo del nivel Qi, sangre y piel), IG-4 actúa más en el exterior y en el dolor. Frente a P-7 (descenso pulmonar, tos y nuca), IG-4 abarca más la cara, los dientes y el eje general Qi/Sangre.'
       }
     ]
   },
@@ -1690,7 +1722,7 @@ window.POINT_DETAILS = {
       deqi: 'Distensión profunda con sensación abdominal generalizada'
     },
     combinations: [
-      { points: ['E-25', 'B-15'], use: 'Trastornos intestinales (Mu + Shu del IG)' },
+      { points: ['E-25', 'V-25'], use: 'Trastornos intestinales (pareja Mu + Shu del IG)' },
       { points: ['E-25', 'E-36'], use: 'Diarrea con deficiencia de qi del Jiao Medio' },
       { points: ['E-25', 'SJ-6'], use: 'Estreñimiento por estancamiento de qi' }
     ],
@@ -1709,24 +1741,28 @@ window.POINT_DETAILS = {
       'A 2 cun lateral al ombligo.',
     functions: [
       {
-        title: 'Mu del Intestino Grueso · regulador directo del Fu',
-        text: 'Como punto Mu del Intestino Grueso, refleja y regula directamente las funciones de su órgano Fu. Los puntos Mu se sitúan en tórax o abdomen donde el qi del órgano se concentra: ideales para diagnóstico (sensibilidad al palpar) y para tratar afecciones del órgano, sobre todo las yang.'
+        title: 'Mu del Intestino Grueso · «Pivote Celeste» entre Cielo y Tierra',
+        text: 'Como punto Mu anterior, concentra directamente el qi del Intestino Grueso: ideal para diagnóstico (sensibilidad a la palpación) y tratamiento de afecciones de la víscera. Deadman recalca el significado de «Pivote Celeste» (Tiānshū): situado al nivel del ombligo, articula el Jiao Superior y Medio (Cielo) con el Jiao Inferior (Tierra), haciendo pivotar el qi para separar lo claro (que asciende) de lo turbio (que desciende a la eliminación).'
       },
       {
-        title: 'Regula los intestinos · estancamiento, diarrea y estreñimiento (acción principal)',
-        text: 'Punto Mu del Intestino Grueso: regula directamente sus funciones de descenso y eliminación. Bidireccional — trata tanto exceso como deficiencia. Indicado en diarrea aguda o crónica (especialmente diarrea matinal con dolor periumbilical), estreñimiento, disentería, dolor periumbilical, borborigmos, distensión abdominal y síndrome de intestino irritable.'
+        title: 'Regula los intestinos · acción bidireccional (diarrea y estreñimiento)',
+        text: 'Regula directamente el descenso y la eliminación del Intestino Grueso, tratando tanto exceso como deficiencia: diarrea aguda o crónica (especialmente diarrea matinal con dolor periumbilical — la moxa indirecta con sal sobre Ren-8 más aguja en E-25 bilateral es técnica clásica para vacío de Yang), estreñimiento, disentería, dolor periumbilical, borborigmos, distensión abdominal y síndrome de intestino irritable.'
       },
       {
         title: 'Aclara Calor-Humedad · disentería',
-        text: 'Especialmente eficaz para Calor-Humedad acumulado en los intestinos: heces malolientes con moco y sangre, ardor anal, tenesmo, fiebre. El sangrado en la zona o la moxa según el cuadro.'
+        text: 'Muy eficaz cuando el Calor-Humedad se estanca en la mucosa intestinal: heces malolientes con moco y sangre, ardor anal, tenesmo y fiebre. El sangrado local o la moxa se eligen según el predominio de Calor o Frío en el cuadro.'
       },
       {
-        title: 'Regula el qi · alivia el estancamiento',
-        text: 'Como pivote del Jiao Medio (su nombre «Pivote Celeste» alude a esta función), mueve el qi estancado de toda la región abdominal. Indicado en distensión abdominal, dolor cólico, plenitud y eructos por estancamiento de qi o de alimentos.'
+        title: 'Regula el qi · alivia el estancamiento abdominal',
+        text: 'Como pivote central del abdomen, moviliza el qi y la retención alimentaria estancada en todo el Jiao Medio y el abdomen bajo: distensión abdominal, dolor cólico, plenitud y eructos.'
       },
       {
-        title: 'Regula la menstruación',
-        text: 'Punto importante para irregularidades menstruales por estancamiento o Calor-Humedad en el Jiao Inferior. Indicado en dismenorrea, amenorrea, masas abdominales, leucorrea y trastornos fértiles relacionados con desarmonía Hígado-Bazo o Calor-Humedad pélvica.'
+        title: 'Regula la menstruación y el Jiao Inferior',
+        text: 'Por su ubicación en la frontera con el Jiao Inferior y su relación con la sangre abundante del canal Yang Ming (Estómago), desbloquea estancamiento de Qi/Sangre y Humedad-Calor pélvica: indicado en dismenorrea, amenorrea, masas abdominales, leucorrea y trastornos fértiles ligados a desarmonía Hígado-Bazo o Calor-Humedad en la pelvis.'
+      },
+      {
+        title: 'Diferencial clínico · E-25 vs. V-25 (pareja Shu-Mu)',
+        text: 'Frente a V-25 (Shu dorsal en L4, preferente en cuadros crónicos, debilidad lumbar baja o hemorroides), E-25 (Mu anterior) sobresale en cuadros agudos, exceso/Humedad-Calor intestinal, dolor periumbilical y desórdenes ginecológicos. Combinados (E-25 + V-25) forman la pareja clásica Shu-Mu del Intestino Grueso.'
       }
     ]
   },
@@ -7055,16 +7091,20 @@ window.POINT_DETAILS = {
       'A 1,5 cun lateral al borde inferior de la apófisis espinosa de la 4.ª vértebra lumbar (L4), al nivel de las crestas ilíacas.',
     functions: [
       {
-        title: 'Shu del Intestino Grueso · regula el tránsito',
-        text: 'Regula la función del Intestino Grueso desde el dorso: trata tanto el estreñimiento como la diarrea, la disentería, la distensión y el dolor abdominal y los borborigmos.'
+        title: 'Shu Dorsal del Intestino Grueso · acceso directo por la columna (L4)',
+        text: 'Los Shu Dorsales transportan el qi directamente hacia su órgano o víscera correspondiente desde la espalda. Situado a 1,5 cun lateral al borde inferior de L4 (línea de las crestas ilíacas), V-25 regula el tránsito del Intestino Grueso en cuadros tanto agudos como crónicos: estreñimiento, diarrea, disentería, distensión, dolor abdominal y borborigmos.'
       },
       {
-        title: 'Elimina el estancamiento intestinal',
-        text: 'Desbloquea la acumulación y el estancamiento en los intestinos, restaurando la transmisión y la eliminación de los residuos.'
+        title: 'Elimina el estancamiento intestinal y beneficia el ano',
+        text: 'Desbloquea la acumulación y el estancamiento de qi, calor o humedad en el colon restaurando la transmisión y eliminación de residuos. Al aliviar la presión y el estancamiento en la porción baja del intestino grueso (y por su cercanía al segmento lumbosacro), apoya también el tratamiento de las hemorroides.'
       },
       {
-        title: 'Punto local · lumbago y ciática',
-        text: 'Por su situación a la altura de L4, es uno de los puntos más importantes para el dolor lumbar bajo, la rigidez lumbosacra y la ciática con irradiación a la pierna.'
+        title: 'Punto local · lumbago bajo y ciática',
+        text: 'Por su posición estructural exacta sobre la charnela lumbar baja (L4), Deadman lo destaca como uno de los puntos locales más importantes para el lumbago, la rigidez lumbosacra y la ciática con dolor irradiado hacia la nalga y la pierna.'
+      },
+      {
+        title: 'Diferencial clínico · V-25 vs. E-25 y V-23',
+        text: 'Frente a E-25 (Mu anterior, más potente en Humedad-Calor aguda, dolor periumbilical y ginecología), V-25 se prioriza en cuadros intestinales crónicos o acompañados de lumbalgia y hemorroides; juntos (E-25 + V-25) forman la pareja Shu-Mu del Intestino Grueso. Frente a V-23 (en L2, raíz del Yang y Yin de Riñón), V-25 (L4) actúa de forma más local sobre la zona lumbosacra baja, el trayecto ciático y la motilidad colónica.'
       }
     ]
   },
