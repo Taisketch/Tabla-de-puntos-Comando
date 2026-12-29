@@ -5498,7 +5498,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Extingue Viento · restaura la conciencia',
-        text: 'Como Jing-Pozo, se utiliza en emergencias para abrir los orificios. El «Viento» a menudo se genera por «Calor extremo»; al eliminar el Calor (Fuego), VB-44 ayuda indirectamente a extinguir el Viento interno que causa espasmos o colapso. Indicado en enfermedades febriles agudas sin sudoración, pérdida de conciencia o síncope (para reanimar, similar a otros Jing-Pozo).'
+        text: 'Como Jing-Pozo, se utiliza en emergencias para abrir los orificios. El «Viento» a menudo se genera por «Calor extremo»; al eliminar el Calor (Fuego), VB-44 ayuda indirectamente a extinguir el Viento interno que causa espasmos o colapso. Indicado en enfermedades febriles agudas sin sudoración, pérdida de conciencia o síncope (combinar con DU-26 para reanimar, similar a otros Jing-Pozo).'
+      },
+      {
+        title: 'Diferencial en el canal · VB-44 vs. VB-43 y VB-38',
+        text: 'VB-44 (Jing-Pozo Metal + sangrado) es la elección aguda en pesadillas por Fuego de VB (con H-2), migraña explosiva (con VB-43), fiebre sin sudoración y reanimación; frente a VB-43 (Ying-Manantial Agua, mejor para enfriar oídos, ojos y migraña sin sangrado) y VB-38 (Jing-Río Hijo, gran drenador de Fuego/Yang crónico o recurrente en migraña unilateral).'
       }
     ]
   },
@@ -5555,6 +5559,10 @@ window.POINT_DETAILS = {
       {
         title: 'Activa el canal · alivia dolor local y distal',
         text: 'Como punto distal en el pie, fuerte acción para mover qi y sangre a lo largo de todo el meridiano. Indicado en dolor, enrojecimiento e hinchazón entre el 4.º y 5.º dedo del pie (punto local), ciática y dolor en la cara lateral de la pierna y la cadera a lo largo del Shao Yang (punto distal).'
+      },
+      {
+        title: 'Diferencial en el canal · VB-43 vs. VB-44, VB-41 y VB-38',
+        text: 'Elige VB-43 (Ying-Manantial Agua) cuando predomina Calor agudo en oídos (con SJ-3), ojos, mejilla o migraña con mareos (con H-2 o VB-44); frente a VB-44 (urgencia/sangrado y pesadillas), VB-41 (Dài Mài, trastornos mamarios/ginecológicos y lagrimeo) y VB-38 (sedación de Fuego/Yang profundo y fiebres alternas).'
       }
     ]
   },
@@ -5566,7 +5574,7 @@ window.POINT_DETAILS = {
     clinicalKey: '<b>Shu-Arroyo</b>, <b>Madera</b> (Punto Raíz) y <em>Punto Maestro del Dài Mài</em>. Regula la cintura, los costados y los ojos. Pareja clásica con SJ-5.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el dorso hacia arriba.',
-      'Localizar la <b>unión del 4.º y 5.º metatarsiano</b> hacia la muñeca del pie.',
+      'Localizar la <b>unión del 4.º y 5.º metatarsiano</b> hacia el tobillo.',
       'Deslizar el dedo distal: cae en una <b>depresión</b> justo distal a esa unión.',
       'El punto se aloja <em>lateral al tendón</em> del extensor largo del 5.º dedo.'
     ],
@@ -5619,6 +5627,10 @@ window.POINT_DETAILS = {
       {
         title: 'Combinación clásica con SJ-5 (Wàiguān)',
         text: 'VB-41 + SJ-5 forman una de las ocho parejas de los Vasos Extraordinarios: activa simultáneamente el Yang Wei Mai (que gobierna el Exterior) y el Dài Mài (que gobierna cintura y costados). Pareja maestra para tratar desórdenes del canal Shao Yang (Sanjiao y Vesícula Biliar): aclara Calor, mueve el qi y resuelve el estancamiento en costados, cuello, hombros y cabeza.'
+      },
+      {
+        title: 'Diferencial en el canal · VB-41 vs. VB-34, VB-40 y VB-38',
+        text: 'VB-41 (Madera Raíz + Dài Mài) lidera en trastornos laterales con componente mamario, ginecológico/leucorrea, cintura o lagrimeo ocular (especialmente junto con SJ-5); frente a VB-34 (tendones, Humedad-Calor biliar y estancamiento digestivo), VB-40 (Yuán-Fuente para órgano VB, tobillo e indecisión) y VB-38 (Fuego puro y migraña unilateral).'
       }
     ]
   },
@@ -5674,7 +5686,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Activa el canal · cuerpo lateral y extremidades',
-        text: 'El canal domina la cara lateral del cuerpo. Crucial para tratar dolor y obstrucción (síndrome Bi) en zona lumbar, cadera y pierna. Por su conexión con el Dài Mài a través del sistema VB, también es efectivo para dolor en la cintura. Indicado en dolor lumbar y ciática (especialmente irradiación lateral hacia rodilla y tobillo externo), dolor en axila y fosa supraclavicular (el canal interno pasa por estas zonas — alivia inflamación y escrófula), dolor en la cara lateral de la extremidad inferior (peroné y maléolo externo).'
+        text: 'El canal domina la cara lateral del cuerpo. Crucial para tratar dolor y obstrucción (síndrome Bi) en zona lumbar, cadera y pierna. Por su conexión con el Dài Mài a través del sistema VB, también es efectivo para dolor en la cintura. Indicado en dolor lumbar y ciática (especialmente irradiación lateral hacia rodilla y tobillo externo; combinar con VB-34), dolor en axila y fosa supraclavicular (el canal interno pasa por estas zonas — alivia inflamación y escrófula), dolor en la cara lateral de la extremidad inferior (peroné y maléolo externo).'
+      },
+      {
+        title: 'Diferencial en el canal · VB-38 vs. VB-34, VB-40 y VB-43',
+        text: 'VB-38 (Punto Hijo Fuego) es la herramienta principal de sedación del canal para migraña unilateral pulsátil (con VB-20), sabor amargo (con H-3) y ascenso intenso de Fuego/Yang de VB; frente a VB-34 (tendones y Humedad-Calor biliar), VB-40 (regulación equilibrada del órgano VB y tobillo) y VB-43 (más distal y enfriador en oídos y ojos).'
       }
     ]
   },
@@ -5706,7 +5722,7 @@ window.POINT_DETAILS = {
     },
     combinations: [
       { points: ['VB-34', 'SJ-6'], use: 'Dragar el Shao Yang — dolor costal, estreñimiento' },
-      { points: ['VB-34', 'GB-39'], use: 'Tendones y debilidad de pierna' },
+      { points: ['VB-34', 'VB-39'], use: 'Tendones y debilidad de pierna' },
       { points: ['VB-34', 'H-3'], use: 'Irritabilidad y dolor de costados' }
     ],
     clinicalNote: 'Como <b>Punto de Reunión de los Tendones</b>, es el punto más importante del cuerpo para nutrir, relajar y reparar tendones, ligamentos y cartílagos — esencial en rigidez, espasmos y rehabilitación motora.',
@@ -5735,6 +5751,10 @@ window.POINT_DETAILS = {
       {
         title: 'Armoniza el Shao Yang · alternancia de frío y calor',
         text: 'Cuando un patógeno se aloja «a medio interior, medio exterior» (nivel Shao Yang), el cuerpo lucha (fiebre) y luego se retira (escalofríos). VB-34 regula el flujo profundo del canal Shao Yang ayudando a expulsar el patógeno residual y armonizar el interior con el exterior. Indicado en fiebre y escalofríos alternados, sabor amargo y garganta seca (síndrome clásico de Shao Yang).'
+      },
+      {
+        title: 'Diferencial en el canal · VB-34 vs. VB-40, VB-38 y VB-36',
+        text: 'VB-34 (He-Mar + Hui de los Tendones) es el pilar sistémico para cualquier trastorno de tendones o espasticidad (con VB-39), Humedad-Calor hepatobiliar y estancamiento costal/estreñimiento (con SJ-6); frente a VB-40 (Yuán-Fuente para tobillo y debilidad emocional/decisión de la VB), VB-38 (migraña por Fuego) y VB-36 (Xi-Hendidura para dolor agudo súbito del canal).'
       }
     ]
   },
@@ -5786,7 +5806,7 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Activa el canal · alivia el dolor de la extremidad inferior',
-        text: 'Como punto situado en la cara lateral de la pierna, fuerte acción local para mover qi y sangre a lo largo del canal Shao Yang. Vital para desobstruir estancamiento y síndrome Bi en esta zona. La palpación de los puntos Colaterales o Hendidura ayuda a diagnosticar la naturaleza del estancamiento. Indicado en dolor, parestesia e hinchazón en la pierna (especialmente cara lateral y tobillo — síndrome Bi de Viento-Humedad), parálisis de las extremidades inferiores (fuerte acción sobre el canal y la conexión Luo para tratar atrofia y pérdida de uso motor).'
+        text: 'Como punto situado en la cara lateral de la pierna, fuerte acción local para mover qi y sangre a lo largo del canal Shao Yang. Vital para desobstruir estancamiento y síndrome Bi en esta zona. El Ling Shu añade el síndrome clásico del Luo de la VB: en exceso produce síncope y frialdad de las extremidades; en deficiencia, debilidad y flacidez de las piernas sin poder levantarse. Indicado en dolor, parestesia e hinchazón en la pierna (especialmente cara lateral y tobillo — síndrome Bi de Viento-Humedad), parálisis de las extremidades inferiores.'
       },
       {
         title: 'Dispersa la plenitud en pecho y costados',
@@ -5794,7 +5814,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Trata bocio e inflamación (acción distal)',
-        text: 'Aunque su función principal es ocular, VB-37 se usa tradicionalmente para tratar el bocio (inflamación o hipertrofia de la tiroides). El bocio se asocia a estasis de qi y sangre con acumulación de Flema por estancamiento de Hígado. Al activar el qi de Hígado/VB (Madera), VB-37 indirectamente disuelve la Flema y el estancamiento en el cuello — principio del «tratamiento de la enfermedad en el punto distante». Indicado en bocio simple y nódulos linfáticos cervicales inflamados.'
+        text: 'Aunque su función principal es ocular, VB-37 se usa tradicionalmente para tratar el bocio (inflamación o hipertrofia de la tiroides). El bocio se asocia a estasis de qi y sangre con acumulación de Flema por estancamiento de Hígado. Al activar el qi de Hígado/VB (Madera), VB-37 indirectamente disuelve la Flema y el estancamiento en el cuello — principio del «tratamiento de la enfermedad en el punto distante». Indicado en bocio simple y nódulos linfáticos cervicales inflamados (combinar con SJ-3).'
+      },
+      {
+        title: 'Diferencial en el canal · VB-37 vs. VB-41, VB-38 y VB-34',
+        text: 'VB-37 (Luo) es el punto distal número uno del canal para enfermedades oculares crónicas y degenerativas (ceguera nocturna con V-2, nervio óptico, vista cansada vía puente al Hígado con H-3) y bocio; frente a VB-41 (lagrimeo, Dài Mài y mamas), VB-38 (migraña por Fuego) y VB-34 (tendones e ictericia).'
       }
     ]
   },
@@ -5851,6 +5875,10 @@ window.POINT_DETAILS = {
       {
         title: 'Regula el qi de VB · calma el Shen',
         text: 'Aunque es menos prominente que en otros puntos, el estancamiento agudo del qi de la Vesícula Biliar puede agitar el Espíritu causando irritabilidad o comportamiento maníaco. Al liberar la «acumulación» aguda en el canal, se reduce la presión interna que perturba al Shen. Indicado en manía y agitación (drena el Fuego de VB que causa trastornos mentales agudos), dolor abdominal por estancamiento de qi en los órganos del Jiao Medio.'
+      },
+      {
+        title: 'Diferencial en el canal · VB-36 vs. VB-34, VB-37 y VB-38',
+        text: 'Elige VB-36 (Xi-Hendidura) para dolor agudo súbito en el trayecto lateral (cuello con VB-20, hipocondrio con H-3, peroné), atrofia lateral de la pierna (con VB-34) o Calor-Tóxico cutáneo agudo; frente a VB-34 (tendones crónicos e ictericia), VB-37 (ojos) y VB-38 (migraña unilateral por Fuego).'
       }
     ]
   },
@@ -5910,7 +5938,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Regula el qi del Shao Yang · deficiencia y exceso',
-        text: 'El Dr. Wang Yu-Yi destaca el uso de VB-40 para tonificar el qi de la Vesícula Biliar cuando hay signos de deficiencia (timidez, falta de coraje, dificultad para tomar decisiones, hinchazón blanda en el punto): al estimular el Yuán-Fuente en tonificación se conecta con el Yuan Qi para reforzar la función mental y decisiva. En exceso (manía, ira) se usa para drenar. Indicado en timidez, miedo e indecisión (fortalece el espíritu y la decisión), edema en la región del tobillo externo (deficiencia de qi que no mueve los fluidos).'
+        text: 'El Dr. Wang Yu-Yi destaca el uso de VB-40 para tonificar el qi de la Vesícula Biliar cuando hay signos de deficiencia (timidez, falta de coraje, dificultad para tomar decisiones, hinchazón blanda en el punto): al estimular el Yuán-Fuente en tonificación se conecta con el Yuan Qi para reforzar la función mental y decisiva. En exceso (manía, ira) se usa para drenar. Indicado en timidez, miedo e indecisión (fortalece el espíritu y la decisión), edema en la región del tobillo externo (deficiencia de qi que no mueve los fluidos) y, en el registro clásico (Deadman), opacidad visual o cataratas por vacío o calor del canal.'
+      },
+      {
+        title: 'Diferencial en el canal · VB-40 vs. VB-34, VB-41 y VB-38',
+        text: 'VB-40 (Yuán-Fuente) destaca en esguince del tobillo externo (con B-6), colecistitis o cálculos (con VB-34) y falta de coraje o indecisión por deficiencia de VB; frente a VB-34 (He-Mar de tendones y Humedad-Calor sistémica), VB-41 (Dài Mài, mamas y ginecología) y VB-38 (sedación pura de migraña).'
       }
     ]
   },
@@ -5973,6 +6005,10 @@ window.POINT_DETAILS = {
       {
         title: 'Reanima · restaura la conciencia',
         text: 'Función primordial de todos los Jing-Pozo. Un desmayo o pérdida de conciencia (p. ej. golpe de calor) se considera cierre repentino de los orificios y colapso del flujo de qi. La estimulación fuerte (punción o sangrado) provoca un «shock» energético que reabre los orificios y reinicia la circulación de qi y sangre — desfibrilador para el sistema de canales en emergencia. Indicado en desmayo, síncope y golpe de calor (punción fuerte para reanimar de forma inmediata).'
+      },
+      {
+        title: 'Diferencial en el canal · H-1 vs. H-2, H-6 y B-1',
+        text: 'H-1 (Jing-Pozo Madera Raíz + moxa) es insustituible en hernias (Shan) por Frío o estancamiento (con Ren-4), prolapso uterino (con DU-20) y metrorragia aguda (en sinergia con B-1); frente a H-2 (drenaje de Fuego puro ascendente a cabeza y ojos) y H-6 (Xi-Hendidura para sangrado uterino por Calor y cólico herniario agudo).'
       }
     ]
   },
@@ -6033,6 +6069,10 @@ window.POINT_DETAILS = {
       {
         title: 'Enfría la sangre · detiene hemorragias',
         text: 'El Hígado almacena la sangre. Cuando el Fuego del Hígado arde, este Calor puede transmitirse a la sangre que el Hígado alberga: la «sangre caliente» se vuelve agitada, circula más rápida e imprudentemente, daña los vasos y se extravasa causando hemorragias. Como punto Fuego, H-2 tiene conexión directa con el Calor: al estimularlo, enfría el Hígado y por extensión la sangre que almacena — el movimiento se vuelve más lento y ordenado, la sangre se contiene en los vasos y el sangrado se detiene. Indicado en hemorragia uterina (menorragia) con sangre de color rojo vivo (signo típico de Calor en la Sangre).'
+      },
+      {
+        title: 'Diferencial en el canal · H-2 vs. H-3 y H-8',
+        text: 'Elige H-2 (Punto Hijo Fuego) cuando predomina Fuego agudo o exceso ardiente del Hígado (ojos rojos con VB-20, ira explosiva, cefalea pulsátil, hipertensión o Calor por vacío con R-2, sangrado rojo vivo); frente a H-3 (Yuán-Fuente más equilibrado para estancamiento de qi, estrés y Hígado-Bazo; combinables H-2 + H-3) y H-8 (Punto Madre para nutrir sangre y yin del Hígado en deficiencia).'
       }
     ]
   },
@@ -6058,7 +6098,7 @@ window.POINT_DETAILS = {
     ],
     technique: {
       depth: '0,5–0,8 cun',
-      direction: 'Perpendicular o hacia V-60',
+      direction: 'Perpendicular o hacia R-1',
       moxa: 'Permitida',
       deqi: 'Distensión local irradiada al pie'
     },
@@ -6093,6 +6133,10 @@ window.POINT_DETAILS = {
       {
         title: 'Combinación maestra · Las Cuatro Puertas (Sì Guān)',
         text: 'H-3 (Tàichōng) + IG-4 (Hégǔ) = «Las Cuatro Puertas». IG-4 es el Yuán-Fuente del canal del Intestino Grueso (Yang Ming de la mano), canal con abundante qi y sangre. H-3 abre la circulación en la parte inferior del cuerpo y en los órganos Zang; IG-4 lo hace en la parte superior y en la superficie. Juntos crean un potente torbellino que moviliza qi y sangre por todo el cuerpo de manera global. Combinación inigualable para aliviar el dolor, calmar la mente y tratar cualquier condición causada por el estancamiento generalizado.'
+      },
+      {
+        title: 'Diferencial en el canal · H-3 vs. H-2, H-8 y H-5',
+        text: 'H-3 (Yuán-Fuente) es el regulador universal del canal para estancamiento de qi de Hígado (con VB-34), desarmonía Hígado-Bazo, hipertensión (con VB-20) y dolor sistémico (Las Cuatro Puertas con IG-4); frente a H-2 (más enfriador en Fuego explosivo), H-8 (más nutritivo en deficiencia de sangre/yin) y H-5 (más focalizado en Humedad-Calor genital y túnel carpiano).'
       }
     ]
   },
@@ -6148,7 +6192,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Beneficia los tendones y los huesos',
-        text: 'Función característica de los Jing-Río. El Hígado gobierna los tendones, el Riñón gobierna los huesos: para estar sanos necesitan ser nutridos constantemente por el qi y la sangre de los canales. En los Jing-Río como H-4, el qi del canal ya es lo suficientemente robusto y profundo como para irrigar y nutrir estas estructuras. La punción tiene efecto trófico directo sobre tendones y huesos de la zona, especialmente alrededor del tobillo. Indicado en dolor y rigidez en el tobillo (punto local y distal excelente para artritis, esguinces o tendinitis — mejora la nutrición de tendones y ligamentos), debilidad en las piernas y dificultad para caminar (al fortalecer tendones y huesos, mejora la fuerza y la estabilidad).'
+        text: 'Función característica de los Jing-Río. El Hígado gobierna los tendones, el Riñón gobierna los huesos: para estar sanos necesitan ser nutridos constantemente por el qi y la sangre de los canales. En los Jing-Río como H-4, el qi del canal ya es lo suficientemente robusto y profundo como para irrigar y nutrir estas estructuras. La punción tiene efecto trófico directo sobre tendones y huesos de la zona, especialmente alrededor del tobillo. Indicado en dolor y rigidez en el tobillo (con B-5; punto local y distal excelente para artritis, esguinces o tendinitis — mejora la nutrición de tendones y ligamentos), debilidad en las piernas y dificultad para caminar (al fortalecer tendones y huesos, mejora la fuerza y la estabilidad).'
+      },
+      {
+        title: 'Diferencial en el canal · H-4 vs. H-3, H-1 y H-5',
+        text: 'Elige H-4 (Jing-Río Metal) cuando el estancamiento de qi o Frío en el canal del Hígado obstruye la micción (con Ren-3), la esfera seminal/genital o el tobillo anterior (especialmente con moxa); frente a H-3 (regulación global del Hígado), H-1 (urgencia en hernias y metrorragia) y H-5 (Humedad-Calor genital con prurito).'
       }
     ]
   },
@@ -6205,6 +6253,10 @@ window.POINT_DETAILS = {
       {
         title: 'Relaja los tendones · invigora los colaterales',
         text: 'El Hígado gobierna los tendones, proveyéndoles la nutrición de la sangre para que sean flexibles y fuertes. Como He-Mar tiene fuerte influencia sobre todo el canal; como Agua tiene capacidad de «humedecer» los tendones. La estimulación de H-8 aumenta el flujo de sangre y yin hacia los tendones — no solo en la rodilla, sino en todo el cuerpo: los relaja, alivia rigidez y calma espasmos. Su ubicación en la articulación de la rodilla lo hace particularmente efectivo para problemas locales. Indicado en dolor y rigidez en la rodilla (punto local clave para dolor en la cara medial y artritis reumatoide — nutre y desinflama los tendones), contracturas, calambres y espasmos (al nutrir la sangre del Hígado, relaja la tensión y detiene los espasmos), dolor de pene y hernia (relaja la tensión en los tendones del canal del Hígado).'
+      },
+      {
+        title: 'Diferencial en el canal · H-8 vs. H-3, H-5 y R-10',
+        text: 'H-8 (Punto Madre Agua) es el gran punto del canal para nutrir la Sangre y el Yin del Hígado (ojos secos o borrosos con R-3, trastornos menstruales con B-6, tendones rígidos y rodilla medial) además de lavar Humedad-Calor genital; frente a H-3 (mover estancamiento de qi), H-5 (Luo enfocado en prurito/eccema genital y túnel carpiano) y R-10 (retención urinaria aguda del Riñón).'
       }
     ]
   },
@@ -6221,7 +6273,7 @@ window.POINT_DETAILS = {
       'El punto se aloja sobre la cara medial de la tibia, a 5 cun del maléolo.'
     ],
     indications: [
-      'Prurito genital, eczema escrotal, leucorrea',
+      'Prurito genital, eccema escrotal, leucorrea',
       'Inflamación testicular, uretritis',
       'Hernia, dolor abdominal inferior',
       'Menstruación irregular, dismenorrea',
@@ -6252,7 +6304,7 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Elimina Humedad-Calor del Jiao Inferior (acción principal)',
-        text: 'El canal del Hígado rodea íntimamente los genitales externos. La «Humedad-Calor» se manifiesta en el Jiao Inferior como inflamación (Calor) combinada con secreciones, hinchazón y pesadez (Humedad). El estancamiento crónico del qi del Hígado puede generar Calor; si este Calor se combina con debilidad subyacente del Bazo para transformar fluidos, se crea el ambiente perfecto para Humedad-Calor. Como Luo, H-5 «drena» (como su nombre indica) los patógenos de los colaterales del canal del Hígado — actúa como un punto de drenaje linfático para la región urogenital, moviendo el estancamiento y eliminando la combinación tóxica. Indicado en prurito genital, eczema en el escroto y leucorrea (secreciones amarillentas y malolientes — drena los patógenos del canal aliviando inflamación y picazón muy eficazmente), inflamación testicular y uretritis (desobstruye el canal y enfría el Calor como antiinflamatorio local a distancia).'
+        text: 'El canal del Hígado rodea íntimamente los genitales externos. La «Humedad-Calor» se manifiesta en el Jiao Inferior como inflamación (Calor) combinada con secreciones, hinchazón y pesadez (Humedad). El estancamiento crónico del qi del Hígado puede generar Calor; si este Calor se combina con debilidad subyacente del Bazo para transformar fluidos, se crea el ambiente perfecto para Humedad-Calor. Como Luo, H-5 «drena» (como su nombre indica) los patógenos de los colaterales del canal del Hígado — actúa como un punto de drenaje linfático para la región urogenital, moviendo el estancamiento y eliminando la combinación tóxica. El Ling Shu recoge el síndrome clásico del Luo del Hígado: en exceso produce erección persistente (priapismo); en deficiencia, prurito genital súbito; en contraflujo, hinchazón testicular y hernia. Indicado en prurito genital, eccema en el escroto y leucorrea (combinar con R-10), inflamación testicular y uretritis (con Ren-3).'
       },
       {
         title: 'Regula el qi del Hígado · trata el estancamiento del Jiao Inferior',
@@ -6260,7 +6312,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Síndrome del túnel carpiano · resonancia Jueyin–Jueyin',
-        text: 'Aplicación clínica moderna basada en la teoría de canales. El síndrome del túnel carpiano afecta la muñeca, por donde pasa el canal del Pericardio (Jueyin de la mano); el canal del Hígado es el Jueyin del pie. Ambos pertenecen al mismo nivel energético (Jueyin) — existe fuerte conexión y resonancia entre los canales del mismo nombre en parte superior e inferior del cuerpo. Cuando hay estancamiento de qi y sangre en el canal del Pericardio en la muñeca, este bloqueo puede reflejarse o tratarse a través de su canal «hermano» en la pierna. Como Luo, H-5 es excelente para desobstruir los colaterales y mover el estancamiento crónico — desbloquea el estancamiento en el canal del Pericardio a distancia. Indicado en dolor, adormecimiento y hormigueo en la muñeca y mano (la palpación de H-5 a menudo revela sensibilidad extrema en pacientes con esta condición, confirmando la conexión Jueyin–Jueyin).'
+        text: 'Aplicación clínica moderna basada en la teoría de canales. El síndrome del túnel carpiano afecta la muñeca, por donde pasa el canal del Pericardio (Jueyin de la mano); el canal del Hígado es el Jueyin del pie. Ambos pertenecen al mismo nivel energético (Jueyin) — existe fuerte conexión y resonancia entre los canales del mismo nombre en parte superior e inferior del cuerpo. Cuando hay estancamiento de qi y sangre en el canal del Pericardio en la muñeca, este bloqueo puede reflejarse o reflejar su tratamiento a través de su canal «hermano» en la pierna. Como Luo, H-5 es excelente para desobstruir los colaterales y mover el estancamiento crónico — desbloquea el estancamiento en el canal del Pericardio a distancia (combinar con Pc-7). Indicado en dolor, adormecimiento y hormigueo en la muñeca y mano (la palpación de H-5 a menudo revela sensibilidad extrema en pacientes con esta condición, confirmando la conexión Jueyin–Jueyin).'
+      },
+      {
+        title: 'Diferencial en el canal · H-5 vs. H-8, H-3 y H-6',
+        text: 'H-5 (Luo) es primera opción en prurito genital/eccema escrotal, globus hystericus y síndrome del túnel carpiano a distancia (resonancia Jueyin con Pc-7); frente a H-8 (deficiencia de sangre/yin y rodilla medial), H-3 (estancamiento sistémico) y H-6 (metrorragia aguda y dolor herniario intenso).'
       }
     ]
   },
@@ -6312,7 +6368,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Mueve el qi del Hígado · alivia dolor agudo',
-        text: 'Función principal de todos los Xi. El dolor agudo y severo se entiende como bloqueo repentino y completo del flujo de qi y sangre en un canal — como una presa que se rompe y bloquea un río. Como punto donde se acumula la energía del canal del Hígado, H-6 actúa como punto de descompresión: su punción tiene efecto vigoroso y penetrante que rompe el estancamiento y restablece la circulación de forma inmediata. Al liberar el bloqueo, el dolor (no es más que el «grito» del tejido privado de qi y sangre) cesa. Indicado en hernia con dolor agudo (trastorno Shan — cuando una hernia se vuelve dolorosa y tensa por estancamiento agudo en el canal: H-6 es punto de primera elección para aliviar el dolor agudo de la hernia), dolor abdominal inferior agudo (cólicos o dolores punzantes por estancamiento agudo del qi del Hígado — alivio rápido).'
+        text: 'Función principal de todos los Xi. El dolor agudo y severo se entiende como bloqueo repentino y completo del flujo de qi y sangre en un canal — como una presa que se rompe y bloquea un río. Como punto donde se acumula la energía del canal del Hígado, H-6 actúa como punto de descompresión: su punción tiene efecto vigoroso y penetrante que rompe el estancamiento y restablece la circulación de forma inmediata. Al liberar el bloqueo, el dolor (no es más que el «grito» del tejido privado de qi y sangre) cesa. Indicado en hernia con dolor agudo (trastorno Shan — combinar con H-1 cuando una hernia se vuelve dolorosa y tensa por estancamiento agudo en el canal), dolor abdominal inferior agudo (cólicos o dolores punzantes por estancamiento agudo del qi del Hígado — alivio rápido), diarrea y dolor o entumecimiento de la pierna.'
+      },
+      {
+        title: 'Diferencial en el canal · H-6 vs. H-1, H-5 y B-8',
+        text: 'H-6 (Xi-Hendidura) es la válvula de urgencia en metrorragia aguda por estancamiento/Calor (con B-1 o Ren-4) y dolor agudo de hernia (Shan); frente a H-1 (Jing-Pozo distal, ideal con moxa en hernias por Frío y metrorragia), H-5 (Humedad-Calor genital) y B-8 (Xi del Bazo, líder en dismenorrea aguda por estasis con coágulos).'
       }
     ]
   },
@@ -6897,8 +6957,8 @@ window.POINT_DETAILS = {
       'Directamente bajo el pezón, en el 7.º espacio intercostal (un espacio por debajo de H-14).',
     functions: [
       {
-        title: 'Mu de la Vesícula Biliar · resuelve Humedad-Calor',
-        text: 'Como punto de Alarma de la VB, drena la Humedad-Calor que se acumula en el Hígado y la Vesícula. Punto principal para la ictericia, el sabor amargo en la boca y los patrones de colecistitis y litiasis biliar.'
+        title: 'Mu de la Vesícula Biliar · «Sol y Luna» (claridad biliar)',
+        text: 'Deadman explica su potencia hepatobiliar desde su ubicación exacta: en el 7.º espacio intercostal (un espacio bajo H-14), directamente sobre la vesícula y en cruce con los canales del Bazo y el Yang Wei Mai. Como punto de Alarma («Sol y Luna» = Míng, claridad), drena la Humedad-Calor acumulada en el Hígado y la Vesícula: punto principal para ictericia, sabor amargo en la boca, colecistitis y litiasis biliar (combinar con VB-34, H-14 o en pareja Mu-Shu con V-19). Precaución: punción oblicua y superficial siguiendo el espacio intercostal (pleura/hígado).'
       },
       {
         title: 'Armoniza Hígado-Vesícula y el Jiao Medio',
@@ -6907,6 +6967,10 @@ window.POINT_DETAILS = {
       {
         title: 'Mueve el qi estancado de la Vesícula',
         text: 'Dispersa el estancamiento del qi de la VB que produce suspiros, irritabilidad, opresión en el costado y tensión emocional, restaurando la capacidad de «decisión» propia de la víscera.'
+      },
+      {
+        title: 'Diferencial clínico · VB-24 vs. V-19, H-14 y VB-34',
+        text: 'Elige VB-24 como punto anterior de elección en ictericia, colecistitis/cálculos biliares y regurgitación ácida por Humedad-Calor de VB; frente a V-19 (Shu Dorsal en T10; pareja Mu-Shu VB-24 + V-19), H-14 (1 espacio arriba, más centrado en estancamiento de qi hepático, mamas y estasis sanguínea costal) y VB-34 (punto distal base del canal para bilis y tendones).'
       }
     ]
   },
@@ -6955,20 +7019,24 @@ window.POINT_DETAILS = {
       'Directamente bajo el pezón, en el 6.º espacio intercostal.',
     functions: [
       {
-        title: 'Mu del Hígado · dispersa el qi estancado',
-        text: 'Como punto de Alarma del Hígado, es el punto principal para liberar el estancamiento de su qi: dolor y distensión en el hipocondrio y los costados, opresión torácica, suspiros, irritabilidad y tensión emocional.'
+        title: 'Mu del Hígado · «Puerta del Ciclo» (cierre diario de los 12 canales)',
+        text: 'Deadman resalta su ubicación en el 6.º espacio intercostal (reunión con el Bazo y el Yin Wei Mai, y último punto del ciclo diario de los 12 canales): libera el estancamiento de qi del Hígado en pecho y costado (dolor y distensión en hipocondrio, opresión torácica, suspiros, irritabilidad y tensión emocional; combinar con H-3, VB-34 o en pareja Mu-Shu con V-18). Precaución: punción oblicua y superficial siguiendo el espacio intercostal (pleura/hígado).'
       },
       {
         title: 'Armoniza Hígado y Estómago/Bazo',
         text: 'Regula la relación entre el Hígado y el Jiao Medio cuando el primero «invade» al segundo: distensión epigástrica, eructos, regurgitación ácida, náuseas, vómitos y alternancia de las deposiciones.'
       },
       {
-        title: 'Moviliza la sangre · resuelve masas',
-        text: 'El Hígado almacena la sangre; H-14 vigoriza la sangre y rompe la estasis en el pecho y el hipocondrio: masas y nódulos en el costado, dolor fijo y punzante, y secuelas de traumatismos torácicos.'
+        title: 'Moviliza la sangre · masas · «Calor en la Cámara de la Sangre»',
+        text: 'El Hígado almacena la sangre; H-14 vigoriza la sangre y rompe la estasis en el pecho y el hipocondrio: masas y nódulos en el costado, dolor fijo y punzante, y secuelas de traumatismos torácicos. En el Shang Han Lun (citado por Deadman) es además el punto específico para el «Calor que entra en la Cámara de la Sangre» (Rè rù xuè shì): fiebre alternante o delirio que irrumpen durante la menstruación o el postparto.'
       },
       {
         title: 'Beneficia las mamas',
         text: 'El canal del Hígado recorre la región mamaria; punto útil para la distensión y el dolor mamario premenstrual, la mastitis y los nódulos de la mama por estancamiento de qi.'
+      },
+      {
+        title: 'Diferencial clínico · H-14 vs. V-18, H-13 y VB-24',
+        text: 'Elige H-14 cuando el estancamiento del Hígado se expresa en hipocondrio alto, reflujo o náuseas (Hígado→Estómago), congestión mamaria, masas costales o patología febril menstrual/postparto; frente a V-18 (Shu Dorsal en T9, superior para nutrir sangre del Hígado, ojos y tendones; pareja Mu-Shu H-14 + V-18), H-13 (11.ª costilla, más centrado en Hígado invadiendo Bazo con heces blandas) y VB-24 (7.º espacio, más enfocado en ictericia y cálculos biliares).'
       }
     ]
   },
@@ -7147,16 +7215,20 @@ window.POINT_DETAILS = {
       'A 1,5 cun lateral al borde inferior de la apófisis espinosa de la 9.ª vértebra dorsal (T9).',
     functions: [
       {
-        title: 'Shu del Hígado · dispersa el qi estancado',
-        text: 'Regula el Hígado desde el dorso y libera su qi estancado: dolor en hipocondrio y costados, opresión torácica, suspiros, irritabilidad y depresión.'
+        title: 'Shu Dorsal del Hígado · equilibrio de exceso y vacío',
+        text: 'Deadman sintetiza el valor único de V-18 (en T9): es el gran punto dorsal capaz de regular a la vez los patrones de exceso del Hígado (estancamiento de qi, ascenso de Yang, Humedad-Calor) y los patrones de vacío (deficiencia de sangre hepática que nutre ojos, tendones y útero). Dispersa el qi estancado en hipocondrio y costados, opresión torácica, suspiros, irritabilidad y depresión (pareja Shu-Mu con H-14). Precaución: punción oblicua medial (0,5–0,8 cun) por proximidad de hígado y pleura.'
       },
       {
         title: 'Nutre la sangre del Hígado · beneficia los ojos',
-        text: 'El Hígado «se abre en los ojos» y almacena la sangre. V-18 nutre la sangre del Hígado y trata visión borrosa, ojos secos o rojos, ceguera nocturna y lagrimeo, así como mareos y trastornos menstruales por deficiencia de sangre.'
+        text: 'El Hígado «se abre en los ojos» y almacena la sangre. V-18 nutre la sangre del Hígado (potenciado con V-23) y trata visión borrosa, ojos secos o rojos, ceguera nocturna (nictalopía) y lagrimeo, así como mareos, cefalea por ascenso de Yang y trastornos menstruales por deficiencia de sangre.'
       },
       {
         title: 'Beneficia los tendones · drena Humedad-Calor',
-        text: 'Relaja los tendones (gobernados por el Hígado) en contracturas y espasmos, y drena la Humedad-Calor de Hígado y VB en la ictericia y los patrones hepatobiliares.'
+        text: 'Relaja los tendones (gobernados por el Hígado) en contracturas y espasmos, y drena la Humedad-Calor de Hígado y VB en la ictericia y los patrones hepatobiliares (combinar con V-19).'
+      },
+      {
+        title: 'Diferencial clínico · V-18 vs. H-14, V-19 y H-3',
+        text: 'V-18 es el gran punto dorsal integral del Hígado, insustituible cuando además del estancamiento hay deficiencia de sangre hepática (ojos, nictalopía, menstruación escasa) o contracturas tendinosas (potenciado con V-23); frente a H-14 (Mu anterior, mejor en congestión mamaria y Hígado→Estómago; pareja Shu-Mu V-18 + H-14), V-19 (en T10, más específico de bilis y fiebres Shaoyang) y H-3 (regulador distal en el pie).'
       }
     ]
   },
@@ -7177,7 +7249,7 @@ window.POINT_DETAILS = {
       'Plenitud torácica, regurgitación ácida',
       'Fiebres alternas (patrón Shaoyang)',
       'Colecistitis, cálculos biliares',
-      'Dolor de garganta seca'
+      'Garganta seca, dolor de garganta'
     ],
     technique: {
       depth: '0,5–0,8 cun oblicua hacia la columna',
@@ -7205,8 +7277,8 @@ window.POINT_DETAILS = {
       'A 1,5 cun lateral al borde inferior de la apófisis espinosa de la 10.ª vértebra dorsal (T10).',
     functions: [
       {
-        title: 'Shu de la VB · resuelve Humedad-Calor',
-        text: 'Regula la Vesícula Biliar desde el dorso y drena la Humedad-Calor de Hígado y VB: ictericia, sabor amargo, plenitud y dolor en el hipocondrio y patrones de colecistitis y litiasis.'
+        title: 'Shu de la VB · enlace dorsal Hígado ↔ Jiao Medio',
+        text: 'Deadman resalta su ubicación en T10, exactamente entre V-18 (Hígado, T9) y V-20 (Bazo, T11): un puente dorsal que vincula la función hepatobiliar con el Jiao Medio. Regula la Vesícula Biliar desde el dorso y drena la Humedad-Calor de Hígado y VB: ictericia, sabor amargo, plenitud y dolor en el hipocondrio, colecistitis y litiasis (combinar con V-18, VB-34 o en pareja Shu-Mu con VB-24). Precaución: punción oblicua medial (0,5–0,8 cun).'
       },
       {
         title: 'Armoniza el Shaoyang',
@@ -7215,6 +7287,10 @@ window.POINT_DETAILS = {
       {
         title: 'Beneficia el Jiao Medio',
         text: 'Cuando la VB invade al Estómago: regurgitación ácida, náuseas y distensión epigástrica.'
+      },
+      {
+        title: 'Diferencial clínico · V-19 vs. VB-24, V-18 y VB-34',
+        text: 'V-19 es el pilar dorsal para Humedad-Calor biliar (ictericia, cálculos) y síndrome Shaoyang con fiebres alternas (pareja Shu-Mu con VB-24); frente a V-18 (en T9, más enfocado en nutrir sangre del Hígado, ojos y tendones), VB-24 (en el costal anterior) y VB-34 (distal en la pierna).'
       }
     ]
   },
