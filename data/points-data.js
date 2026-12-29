@@ -1834,7 +1834,7 @@ window.POINT_DETAILS = {
         { char: '隱', pinyin: 'yǐn', meaning: 'oculto, escondido, recluido' },
         { char: '白', pinyin: 'bái', meaning: 'blanco; color asociado al Pulmón/Metal; también claro, puro' }
       ],
-      explanation: 'El punto se aloja en el ángulo ungueal medial del dedo gordo, justo en la «línea» donde la piel de color carne se vuelve «blanca» (la palmar, más pálida): aquí lo blanco se oculta bajo la uña. El nombre también alude a que aquí comienza el canal del Bazo, que se vincula con el Pulmón (blanco/metal) y «almacena el yi» — el pensamiento que opera oculto detrás de toda actividad consciente.'
+      explanation: 'El punto se aloja en el ángulo ungueal medial del dedo gordo, justo en la «línea» donde la piel de color carne se vuelve «blanca» (la plantar, más pálida): aquí lo blanco se oculta bajo la uña. El nombre también alude a que aquí comienza el canal del Bazo, que se vincula con el Pulmón (blanco/metal) y «almacena el yi» — el pensamiento que opera oculto detrás de toda actividad consciente.'
     },
     meridian: 'Bazo',
     element: 'Madera',
@@ -1842,11 +1842,30 @@ window.POINT_DETAILS = {
     location:
       'En el ángulo ungueal medial del dedo gordo del pie, a 0,1 cun de la esquina de la uña.',
     functions: [
-      { title: 'Fortifica el Bazo · regula y controla la sangre', text: 'Como Jing-Pozo del canal Bazo (Tierra) con naturaleza dual Tierra-Madera, trata tanto Bazo como Hígado. Indicado en sangrado uterino profuso (menorragia), sangrado uterino disfuncional, espasmos uterinos y menstruación excesiva. La moxibustión directa eleva el Yang y detiene el sangrado; la combinación con H-1 (Dàdūn) es muy potente para enfermedades hemorrágicas, especialmente agudas.' },
-      { title: 'Elimina la Humedad · trastornos digestivos', text: 'Si la Tierra está debilitada, surge Humedad con vómitos, diarrea y distensión abdominal. Indicado en dificultad para retener comida, diarrea, distensión, vómitos y diarrea súbita. El sangrado de B-1 es especialmente útil para Calor gastrointestinal, gastritis aguda, inflamación hepática o de vesícula e ictericia. Un solo tratamiento con sangrado a menudo cura la diarrea no bacteriana, particularmente en niños.' },
-      { title: 'Aquieta el Shen · abre los orificios', text: 'Como Jing-Pozo y uno de los Trece Puntos Fantasma, tiene acción muy fuerte en situaciones agudas. Indicado en sueños aterradores, sueño intranquilo, manía-abstinencia, viento pediátrico con convulsiones, llanto nocturno en bebés, desmayos y coma (combinar con DU-20). La combinación con E-45 trata sueños prolijos e intranquilos; con moxa, deseo de dormir durante el día por deficiencia de Bazo.' },
-      { title: 'Regula Hígado y Bazo · trastornos mentales', text: 'Su naturaleza dual Tierra-Madera lo hace muy efectivo en insomnio, depresión, mareos y manía-abstinencia con extremidades frías.' },
-      { title: 'Activa el canal · alivia el dolor', text: 'Indicado en hemiplejía post-ACV (especialmente miembros inferiores), dolor del pulgar o índice, dolor en planta del pie y dolor del dedo gordo.' }
+      {
+        title: 'Jing-Pozo · Madera sobre Tierra · naturaleza dual Bazo-Hígado',
+        text: 'Como punto inicial del flujo del canal del Bazo (Tierra), donde el qi es más superficial y dinámico y cambia de polaridad (del Yang Ming del Estómago al Tai Yin del Bazo), B-1 actúa con gran rapidez sobre el extremo opuesto y superior del canal. Por ser punto Madera sobre un meridiano Tierra, posee una naturaleza dual Tierra-Madera que regula simultáneamente al Bazo (que contiene la sangre en los vasos) y al Hígado (que la almacena).'
+      },
+      {
+        title: 'Fortifica el Bazo · regula y controla la sangre (acción principal)',
+        text: 'Cuando el qi del Bazo se debilita pierde su función de «retener la sangre dentro de los vasos», provocando extravasación. B-1 eleva el Yang del Bazo y restaura ese control: indicado en sangrado uterino profuso (menorragia), sangrado uterino disfuncional, espasmos uterinos y menstruación excesiva, así como sangrados sistémicos por deficiencia de Bazo (hematuria, sangre en heces, epistaxis). La moxibustión directa con grano de arroz eleva el Yang y detiene el sangrado; la combinación con H-1 (Dàdūn) es muy potente para enfermedades hemorrágicas, especialmente agudas.'
+      },
+      {
+        title: 'Elimina la Humedad · trastornos digestivos y pediátricos',
+        text: 'Si la Tierra está debilitada y deja de transformar y transportar, surge Humedad con vómitos, diarrea y distensión abdominal. Indicado en dificultad para retener comida, diarrea, distensión, vómitos y diarrea súbita. El sangrado de B-1 es especialmente útil para Calor gastrointestinal, gastritis aguda, inflamación hepática o de vesícula e ictericia; un solo tratamiento con sangrado a menudo cura la diarrea no bacteriana, particularmente en niños.'
+      },
+      {
+        title: 'Aquieta el Shen · abre los orificios (Trece Puntos Fantasma)',
+        text: 'El canal del Bazo asciende al pecho y se conecta con el Corazón, y su naturaleza dual Tierra-Madera ayuda a despejar Calor/estancamiento y calmar la mente. Como Jing-Pozo y uno de los Trece Puntos Fantasma, tiene acción muy fuerte en situaciones agudas: sueños aterradores, sueño intranquilo, manía-abstinencia (también con extremidades frías), depresión, insomnio, mareos, viento pediátrico con convulsiones, llanto nocturno en bebés, desmayos y coma (combinar con DU-20). La combinación con E-45 trata sueños prolijos e intranquilos; con moxa, deseo de dormir durante el día por deficiencia de Bazo.'
+      },
+      {
+        title: 'Activa el canal · pie y miembros inferiores',
+        text: 'Indicado en hemiplejía post-ACV (especialmente miembros inferiores), dolor del pulgar o índice, dolor en planta del pie y dolor del dedo gordo.'
+      },
+      {
+        title: 'Diferencial en el canal · B-1 vs. B-2 y B-8',
+        text: 'Elige B-1 (Jing-Pozo + moxa o sangrado) en urgencias hemorrágicas por incapacidad del Bazo de contener la sangre (metrorragia), trastornos agudos del Shen/pesadillas y diarrea pediátrica aguda; frente a B-8 (Xi-Hendidura, dismenorrea aguda por estasis de sangre con coágulos y dolor intenso) y B-2 (Ying-Manantial Fuego Madre, orientado a calentar/tonificar en frío o despejar Calor digestivo y frío de contraflujo).'
+      }
     ]
   },
 
@@ -1895,10 +1914,30 @@ window.POINT_DETAILS = {
     location:
       'En el lado medial del dedo gordo del pie, en la depresión distal a la articulación metatarsofalángica, en la unión piel roja-blanca.',
     functions: [
-      { title: 'Tonifica el Bazo · trata patrones de deficiencia', text: 'Como punto Fuego y Madre del canal Bazo, el Fuego genera Tierra. Trata especialmente bien patrones de deficiencia: enfermedades de estómago e intestinos, distensión abdominal con vómitos y espasmos gástricos. La moxibustión trata el estreñimiento por deficiencia. (Contraindicada en embarazadas y dentro de los 100 días postparto, según El Espejo Dorado).' },
-      { title: 'Drena Fuego · expulsa Calor patogénico', text: 'Como Ying-Manantial drena el fuego en órganos digestivos con Calor. También trata fístulas sangrantes.' },
-      { title: 'Calienta · trata el frío de contraflujo reverso', text: 'Punto Ying-Manantial y Fuego: tanto despeja como suplementa el Fuego. Especialmente eficaz en frío de contraflujo reverso de las cuatro extremidades, sobre todo combinado con PC-9, SJ-1 o las cuatro puertas (H-3, IG-4).' },
-      { title: 'Trata el lumbago · agudo y crónico', text: 'Según el "Verso de Xi Hong", B-2 es efectivo para lumbago tanto en enfermedades viejas como nuevas. La combinación con B-1 es muy efectiva para protuberancias en la región umbilical.' }
+      {
+        title: 'Ying-Manantial · Fuego sobre Tierra · Punto Madre del Bazo',
+        text: 'En el ciclo de generación de los Cinco Elementos, el Fuego genera a la Tierra: B-2 es el Punto Madre del Bazo, ideal para tonificar la deficiencia (especialmente con moxa). Al mismo tiempo, según la regla clásica del Nan Jing («los Ying-Manantial tratan el calor en el cuerpo»), su categoría Ying-Manantial le permite drenar el Calor patogénico (con aguja). Esta doble polaridad explica por qué tanto calienta y suplementa como despeja Fuego.'
+      },
+      {
+        title: 'Tonifica el Bazo · armoniza el Jiao Medio en deficiencia',
+        text: 'Al aportar Fuego a la Tierra debilitada, revitaliza el «fuego digestivo» del Jiao Medio. Trata especialmente bien patrones de deficiencia: enfermedades de estómago e intestinos, distensión abdominal con vómitos y espasmos gástricos. La moxibustión trata el estreñimiento por deficiencia. Contraindicación clásica (El Espejo Dorado): la moxa en B-2 está contraindicada en mujeres embarazadas y dentro de los 100 días postparto.'
+      },
+      {
+        title: 'Drena Fuego · despeja Calor febril y digestivo',
+        text: 'Como Ying-Manantial drena el fuego en órganos digestivos con Calor y trata fístulas sangrantes. En el registro clásico (Deadman) también despeja Calor febril: enfermedades febriles sin sudoración, fiebre con inquietud e irritabilidad, calor epigástrico y agitación en el pecho.'
+      },
+      {
+        title: 'Calienta · trata el frío de contraflujo reverso de las cuatro extremidades',
+        text: 'El Bazo gobierna las cuatro extremidades y los músculos; cuando su Yang no calienta la periferia o el qi queda bloqueado en el interior sin alcanzar las puntas, manos y pies se hielan. Como Ying-Manantial y Fuego, B-2 tanto despeja como suplementa el Fuego, siendo especialmente eficaz en frío de contraflujo reverso de las cuatro extremidades, sobre todo combinado con PC-9, SJ-1 o las Cuatro Puertas (H-3, IG-4).'
+      },
+      {
+        title: 'Trata el lumbago agudo y crónico · abdomen umbilical y 1.ª articulación MTF',
+        text: 'Según el "Verso de Xi Hong", B-2 es efectivo para lumbago tanto en enfermedades viejas como nuevas. La combinación con B-1 es muy efectiva para protuberancias y dolor en la región umbilical. A nivel local, al situarse distal a la articulación metatarsofalángica del dedo gordo, trata dolor, inflamación y gota de esa articulación.'
+      },
+      {
+        title: 'Diferencial en el canal · B-2 vs. B-3 y B-5',
+        text: 'Elige B-2 (Fuego Madre + Ying-Manantial) cuando necesites encender el Fuego digestivo en deficiencia/frío, tratar frío de contraflujo de las extremidades o despejar Calor febril; frente a B-3 (Shu-Arroyo, Tierra y Yuán-Fuente, regulador central más completo del Qi del Bazo y del intelecto Yì) y B-5 (Jing-Río Metal Hijo, drenador de exceso de Humedad-Calor y rigidez articular).'
+      }
     ]
   },
 
@@ -1911,7 +1950,7 @@ window.POINT_DETAILS = {
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el lado medial visible.',
       'Identificar la <b>cabeza del primer metatarsiano</b> (el hueso del juanete).',
-      'Deslizar el dedo desde la cabeza hacia la <em>muñeca del pie</em>: cae en una depresión proximal al hueso, anteroinferior a su base.',
+      'Deslizar el dedo desde la cabeza hacia el <em>tobillo</em>: cae en una depresión proximal e inferior a la cabeza del primer metatarsiano.',
       'El punto queda en el <b>lado medial</b>, en la <em>unión piel roja-blanca</em>.'
     ],
     indications: [
@@ -1939,7 +1978,7 @@ window.POINT_DETAILS = {
         { char: '太', pinyin: 'tài', meaning: 'supremo, máximo, grandioso' },
         { char: '白', pinyin: 'bái', meaning: 'blanco; planeta Venus' }
       ],
-      explanation: 'Tàibái es también el nombre chino del planeta Venus, conocido como «la Gran Estrella Blanca». En la cosmología china, Venus se asocia con el oeste, el otoño y el metal — y por extensión con el blanco luminoso del cielo crepuscular. Topográficamente, el punto se aloja sobre el lado medial del pie en la unión de la piel «blanca» (palmar pálida) y la piel «roja» (dorsal), justo bajo la prominencia del primer metatarsiano. Como Yuán-Fuente y verdadero punto Tierra, Tàibái brilla en el canal del Bazo como Venus en el cielo: el máximo punto de «blancura» (claridad y pureza) del meridiano de la Tierra.'
+      explanation: 'Tàibái es también el nombre chino del planeta Venus, conocido como «la Gran Estrella Blanca». En la cosmología china, Venus se asocia con el oeste, el otoño y el metal — y por extensión con el blanco luminoso del cielo crepuscular. Topográficamente, el punto se aloja sobre el lado medial del pie en la unión de la piel «blanca» (plantar pálida) y la piel «roja» (dorsal), justo bajo la prominencia del primer metatarsiano. Como Yuán-Fuente y verdadero punto Tierra, Tàibái brilla en el canal del Bazo como Venus en el cielo: el máximo punto de «blancura» (claridad y pureza) del meridiano de la Tierra.'
     },
     meridian: 'Bazo',
     element: 'Tierra',
@@ -1947,11 +1986,30 @@ window.POINT_DETAILS = {
     location:
       'En el lado medial del pie, en la depresión proximal e inferior a la cabeza del primer metatarsiano, en la unión piel roja-blanca.',
     functions: [
-      { title: 'Tonifica el Bazo · regula el mecanismo del qi', text: 'Verdadero punto Tierra del canal Tierra y Yuán-Fuente: punto representativo del Bazo para el Yuán Qi. Trata tanto deficiencia como exceso, especialmente el mecanismo del qi del Jiao Medio. Combinado con B-6, E-36, PC-6 y similares, trata distensión y dolor abdominales; con E-43, diarrea.' },
-      { title: 'Trata fístula anal y dolor abdominal', text: 'El Espejo Dorado dice: "B-3 trata fístula anal, estreñimiento y todos los dolores abdominales." Eficaz en estreñimiento con fístula, mala digestión (especialmente en niños, mejor con B-9), dolor abdominal y vómitos.' },
-      { title: 'Resuelve estancamiento del qi · plenitud y dolor', text: 'Indicado en distensión y dolor en abdomen, epigastrio, pecho, corazón y región costal, ya sea por deficiencia de qi o por acumulación de Humedad turbia que obstruye el qi.' },
-      { title: 'Calma el Shen · trastornos mentales', text: 'Trata neurastenia, insomnio, enfermedades intestinales y mentales. A veces se usa para la locura, a menudo con efectividad.' },
-      { title: 'Activa el canal · pie', text: 'Indicado en trastornos de la articulación del dedo gordo y de la cabeza del primer metatarsiano.' }
+      {
+        title: 'Shu-Arroyo · Tierra sobre Tierra (Raíz) · Yuán-Fuente del Bazo',
+        text: 'Verdadero punto Tierra (punto raíz/equilibrio puro del elemento) del canal Tierra y Yuán-Fuente: es el punto más representativo del Bazo para el Yuan Qi, por lo que su sensibilidad a la palpación refleja el estado del Jiao Medio. Esta doble jerarquía le permite regular tanto deficiencia como exceso. Además, según la regla del Nan Jing («los Shu-Arroyo tratan la pesadez del cuerpo y el dolor articular»), alivia la pesadez corporal típica de la Humedad.'
+      },
+      {
+        title: 'Tonifica el Bazo · regula el mecanismo del qi y la digestión',
+        text: 'Fortalece el ascenso de lo puro del Bazo y armoniza el descenso del Estómago, corrigiendo fatiga y somnolencia postprandial. Combinado con B-6, E-36, PC-6 y similares, trata distensión y dolor abdominales; con E-43, diarrea crónica. El Espejo Dorado afirma: «B-3 trata fístula anal, estreñimiento y todos los dolores abdominales». Eficaz en estreñimiento con fístula, mala digestión (especialmente en niños, mejor con B-9), dolor abdominal, náuseas crónicas y vómitos.'
+      },
+      {
+        title: 'Resuelve el estancamiento del qi y la Humedad turbia',
+        text: 'Indicado en distensión y dolor en abdomen, epigastrio, pecho, corazón y región costal, ya sea por deficiencia de qi (que impide mover el Jiao Medio) o por acumulación de Humedad turbia que obstruye el mecanismo del qi.'
+      },
+      {
+        title: 'Nutre el Yì · calma el Shen y despeja la mente',
+        text: 'En la fisiología clásica el Bazo alberga el Yì (pensamiento claro, concentración y memoria de estudio). Cuando el Bazo se debilita o la Humedad turbia asciende y lo bloquea, aparecen niebla mental, rumiación obsesiva y agotamiento intelectual. B-3 trata neurastenia, insomnio, enfermedades intestinales y mentales, y a veces se usa para la locura/manía, a menudo con efectividad.'
+      },
+      {
+        title: 'Activa el canal · articulación del dedo gordo',
+        text: 'Indicado en trastornos de la articulación del dedo gordo y de la cabeza del primer metatarsiano (dolor, inflamación, hallux valgus, gota) y en pesadez de los miembros inferiores.'
+      },
+      {
+        title: 'Diferencial en el canal · B-3 vs. B-4 y B-9',
+        text: 'Elige B-3 (Yuán-Fuente y Tierra en Tierra) como gran regulador central y tónico puro del Qi del Bazo y del Yì (deficiencia digestiva, fatiga postprandial, niebla mental); frente a B-4 (Luo y Chōng Mài, superior en estancamiento agudo, ginecología y eje Corazón-Estómago) y B-9 (He-Mar Agua, líder en drenaje de Humedad y líquidos del Jiao Inferior).'
+      }
     ]
   },
 
@@ -2000,10 +2058,30 @@ window.POINT_DETAILS = {
     location:
       'En la depresión anteroinferior al maléolo medial, en el punto medio entre el extremo anterior del maléolo y la tuberosidad del navicular.',
     functions: [
-      { title: 'Tonifica Bazo y Pulmón · qi del Jiao Medio', text: 'Punto Metal del canal Bazo (Tierra): suplementa Tierra y Metal a la vez. Indicado siempre que la deficiencia de Bazo cause insuficiencia de qi del Jiao Medio o cuando una enfermedad se manifieste con qi medio insuficiente. Trata tos blanca y delgada en pacientes de constitución deficiente, debilidad gastrointestinal, fatiga y pulsos deficientes de Pulmón y Bazo.' },
-      { title: 'Drena exceso del Bazo · Calor-Humedad', text: 'Como Jing-Río Metal y punto Hijo del canal, drena patrones de exceso del Bazo, especialmente Calor-Humedad: pesadez corporal, distensión y dolor abdominales, ictericia, escalofríos y fiebre con vómitos, diarrea con pérdida de apetito y letargo.' },
-      { title: 'Tendones y huesos · obstrucción dolorosa por Humedad', text: 'Según el Pivote Espiritual: "cuando la enfermedad está en el yin dentro del yang (tendones y huesos), pincha los Jing-Río de los canales yin." B-5 es importante en trastornos de tendones, músculos y huesos por invasión y retención de Humedad: rigidez, hinchazón y pesadez articular que empeora con clima húmedo.' },
-      { title: 'Activa el canal · tobillo', text: 'Eficaz para enfermedades locales: articulaciones del pie hinchadas o inflamadas.' }
+      {
+        title: 'Jing-Río · Metal sobre Tierra · Punto Hijo del Bazo',
+        text: 'En el ciclo de generación de los Cinco Elementos, la Tierra genera al Metal: B-5 es el Punto Hijo del Bazo. Bajo el principio «en casos de exceso, drena al hijo», su naturaleza Metal drena eficazmente el exceso y el Calor-Humedad de la Tierra; a la vez, esta relación madre-hijo le otorga una afinidad directa para comunicar y equilibrar el eje Bazo-Pulmón.'
+      },
+      {
+        title: 'Drena el exceso del Bazo · resuelve Humedad y Calor-Humedad',
+        text: 'Drena patrones de exceso del Bazo, especialmente Calor-Humedad: pesadez corporal, distensión y dolor abdominales, ictericia, escalofríos y fiebre con vómitos, diarrea con pérdida de apetito y letargo (combinar con B-9 en Calor-Humedad del Jiao Inferior). En el registro clásico (Deadman) incluye también borborigmos, hemorroides y rigidez de la raíz de la lengua, ya que el canal del Bazo asciende hasta la base y superficie inferior lingual.'
+      },
+      {
+        title: 'Tonifica el eje Bazo-Pulmón · qi del Jiao Medio',
+        text: 'Como punto Metal del canal Tierra, suplementa Tierra y Metal a la vez siempre que la deficiencia de Bazo cause insuficiencia de qi del Jiao Medio o debilidad del Pulmón: tos blanca y delgada en pacientes de constitución deficiente (combinar con P-9), debilidad gastrointestinal, fatiga y pulsos deficientes de Pulmón y Bazo. En la esfera emocional Tierra-Metal apoya cuadros de preocupación, tristeza y suspiros frecuentes.'
+      },
+      {
+        title: 'Beneficia tendones y huesos · obstrucción dolorosa por Humedad (Bi)',
+        text: 'Según el Pivote Espiritual: «cuando la enfermedad está en el yin dentro del yang (tendones y huesos), pincha los Jing-Río de los canales yin». B-5 es clave en trastornos de tendones, músculos y huesos por invasión y retención de Humedad: rigidez, hinchazón y pesadez articular que empeora con clima húmedo.'
+      },
+      {
+        title: 'Activa el canal · punto local del tobillo',
+        text: 'Eficaz para enfermedades locales: articulaciones del pie y tobillo hinchadas o inflamadas (combinar con E-41 para dolor anterior del tobillo).'
+      },
+      {
+        title: 'Diferencial en el canal · B-5 vs. B-9 y B-3',
+        text: 'Elige B-5 (Jing-Río Metal Hijo) cuando la Humedad se aloja en tendones, huesos y articulaciones (síndrome Bi húmedo, tobillo inflamado), en exceso de Humedad-Calor con ictericia o en el eje Tierra-Metal (Bazo débil que genera flema fina en Pulmón); frente a B-9 (He-Mar Agua, más potente para drenar edema, micción y fluidos del Jiao Inferior) y B-3 (Yuán-Fuente Tierra, más tonificante de la raíz del Bazo).'
+      }
     ]
   },
 
@@ -2038,7 +2116,7 @@ window.POINT_DETAILS = {
       { points: ['B-9', 'IG-11'], use: 'Diarrea aguda y crónica' },
       { points: ['B-9', 'Ren-3'], use: 'Retención urinaria, micción difícil' }
     ],
-    clinicalNote: 'La <b>retención de orina</b> responde a B-9 en pocos minutos con estimulación fuerte. Aplicación moderna: <em>diabetes, proteínuria, insuficiencia renal</em> — por su acción dual sobre Bazo y Riñón. También se usa para drenar sangre local en úllceras de pantorrilla.',
+    clinicalNote: 'La <b>retención de orina</b> responde a B-9 en pocos minutos con estimulación fuerte. Aplicación moderna: <em>diabetes, proteinuria, insuficiencia renal</em> — por su acción dual sobre Bazo y Riñón. También se usa para drenar sangre local en úlceras de pantorrilla.',
     nameOrigin: {
       chars: [
         { char: '陰', pinyin: 'yīn', meaning: 'yin — sombrío, medial, oscuro, interno; la cara sombreada de la montaña' },
@@ -2053,11 +2131,34 @@ window.POINT_DETAILS = {
     location:
       'En el borde inferior del cóndilo medial de la tibia, en la depresión entre el borde posterior de la tibia y el músculo gastrocnemio.',
     functions: [
-      { title: 'Drena Humedad · enfermedades del agua (acción principal)', text: 'Punto He-Mar y Agua del canal Bazo: regula fluidos y suplementa tanto Bazo como Riñón. Punto esencial para edema, micción difícil, retención urinaria, bloqueo urinario por goteo, ascitis, enuresis, incontinencia, edema de piernas y ombligo sobresalido. Eficaz en diabetes, proteinuria y falla renal. Combinado con E-36 mejora aún más la función renal.' },
-      { title: 'Regula Bazo y Estómago · diarrea y plenitud', text: 'Los He-Mar tratan "qi de contraflujo y diarrea": esencial para diarrea aguda y crónica, disentería bacilar (puntos sensibles entre B-6 y B-9), estómago ácido y plenitud de corazón, pecho, costillas y abdomen. Con IG-11 funciona muy bien tanto en diarrea aguda como crónica.' },
-      { title: 'Enfermedades altas e internas', text: '"Para enfermedades que son altas y en el interior, trátalas con B-9." Eficaz en enfermedades cardíacas, hipertensión, mareos, cefalea, dolor de hombro e insomnio derivados de patología cardíaca (la Tierra vence al Fuego). También en inflamación del hombro y enfermedades crónicas de cabeza y cara.' },
-      { title: 'Trastornos ginecológicos · útero', text: 'Eficaz en todas las enfermedades ginecológicas de los órganos reproductivos y útero, así como en lumbago, rodilla y pie.' },
-      { title: 'Rodilla y úlceras de pantorrilla', text: 'Punto clave para trastornos de rodilla, especialmente con hinchazón. También se puntura para ulceraciones de pantorrilla por su capacidad de hacer circular fluidos y drenar sangre local.' }
+      {
+        title: 'He-Mar · Agua del Bazo · líder en el metabolismo de líquidos',
+        text: 'El Bazo transforma y transporta los fluidos; cuando falla, el agua se estanca formando Humedad turbia y pesada que tiende a descender al Jiao Inferior. Como punto He-Mar (donde el qi del canal penetra profundamente hacia el interior) y verdadero punto Agua, B-9 abre y drena las vías del agua regulando simultáneamente al Bazo y al Riñón.'
+      },
+      {
+        title: 'Drena la Humedad · enfermedades del agua y vías urinarias (acción principal)',
+        text: 'Punto esencial para edema, micción difícil, retención urinaria (suele responder en pocos minutos con estimulación fuerte; combinar con Ren-3), bloqueo urinario por goteo, ascitis, enuresis, incontinencia, edema de piernas y ombligo sobresalido. Aplicación moderna: eficaz en diabetes, proteinuria y falla/insuficiencia renal; combinado con E-36 mejora aún más la función renal.'
+      },
+      {
+        title: 'Regula Bazo y Estómago · diarrea y plenitud',
+        text: 'Los He-Mar tratan «qi de contraflujo y diarrea»: esencial para diarrea aguda y crónica, disentería bacilar (buscar puntos sensibles entre B-6 y B-9), estómago ácido y plenitud de corazón, pecho, costillas y abdomen. Con IG-11 funciona muy bien tanto en diarrea aguda como crónica.'
+      },
+      {
+        title: 'Enfermedades altas e internas · eje pecho y cabeza',
+        text: '«Para enfermedades que son altas y en el interior, trátalas con B-9». Al despejar la Humedad que obstruyendo el centro asciende o turba el pecho y la cabeza, y regular el eje Tierra-Fuego (la Tierra contiene al Fuego), resulta eficaz en enfermedades cardíacas, hipertensión, mareos, cefalea, dolor e inflamación de hombro, insomnio derivado de patología cardíaca y enfermedades crónicas de cabeza y cara.'
+      },
+      {
+        title: 'Trastornos ginecológicos · Humedad en el Jiao Inferior',
+        text: 'Por drenar la Humedad turbia que se acumula en la pelvis, es eficaz en leucorrea, vaginitis y en todas las enfermedades ginecológicas de los órganos reproductivos y el útero, así como en lumbago, rodilla y pie.'
+      },
+      {
+        title: 'Activa el canal · rodilla y úlceras de pantorrilla',
+        text: 'Punto clave para trastornos de rodilla, especialmente con hinchazón o derrame (emparejable con su gemelo lateral VB-34). También se puntura para ulceraciones de pantorrilla por su capacidad de hacer circular fluidos y drenar sangre local.'
+      },
+      {
+        title: 'Diferencial en el canal · B-9 vs. B-5, B-3 y E-40',
+        text: 'B-9 es el drenador supremo de Humedad pura y líquidos estancados (edema, micción, leucorrea, rodilla hinchada); frente a E-40 (Luo del Estómago, líder cuando la Humedad se condensa en Flema sustancial o insustancial), B-5 (Humedad en tendones/huesos y eje Bazo-Pulmón) y B-3 (tonificar la raíz del Bazo que origina la Humedad — de ahí la sinergia B-3 + B-9).'
+      }
     ]
   },
 
@@ -2105,11 +2206,34 @@ window.POINT_DETAILS = {
     location:
       'En el lado medial del pie, en la depresión distal e inferior a la base del primer metatarsiano, en la unión piel roja-blanca.',
     functions: [
-      { title: 'Armoniza el Jiao Medio · Bazo y Estómago', text: 'Como Luo, conecta con el canal del Estómago. Armoniza la relación entre el zang y fu emparejados (Bazo asciende, Estómago desciende; Bazo aborrece Humedad, Estómago aborrece sequedad). Indicado en vómitos, frío de Estómago, constricción esofágica y trastorno de agitación repentina (inicio súbito de diarrea, vómitos y dolor abdominal por alimentos impuros, frío, calor estival o Humedad).' },
-      { title: 'Regula qi estancado · transforma Humedad', text: 'Punto importante para distensión o dolor abdominal superior e inferior por estancamiento de qi, estasis de sangre u obstrucción por Humedad. Según la Oda del Río Obstruido, está particularmente indicado para dolor abdominal por debajo del ombligo. Trata tanto dolor epigástrico como periumbilical.' },
-      { title: 'Punto maestro del Chōng Mài · ginecología', text: 'El Chōng Mài (mar de sangre) se origina en el abdomen inferior y tiene efecto específico sobre el útero. El Clásico del Dragón de Jade indica que B-4 puede usarse para "todos los trastornos ginecológicos". Una trayectoria del Chōng Mài asciende a la cara, por lo que B-4 está indicado para edema, especialmente hinchazón facial.' },
-      { title: 'Calma el Shen · trastornos emocionales', text: 'El canal del Bazo se conecta con el Corazón. Cuando la Humedad se transforma en Flema-Calor y obstruye el Corazón, agita al Shen: manía-depresión, delirios maníacos, insomnio, inquietud y epilepsia. Si el qi del Bazo es deficiente, la sangre falta y el Shen no se nutre: insomnio e inquietud. También indicado, inusualmente, en deficiencia de Vesícula Biliar y suspiros frecuentes.' },
-      { title: 'Síndrome luo · exceso y deficiencia', text: 'Según el Gran Compendio: exceso → dolor cortante en intestinos; deficiencia → distensión en tambor.' }
+      {
+        title: 'Luo del Bazo · Punto Maestro del Chōng Mài (eje vertical del tronco)',
+        text: 'Doble arquitectura nodal explicada por Deadman: como Luo enlaza al Bazo con el Estómago y asciende hacia los intestinos y el Estómago; como punto de confluencia del Chōng Mài (Mar de Sangre y Mar de los Doce Canales) gobierna el eje profundo Útero → Abdomen → Pecho → Corazón → Cara. Emparejado con Pc-6 (Maestro del Yin Wei Mài) cubre todo el tronco anterior: estómago, intestinos, pecho, corazón, útero y mente.'
+      },
+      {
+        title: 'Armoniza el Jiao Medio · Bazo y Estómago',
+        text: 'Equilibra la polaridad entre el zang y el fu emparejados (el Bazo asciende y aborrece la Humedad; el Estómago desciende y aborrece la sequedad). Indicado en vómitos, frío de Estómago, constricción esofágica y trastorno de agitación repentina (inicio súbito de diarrea, vómitos y dolor abdominal por alimentos impuros, frío, calor estival o Humedad; combinar con E-25).'
+      },
+      {
+        title: 'Regula el qi estancado · transforma Humedad · abdomen',
+        text: 'Punto importante para distensión o dolor abdominal superior e inferior por estancamiento de qi, estasis de sangre u obstrucción por Humedad. Según la Oda del Río Obstruido, está particularmente indicado para dolor abdominal por debajo del ombligo. Trata tanto dolor epigástrico como periumbilical.'
+      },
+      {
+        title: 'Gobierna el Chōng Mài · ginecología, qi rebelde y edema facial',
+        text: 'El Chōng Mài (Mar de Sangre) se origina en el abdomen inferior y ejerce efecto directo sobre el útero: el Clásico del Dragón de Jade indica que B-4 puede usarse para «todos los trastornos ginecológicos» (combinar con Ren-4). También controla el qi rebelde del Chōng Mài (Bēntún / «lechón que corre»: oleadas ascendentes desde el abdomen inferior hacia el pecho y el corazón con opresión torácica y palpitaciones). Como una trayectoria del Chōng Mài asciende a la cara, B-4 está indicado para edema, especialmente hinchazón facial.'
+      },
+      {
+        title: 'Calma el Shen · trastornos emocionales',
+        text: 'El canal del Bazo se conecta con el Corazón. Cuando la Humedad se transforma en Flema-Calor y obstruye el Corazón, agita al Shen: manía-depresión, delirios maníacos, insomnio, inquietud y epilepsia. Si el qi del Bazo es deficiente, la sangre falta y el Shen no se nutre: insomnio e inquietud. También indicado, inusualmente, en deficiencia de Vesícula Biliar y suspiros frecuentes.'
+      },
+      {
+        title: 'Síndrome del canal Luo · exceso, deficiencia y contraflujo',
+        text: 'Según el Gran Compendio: exceso → dolor cortante en intestinos; deficiencia → distensión en tambor. El Ling Shu añade el síndrome de contraflujo del Luo: trastorno de agitación súbita con vómitos y diarrea.'
+      },
+      {
+        title: 'Diferencial en el canal · B-4 vs. B-3 y B-8',
+        text: 'Elige B-4 para la comunicación Bazo↔Estómago y el eje vertical del Chōng Mài (trastornos mixtos digestivos, torácicos, ginecológicos y qi rebelde, sobre todo en pareja con Pc-6); frente a B-3 (tónico central de la deficiencia de Bazo y del Yì) y B-8 (más focalizado y agudo en dismenorrea severa y estasis de sangre uterina).'
+      }
     ]
   },
 
@@ -2157,10 +2281,30 @@ window.POINT_DETAILS = {
     location:
       'A 3 cun distal a B-9, en el borde posterior de la tibia, sobre la línea que une B-9 con el maléolo medial.',
     functions: [
-      { title: 'Resuelve estasis de sangre en útero y abdomen inferior (acción principal)', text: 'El Bazo controla la sangre y su canal entra al abdomen inferior conectando con Ren-3 y Ren-4. Como Xi-Hendidura, B-8 es especialmente apto para condiciones agudas. Indicado en dismenorrea, menstruación irregular y masas abdominales en mujeres por estasis de sangre o estancamiento de qi. A menudo combinado con IG-4 para dismenorrea aguda.' },
-      { title: 'Signo clínico característico', text: 'Según el Clásico Ilustrado de Puntos en el Hombre de Bronce: una sensación de flujo caliente que se extiende por la cara interna del muslo hasta la rodilla cuando se aplica presión a las masas abdominales en mujeres.' },
-      { title: 'Armoniza el Bazo · resuelve Humedad', text: 'Acción secundaria: distensión abdominal, falta de apetito, dificultad para orinar, edema y leucorrea, especialmente cuando acompañan trastornos menstruales.' },
-      { title: 'Domina la región inferior', text: 'Según la Oda para Aclarar Misterios: B-8 domina la región inferior, B-21 (Dàbāo) la superior y E-25 (Tiānshū) la media. La Investigación sobre los Puntos a lo Largo de los Canales afirma: "no hay trastorno de la región inferior que no pueda tratarse con Dìjī B-8". De ahí su nombre, "Pivote de la Tierra".' }
+      {
+        title: 'Xi-Hendidura del Bazo · válvula aguda de la Sangre',
+        text: 'En los canales Yin (según la lógica de Deadman), los puntos Xi-Hendidura son lugares profundos donde el qi y la sangre del meridiano se concentran y se remansan. Eso les confiere una potencia sobresaliente en cuadros agudos y dolorosos relacionados con la Sangre (estasis aguda o hemorragia).'
+      },
+      {
+        title: 'Resuelve estasis de sangre en útero y abdomen inferior (acción principal)',
+        text: 'El Bazo controla la sangre y su canal entra al abdomen inferior conectando con Ren-3 y Ren-4. Como Xi-Hendidura, B-8 es primera línea para condiciones agudas: dismenorrea aguda con dolor severo (a menudo combinado con IG-4), menstruación irregular, amenorrea, trastornos menstruales con estasis (con B-6), hemorragia uterina con estasis (con B-10) y masas abdominales en mujeres por estasis de sangre o estancamiento de qi.'
+      },
+      {
+        title: 'Signo clínico característico (Hombre de Bronce)',
+        text: 'Según el Clásico Ilustrado de Puntos en el Hombre de Bronce: una sensación de flujo caliente que se extiende por la cara interna del muslo hasta la rodilla cuando se aplica presión a las masas abdominales en mujeres. Este signo confirma el diagnóstico de estasis de sangre y la indicación precisa de B-8.'
+      },
+      {
+        title: 'Armoniza el Bazo · resuelve Humedad',
+        text: 'Acción secundaria útil cuando la deficiencia de Bazo y la Humedad se superponen a la estasis pélvica: distensión abdominal, falta de apetito, dificultad para orinar, edema y leucorrea, especialmente cuando acompañan trastornos menstruales.'
+      },
+      {
+        title: 'Domina la región inferior · «Pivote de la Tierra»',
+        text: 'Según la Oda para Aclarar Misterios: B-8 domina la región inferior, B-21 (Dàbāo) la superior y E-25 (Tiānshū) la media. La Investigación sobre los Puntos a lo Largo de los Canales (Yan Zhen-shi) afirma: «no hay trastorno de la región inferior que no pueda tratarse con Dìjī B-8». De ahí su nombre, «Pivote de la Tierra».'
+      },
+      {
+        title: 'Diferencial en el canal · B-8 vs. B-1, B-4 y B-9',
+        text: 'Elige B-8 en dismenorrea aguda, dolor con coágulos y masas uterinas por estasis de sangre; frente a B-1 (sangrado uterino profuso por incapacidad del Bazo de contener la sangre, ideal con moxa), B-4 (regulación más amplia del Chōng Mài sobre digestión, pecho y ginecología) y B-9 (Humedad pura, edema y micción sin componente principal de estasis dolorosa).'
+      }
     ]
   },
 
@@ -6106,20 +6250,28 @@ window.POINT_DETAILS = {
       'En la cara lateral del abdomen, justo bajo el extremo libre de la 11.ª costilla.',
     functions: [
       {
-        title: 'Mu del Bazo · tonifica y armoniza el Jiao Medio',
-        text: 'Como punto de Alarma del Bazo, fortalece la función de transformación y transporte. Indicado en distensión y dolor abdominal, indigestión, heces blandas, borborigmos, falta de apetito y cansancio por deficiencia del Bazo.'
+        title: 'Mu-Frontal del Bazo sobre el canal del Hígado · puente Madera-Tierra',
+        text: 'La clave mecanicista que destaca Deadman está en su ubicación: H-13 es el Mu-Frontal del Bazo (punto de reunión anterior del qi del órgano) y punto de cruce de Hígado y Vesícula Biliar, alojado precisamente sobre el canal del Hígado (la Madera que controla a la Tierra en el ciclo Ke). Esa arquitectura explica por qué trata mejor que ningún otro punto la desarmonía Hígado-Bazo y las patologías de exceso o estancamiento del Bazo.'
       },
       {
-        title: 'Hui-Reunión de los Zang · trata los cinco órganos',
-        text: 'Es el punto de reunión (Hui) de los cinco órganos (Zang). A través del Bazo —raíz del qi postnatal que nutre a todos los órganos— tonifica el conjunto de los Zang en estados de deficiencia general.'
+        title: 'Armoniza Hígado y Bazo (acción distintiva)',
+        text: 'Cuando el Hígado «invade» al Bazo aparecen dolor en hipocondrio y costados, distensión alternante, heces irregulares y tensión emocional. H-13 dispersa el qi del Hígado estancado y refuerza simultáneamente al Bazo (excelente combinado con H-14).'
       },
       {
-        title: 'Armoniza Hígado y Bazo',
-        text: 'Situado sobre el canal del Hígado, regula la relación entre Hígado y Bazo: cuando el Hígado «invade» al Bazo aparecen dolor en costados, distensión alternante, heces irregulares y tensión emocional. H-13 dispersa el qi del Hígado y refuerza el Bazo.'
+        title: 'Tonifica y armoniza el Jiao Medio',
+        text: 'Como punto de Alarma del Bazo, fortalece su función de transformación y transporte. Indicado en distensión y dolor abdominal, plenitud, indigestión, heces blandas, borborigmos, vómitos, retención de alimentos, falta de apetito y cansancio por deficiencia del Bazo (combinar con E-36).'
       },
       {
-        title: 'Disuelve masas y acumulaciones',
-        text: 'Punto clásico para masas abdominales (Zhēng-Jiǎ, Pǐ-kuài) por estancamiento de qi, estasis de sangre o acumulación de Flema-Humedad, especialmente en el hipocondrio y el flanco.'
+        title: 'Hui-Reunión de los Zang · nutre los cinco órganos',
+        text: 'Es el punto de reunión (Hui) de los cinco órganos sólidos (Zang). A través del Bazo —raíz del qi postnatal que transforma los alimentos en qi y sangre nutritivos para todo el organismo— tonifica el conjunto de los Zang en estados de deficiencia general.'
+      },
+      {
+        title: 'Disuelve masas y acumulaciones · precaución anatómica',
+        text: 'Punto clásico para masas abdominales (Zhēng-Jiǎ, Pǐ-kuài) por estancamiento de qi, estasis de sangre o acumulación de Flema-Humedad (combinar con B-6), así como edema e ictericia (eje Bazo-Hígado), especialmente en hipocondrio y flanco. Precaución: bajo la 11.ª costilla se alojan el bazo (izquierda) y el hígado (derecha), por lo que la punción debe ser oblicua y superficial (0,5–0,8 cun).'
+      },
+      {
+        title: 'Diferencial clínico · H-13 vs. V-20, Ren-12 y H-14',
+        text: 'Elige H-13 cuando el cuadro del Bazo incluye invasión del Hígado, estancamiento en hipocondrio o masas abdominales; frente a V-20 (Shu Dorsal del Bazo, superior en deficiencia crónica pura de Qi/Yang/Sangre y prolapsos, especialmente con moxa), Ren-12 (Mu del Estómago y Hui de los Fu, centrado en el eje gástrico y los órganos huecos) y H-14 (Mu del Hígado, más enfocado en Hígado invadiendo Estómago con reflujo/vómito y congestión torácica/mamaria).'
       }
     ]
   },
@@ -6887,20 +7039,28 @@ window.POINT_DETAILS = {
       'A 1,5 cun lateral al borde inferior de la apófisis espinosa de la 11.ª vértebra dorsal (T11).',
     functions: [
       {
-        title: 'Shu del Bazo · tonifica el Jiao Medio',
-        text: 'Punto principal del dorso para fortalecer el Bazo y el Estómago y su función de transformación y transporte. Indicado en falta de apetito, distensión, indigestión, diarrea, heces blandas y cansancio.'
+        title: 'Shu Dorsal del Bazo · raíz dorsal del Qi Postnatal',
+        text: 'Según la fisiología clásica (Deadman), los puntos Shu Dorsales son los lugares donde el qi del órgano se infunde directamente en la espalda (T11 en el caso del Bazo). Al pertenecer a la zona Yang del cuerpo, resultan especialmente eficaces para patrones crónicos y de deficiencia de los Zang, y responden extraordinariamente bien a la moxibustión para calentar y reconstruir el Bazo.'
       },
       {
-        title: 'Resuelve Humedad y Flema',
-        text: 'Al reforzar el Bazo, transforma la Humedad y la Flema acumuladas: edema, pesadez corporal, mucosidad, heces pastosas y sensación de plenitud.'
+        title: 'Tonifica el Jiao Medio · transformación y transporte',
+        text: 'Punto principal del dorso para fortalecer el Bazo y el Estómago y su función de transformación y transporte: falta de apetito, distensión, indigestión, diarrea, heces blandas y cansancio. Combinaciones cardinales: con V-21 (pareja dorsal Bazo-Estómago), con E-36 (reforzar el qi y la sangre en fatiga) y con V-23 (tonificar el Yang de Bazo y Riñón en diarrea crónica, frío y edema).'
+      },
+      {
+        title: 'Resuelve Humedad y Flema desde la raíz',
+        text: 'Al reactivar la capacidad del Bazo para transformar y transportar los fluidos, elimina la fuente misma que origina la Humedad y la Flema: edema, pesadez corporal, mucosidad, heces pastosas y sensación de plenitud.'
       },
       {
         title: 'Nutre la sangre · controla la sangre',
-        text: 'El Bazo produce y «contiene» la sangre. V-20 trata la deficiencia de sangre (palidez, mareo, reglas escasas) y las hemorragias por deficiencia del Bazo que no retiene la sangre en los vasos.'
+        text: 'El Bazo cumple una doble función sobre la sangre: la produce a partir del Gu Qi de los alimentos y la «contiene» dentro de los vasos. V-20 trata tanto la deficiencia de sangre (palidez, mareo, reglas escasas) como las hemorragias crónicas por deficiencia del Bazo incapaz de retenerla.'
       },
       {
-        title: 'Sostiene el qi · trata prolapsos',
-        text: 'El Bazo eleva el qi; V-20 ayuda a tratar el hundimiento del qi: prolapsos de órganos, hemorroides y sensación de peso por debilidad.'
+        title: 'Sostiene y eleva el qi · trata prolapsos',
+        text: 'El Bazo gobierna el ascenso de lo puro y sostiene los órganos en su lugar; V-20 es pilar para el hundimiento del qi: prolapsos de órganos, hemorroides y sensación de peso por debilidad.'
+      },
+      {
+        title: 'Diferencial clínico · V-20 vs. H-13, B-3 y V-21',
+        text: 'Elige V-20 en deficiencia crónica de Qi, Yang o Sangre del Bazo, hundimiento/prolapsos y Humedad por vacío (especialmente con moxa); frente a H-13 (Mu frontal, mejor en exceso, masas abdominales e invasión Hígado→Bazo; combinables como pareja Shu-Mu V-20 + H-13), B-3 (Yuán-Fuente distal del canal) y V-21 (Shu Dorsal del Estómago en T12, centrado en recepción gástrica, dolor epigástrico y descenso de náuseas/regurgitación).'
       }
     ]
   },
