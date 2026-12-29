@@ -3517,6 +3517,10 @@ window.POINT_DETAILS = {
       {
         title: '⚠ Contraindicación',
         text: 'Contraindicado durante el embarazo (excepto para corregir presentación o inducir el parto) por su fuerte acción descendente.'
+      },
+      {
+        title: 'Diferencial en el canal · V-67 vs. V-65 y V-60',
+        text: 'V-67 (Jing-Pozo Madre) es irreemplazable para la versión fetal con moxa y muy eficaz para despejar el extremo cefálico y ocular del canal; frente a V-65 (Shu-Arroyo Hijo, sedación principal de cefalea occipital con calor o tensión) y V-60 (Jing-Río, gran analgésico distal lumbar/ciático y del tobillo externo, también combinado con V-67 para inducir el parto).'
       }
     ]
   },
@@ -3581,6 +3585,10 @@ window.POINT_DETAILS = {
       {
         title: 'Activa el canal · dolor del Tai Yang',
         text: 'Como punto distal mueve qi y sangre a lo largo del canal, desobstruyendo el estancamiento por Viento-Frío-Humedad. Indicado en dolor de espalda y cuello, dolor en quinto dedo o borde lateral del pie, sensación de pesadez en la cabeza.'
+      },
+      {
+        title: 'Diferencial en el canal · V-66 vs. V-65 y V-64',
+        text: 'Elige V-66 (Ying-Manantial Agua Raíz) cuando la cefalea occipital, la epistaxis o la agitación/miedo cursan con signo claro de Calor en el Tai Yang; frente a V-65 (Punto Hijo de sedación en exceso de Yang/Viento y dolor lumbar/ciático) y V-64 (Yuán-Fuente, regulación más profunda y crónica del eje Vejiga-Riñón y el miedo).'
       }
     ]
   },
@@ -3621,7 +3629,7 @@ window.POINT_DETAILS = {
         { char: '束', pinyin: 'shù', meaning: 'atar, ceñir, vendar, restringir' },
         { char: '骨', pinyin: 'gǔ', meaning: 'hueso' }
       ],
-      explanation: 'El punto se aloja proximal a la cabeza del 5º metatarsiano — un hueso compacto y «atado», prominente en el borde lateral del pie. En la antigüedad, las correas de las sandalias y vendajes ceñían justo este saliente óseo, dejando una marca de «atado» sobre la piel. Por extensión, como Shu-Arroyo y Punto Hijo (sedación principal del canal Tai Yang), Shùgǔ «ató y restringe» el exceso de Yang ascendente — frena el viento y el calor que suben patológicamente a la cabeza.'
+      explanation: 'El punto se aloja proximal a la cabeza del 5º metatarsiano — un hueso compacto y «atado», prominente en el borde lateral del pie. En la antigüedad, las correas de las sandalias y vendajes ceñían justo este saliente óseo, dejando una marca de «atado» sobre la piel. Por extensión, como Shu-Arroyo y Punto Hijo (sedación principal del canal Tai Yang), Shùgǔ «ata y restringe» el exceso de Yang ascendente — frena el viento y el calor que suben patológicamente a la cabeza.'
     },
     meridian: 'Vejiga',
     element: 'Madera',
@@ -3644,6 +3652,10 @@ window.POINT_DETAILS = {
       {
         title: 'Manía y trastornos mentales',
         text: 'El exceso de Calor en el Tai Yang puede transmitirse al cerebro o al Corazón, agitando el Shen. Al drenar el Calor y el Yang excesivo, V-65 calma la agitación mental y el comportamiento maníaco. Indicado en manía y epilepsia.'
+      },
+      {
+        title: 'Diferencial en el canal · V-65 vs. V-66, V-63 y V-40',
+        text: 'Elige V-65 (Punto Hijo) para dispersar exceso de Yang y Calor ascendente en cefalea occipital tensiva y rigidez cervical; frente a V-66 (Calor más puro y miedo), V-63 (Xi-Hendidura para esguince lumbar súbito y convulsiones) y V-40 (Comando supremo lumbar y sangrado de Calor en sangre).'
       }
     ]
   },
@@ -3652,7 +3664,7 @@ window.POINT_DETAILS = {
     name: 'Kūnlún',
     spanish: 'Montañas Kunlun',
     chinese: '崑崙',
-    clinicalKey: '<b>Jing-Río</b> y <b>Fuego</b> del Vejiga — <em>«el Aspirina de la acupuntura»</em>. Ancla descendente del canal más largo: punto cardinal para <b>dolor lumbar y ciática</b>. Punto local del tobillo externo.',
+    clinicalKey: '<b>Jing-Río</b> y <b>Fuego</b> del Vejiga — <em>«la Aspirina de la acupuntura»</em>. Ancla descendente del canal más largo: punto cardinal para <b>dolor lumbar y ciática</b>. Punto local del tobillo externo.',
     locationSteps: [
       'Pedir al paciente que apoye el pie con el <b>tobillo externo visible</b>.',
       'Identificar la <b>prominencia del maléolo externo</b> (la «montaña» del tobillo).',
@@ -3684,7 +3696,7 @@ window.POINT_DETAILS = {
         { char: '崑', pinyin: 'kūn', meaning: 'primera sílaba del nombre' },
         { char: '崙', pinyin: 'lún', meaning: 'segunda sílaba; juntos: Kunlun, cordillera mítica del oeste de China' }
       ],
-      explanation: 'Kunlun es la cordillera mítica del oeste de China, considerada en la tradición taoista el eje del mundo — la «montaña celestial» más alta, residencia de los inmortales y origen de las aguas que descienden y nutren la tierra. El maléolo externo, prominencia ósea junto a la que se aloja el punto, es la «montaña» del tobillo — imagen evocadora del Kunlun en miniatura. Como Jing-Río y Fuego del canal Agua, refleja la potencia descendente del canal más largo del cuerpo: las aguas que bajan del eje del mundo para regar y aliviar lo que está arriba (cefaleas, ciática, parto).'
+      explanation: 'Kunlun es la cordillera mítica del oeste de China, considerada en la tradición taoísta el eje del mundo — la «montaña celestial» más alta, residencia de los inmortales y origen de las aguas que descienden y nutren la tierra. El maléolo externo, prominencia ósea junto a la que se aloja el punto, es la «montaña» del tobillo — imagen evocadora del Kunlun en miniatura. Como Jing-Río y Fuego del canal Agua, refleja la potencia descendente del canal más largo del cuerpo: las aguas que bajan del eje del mundo para regar y aliviar lo que está arriba (cefaleas, ciática, parto).'
     },
     meridian: 'Vejiga',
     element: 'Fuego',
@@ -3711,6 +3723,10 @@ window.POINT_DETAILS = {
       {
         title: '⚠ Contraindicación',
         text: 'Contraindicado durante el embarazo por su fuerte acción descendente (excepto cuando se busca inducir el parto).'
+      },
+      {
+        title: 'Diferencial en el canal · V-60 vs. V-40, V-63 y V-58',
+        text: 'V-60 es el gran punto distal analgésico para toda la cadena posterior (desde occipucio y hombro hasta ciática y tobillo externo); frente a V-40 (Comando lumbar más proximal y punto de sangrado en Calor en sangre y golpe de calor), V-63 (crisis aguda paralizante/esguince lumbar) y V-58 (dolor lumbar crónico con trasfondo de deficiencia de Riñón y calambres de gemelo).'
       }
     ]
   },
@@ -3778,6 +3794,10 @@ window.POINT_DETAILS = {
       {
         title: 'Beneficia la Vejiga · trata hemorroides',
         text: 'Como punto del canal de la Vejiga influye sobre el órgano Fu; además el canal tiene ramas que conectan con el ano. El estancamiento de qi y sangre en el canal o la acumulación de Humedad-Calor causan hemorroides y problemas urinarios. V-40 mueve la sangre estancada y aclara Calor-Humedad del Jiao Inferior. Indicado en hemorroides (especialmente dolorosas, sangrantes o inflamadas — el sangrado del punto es técnica clásica), enuresis y micción difícil.'
+      },
+      {
+        title: 'Diferencial en el canal · V-40 vs. V-60, V-63 y V-58',
+        text: 'V-40 (He-Mar y Comando Lumbar) es insustituible en cualquier lumbalgia o ciática —aguda o crónica— y único en el canal para enfriar Calor en la sangre (piel, erisipela) y golpe de calor mediante sangrado; frente a V-60 (más distal y clave en cefalea occipital y tobillo), V-63 (Xi-Hendidura para esguince agudo y epilepsia) y V-58 (Luo para raíz renal y pantorrilla).'
       }
     ]
   },
@@ -3790,7 +3810,7 @@ window.POINT_DETAILS = {
     locationSteps: [
       'Localizar primero <b>V-60</b> (entre el maléolo externo y el tendón de Aquiles).',
       'Subir <b>7 cun</b> proximal desde V-60 sobre la cara posterolateral de la pierna.',
-      'Palpar el <b>borde inferior del vientre del músculo gastrocnemio</b> (gémelo).',
+      'Palpar el <b>borde inferior del vientre del músculo gastrocnemio</b> (gemelo).',
       'El punto se aloja a 1 cun lateral y distal a V-57, en el borde del músculo.'
     ],
     indications: [
@@ -3845,6 +3865,10 @@ window.POINT_DETAILS = {
       {
         title: 'Tonifica el Riñón vía conexión Luo',
         text: 'En insuficiencia de qi de Riñón que se manifiesta con síntomas de exceso en el canal de la Vejiga (dolor crónico de espalda con agudizaciones, nefritis crónica), V-58 sirve como puente para armonizar ambos. El Gran Compendio indica: exceso en el Luo → congestión nasal y dolor de cabeza; deficiencia → epistaxis. V-58 regula ambos estados a través de la conexión Tai Yang / Shao Yin.'
+      },
+      {
+        title: 'Diferencial en el canal · V-58 vs. V-40, V-60 y V-63',
+        text: 'Elige V-58 (Luo) cuando el dolor lumbar o la ciática cursan sobre un terreno de deficiencia de Riñón (sordo, crónico, con fatiga), en calambres del gemelo o en congestión nasal y hemorroides; frente a V-40 (Comando general lumbar y sangrado), V-60 (analgesia distal de toda la línea posterior) y V-63 (bloqueo agudo súbito).'
       }
     ]
   },
@@ -3912,6 +3936,10 @@ window.POINT_DETAILS = {
       {
         title: 'Beneficia cabeza y sentidos',
         text: 'Como punto distal drena el exceso de la cabeza: al activar el extremo inferior del canal «tira» de la energía estancada en la parte superior. Indicado en cefalea occipital o lateral (por su conexión con Yang Wei), sordera súbita y tinnitus (auxiliar para desbloquear los canales Yang que nutren los oídos).'
+      },
+      {
+        title: 'Diferencial en el canal · V-63 vs. V-64, V-60 y V-40',
+        text: 'V-63 (Xi-Hendidura proximal a la tuberosidad del 5.º metatarsiano) es la válvula de emergencia en esguince lumbar agudo paralizante, espasmos tendinosos y convulsiones diurnas; frente a V-64 (Yuán distal a la tuberosidad, regulación más estable del eje Vejiga-Riñón y el miedo), V-60 (dolor subagudo/crónico de toda la línea posterior) y V-40 (Comando lumbar y Calor en sangre).'
       }
     ]
   },
@@ -3952,13 +3980,13 @@ window.POINT_DETAILS = {
         { char: '京', pinyin: 'jīng', meaning: 'capital, gran ciudad, sede principal' },
         { char: '骨', pinyin: 'gǔ', meaning: 'hueso' }
       ],
-      explanation: 'El «hueso capital» es la tuberosidad del 5º metatarsiano — una prominencia ósea grande, visible y palpable en el borde lateral del pie, conocida clásicamente como el «hueso mayor» del pie. Jīnggǔ se aloja distal y posterior a esta prominencia. Como Yuán-Fuente del canal de la Vejiga, su nombre señala el principal hito óseo de la región: la «capital» topográfica desde la cual se accede al Yuan Qi del canal Tai Yang — sede principal del qi original de la Vejiga.'
+      explanation: 'El «hueso capital» es la tuberosidad del 5º metatarsiano — una prominencia ósea grande, visible y palpable en el borde lateral del pie, conocida clásicamente como el «hueso mayor» del pie. Jīnggǔ se aloja distal e inferior a esta prominencia. Como Yuán-Fuente del canal de la Vejiga, su nombre señala el principal hito óseo de la región: la «capital» topográfica desde la cual se accede al Yuan Qi del canal Tai Yang — sede principal del qi original de la Vejiga.'
     },
     meridian: 'Vejiga',
     element: '—',
     types: ['Yuán-Fuente (原)'],
     location:
-      'En el borde lateral del pie, en la depresión distal y posterior a la tuberosidad del quinto metatarsiano, en la unión de la piel roja y blanca.',
+      'En el borde lateral del pie, en la depresión distal e inferior a la tuberosidad del quinto metatarsiano, en la unión de la piel roja y blanca.',
     functions: [
       {
         title: 'Yuán-Fuente · qi original del canal Yang',
@@ -3975,6 +4003,10 @@ window.POINT_DETAILS = {
       {
         title: 'Calma el Shen · trata el miedo (emoción del Agua)',
         text: 'El Riñón y la Vejiga son Agua y su emoción es el miedo. Cuando el qi del sistema Agua está desequilibrado, hay miedo, pánico o sobresaltos fáciles. Como Yuán-Fuente del canal Vejiga (acoplado con Riñón), V-64 regula directamente el qi del sistema Agua y la emoción del miedo. Indicado en miedo, propensión al susto y palpitaciones, manía y agitación (aclara Calor que agita el Shen y regula el Agua que controla el Fuego del Corazón).'
+      },
+      {
+        title: 'Diferencial en el canal · V-64 vs. V-63, V-65 y V-66',
+        text: 'V-64 (Yuán-Fuente) regula el Yuan Qi del Tai Yang en cefaleas occipitales, dolor dorsal persistente y sobresaltos o miedo ligados al eje Agua (pareja Yuán V-64 + R-3); frente a V-63 (Xi-Hendidura para esguince lumbar agudo y epilepsia), V-65 (sedación de exceso de Yang/Viento) y V-66 (Ying-Manantial enfriador de Calor agudo).'
       }
     ]
   },
@@ -4019,8 +4051,8 @@ window.POINT_DETAILS = {
       'En la planta del pie, en la depresión que se forma al flexionar los dedos, entre el segundo y tercer metatarsiano, aproximadamente en el tercio anterior de la línea media plantar.',
     functions: [
       {
-        title: 'Punto de emergencia · abre los orificios · calienta el Yang del Shao Yin',
-        text: 'Como Jing-Pozo del canal Shao Yin atribuido a la Madera, abre los orificios, elimina el frío, calienta el Yang del Shao Yin y es punto comúnmente usado en emergencias. Conecta los canales del Hígado (Madera) y del Riñón (Agua): suplementa Agua y humedece la Madera, deteniendo espasmos y convulsiones — útil en epilepsia, convulsiones pediátricas y todo cuadro donde el agua no irriga la madera y el fuego restringido genera viento.'
+        title: 'Punto de emergencia · Punto Hijo · calienta el Yang del Shao Yin',
+        text: 'Como Jing-Pozo del canal Shao Yin y punto Madera sobre un canal Agua (Agua genera Madera), R-1 es el Punto Hijo del Riñón — lo que explica su excepcional capacidad para drenar excesos y anclar hacia abajo. Abre los orificios, elimina el frío, calienta el Yang del Shao Yin y es punto comúnmente usado en emergencias (reanimación con DU-26). Conecta los canales del Hígado (Madera) y del Riñón (Agua): suplementa Agua y humedece la Madera, deteniendo espasmos y convulsiones — útil en epilepsia, convulsiones pediátricas y todo cuadro donde el agua no irriga la madera y el fuego restringido genera viento.'
       },
       {
         title: 'Yin que no restringe el Yang · enfermedades penetrantes hacia arriba',
@@ -4049,6 +4081,10 @@ window.POINT_DETAILS = {
       {
         title: '⚠ Precauciones de punción',
         text: 'R-1 puede ser muy sensible: si se punza profundo o se aplica moxibustión mucho tiempo, el paciente fácilmente siente calor o dolor. Evitar punción excesiva o moxibustión prolongada; preferir moxibustión indirecta con jengibre, sal o ajo.'
+      },
+      {
+        title: 'Diferencial en el canal · R-1 vs. R-2 y R-3',
+        text: 'R-1 (Jing-Pozo Hijo en la planta) es el ancla descendente de urgencia para reanimación, hipertensión (con H-3 y VB-20), cefalea de vértice, fuego ascendente e insomnio por exceso arriba/vacío abajo (con C-3); frente a R-2 (Ying-Manantial Fuego que despeja Calor por deficiencia de yin en el Jiao Inferior) y R-3 (Yuán-Fuente tónico de fondo que reconstruye yin y yang del Riñón sin la intensidad dolorosa plantar de R-1).'
       }
     ]
   },
@@ -4112,7 +4148,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Drena Calor del Riñón · combinaciones útiles',
-        text: 'Drena principalmente Calor del Riñón; los resultados mejoran combinado con B-6. Eficaz para enfermedades ginecológicas, sistema urinario, garganta y enfermedades del Corazón (especialmente síntomas de Calor del canal del Riñón). Alta tasa de efectividad al drenar en inflamación uterina, infecciones urinarias (uretritis, cistitis), tonsilitis y carditis. Combinarlo con R-1 para dolor intenso de los dedos del pie; con M-Tung 22.04 (Dabai) para entumecimiento del pie por protrusión discal lumbar.'
+        text: 'Drena principalmente Calor del Riñón; los resultados mejoran combinado con B-6. Eficaz para enfermedades ginecológicas, sistema urinario, garganta y enfermedades del Corazón (especialmente síntomas de Calor del canal del Riñón). Alta tasa de efectividad al drenar en inflamación uterina, infecciones urinarias (uretritis, cistitis), tonsilitis y carditis. Combinarlo con R-1 para dolor intenso de los dedos del pie.'
+      },
+      {
+        title: 'Diferencial en el canal · R-2 vs. R-3 y R-1',
+        text: 'Elige R-2 (Ying-Manantial Fuego) cuando domina el Calor por vacío de yin (pies calientes, prurito genital, diabetes/sed, infecciones urinarias con ardor) o el fuego deficiente del Ming Men con diarrea de alimentos sin digerir; frente a R-3 (reconstruye la raíz del yin y el yang del Riñón) y R-1 (ancla el Yang/Fuego que ya ha subido violentamente a la cabeza o al Shen).'
       }
     ]
   },
@@ -4192,7 +4232,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Lumbar · talón · colapso de Yang',
-        text: 'El canal primario, el luo y los tendinomusculares del Riñón ascienden por la columna: cualquier deficiencia del Riñón desnutre tendones, músculos y huesos, especialmente la región lumbar (residencia del Riñón). Usado en dolor lumbar por deficiencia y dolor de talón (deficiencia, lesión traumática o bloqueo doloroso) — punturar hasta que la sensación irradie fuertemente al talón. Citado en el Canto de las Nueve Agujas para Retornar el Yang en el colapso de yang (pérdida de conciencia, aversión al frío, contraflujo frío de extremidades).'
+        text: 'El canal primario, el luo y los tendinomusculares del Riñón ascienden por la columna: cualquier deficiencia del Riñón desnutre tendones, músculos y huesos, especialmente la región lumbar (residencia del Riñón). Usado en dolor lumbar por deficiencia (pareja Yuán + Shu con V-23) y dolor de talón (deficiencia, lesión traumática o bloqueo doloroso) — punturar hasta que la sensación irradie fuertemente al talón. Citado en el Canto de las Nueve Agujas para Retornar el Yang en el colapso de yang (pérdida de conciencia, aversión al frío, contraflujo frío de extremidades).'
+      },
+      {
+        title: 'Diferencial en el canal · R-3 vs. R-7, R-2 y R-4',
+        text: 'R-3 (Yuán-Fuente) es el pilar universal y más equilibrado del canal para nutrir yin, yang y esencia del Riñón (lumbago crónico, tinnitus, asma, fertilidad, garganta seca); frente a R-7 (Jing-Río Madre, superior en regulación de la sudoración, edema y tonificación pura del Yang/eje Metal-Agua), R-2 (despeja Calor por vacío) y R-4 (Luo, más centrado en asma por exceso arriba y miedo/agorafobia).'
       }
     ]
   },
@@ -4227,7 +4271,7 @@ window.POINT_DETAILS = {
       { points: ['R-7', 'P-5'], use: 'Interacción Metal-Agua, edema, asma' },
       { points: ['R-7', 'B-6'], use: 'Sudores nocturnos por deficiencia de yin' }
     ],
-    clinicalNote: 'Punto rey de la <b>sudoración</b>: con IG-4 se modula bidireccionalmente. Como Punto Madre, se tonifica siempre que el canal del Riñón tenga deficiencia. Coincide con el punto Maestro Tung 77.28 (Guangming), excelente para trastornos oculares.',
+    clinicalNote: 'Punto rey de la <b>sudoración</b>: con IG-4 se modula bidireccionalmente. Como Punto Madre, se tonifica siempre que el canal del Riñón tenga deficiencia. Al nutrir el Yin del Riñón y la esencia, destaca también en trastornos oculares crónicos (cataratas, fatiga visual, flotadores).',
     meridian: 'Riñón',
     element: 'Metal',
     types: ['Jing-Río (经)', 'Punto Metal', 'Punto Madre'],
@@ -4248,7 +4292,7 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Enfermedades oculares',
-        text: 'Como Madre del canal del Riñón, nutre y suplementa el yin del Riñón: trata astigmatismo, cataratas, miodesopsia (flotadores), fatiga ocular y dolor ocular (resultados extraordinarios). Su ubicación coincide con el punto M-Tung 77.28 (Guangming).'
+        text: 'Como Madre del canal del Riñón, nutre y suplementa el yin del Riñón: trata astigmatismo, cataratas, miodesopsia (flotadores), fatiga ocular y dolor ocular (resultados extraordinarios).'
       },
       {
         title: 'Entumecimiento de los dedos · regulación del agua',
@@ -4265,6 +4309,10 @@ window.POINT_DETAILS = {
       {
         title: 'Calor-Humedad de Vejiga e Intestinos',
         text: 'Riñón y Vejiga están relacionados interior-exteriormente. Los ataques repetidos de Calor-Humedad en la Vejiga a menudo involucran deficiencia subyacente del Riñón. Por sus acciones duales (regular el Riñón y drenar Calor-Humedad moviendo y ajustando las vías del agua), R-7 es ideal para estos casos. La acción de drenar Calor-Humedad también se extiende a los intestinos: diarrea, trastorno disentérico, pus y sangre en las heces, hemorroides sangrantes.'
+      },
+      {
+        title: 'Diferencial en el canal · R-7 vs. R-3 y R-10',
+        text: 'Elige R-7 (Punto Madre Metal) como rey de la sudoración (con IG-4 o C-6/B-6), en edema crónico por vacío de Yang renal, esguince lumbar al respirar o patología ocular crónica; frente a R-3 (más equilibrado para nutrir yin y esencia del Riñón en general) y R-10 (He-Mar Agua, líder en retención urinaria aguda y Calor-Humedad genitourinaria).'
       }
     ]
   },
@@ -4307,8 +4355,8 @@ window.POINT_DETAILS = {
       'En el extremo medial del pliegue poplíteo, entre los tendones del semitendinoso y el semimembranoso.',
     functions: [
       {
-        title: 'Verdadero punto Agua · representante del canal',
-        text: 'Como He-Mar y punto Agua del canal del Riñón (Agua), es un verdadero punto Agua que posee las características más representativas del agua. Comúnmente usado en enfermedades ginecológicas, sangrado persistente, distensión abdominal y dificultad para respirar; eficaz también en impotencia masculina.'
+        title: 'Verdadero punto Agua · Punto Raíz (Ben) del canal',
+        text: 'Como He-Mar y punto Agua del canal del Riñón (Agua), es el verdadero punto Agua (Punto Raíz / Ben) que posee las características más representativas del elemento. Comúnmente usado en enfermedades ginecológicas, sangrado persistente, distensión abdominal y dificultad para respirar; eficaz también en impotencia masculina.'
       },
       {
         title: 'Promueve la micción (acción más potente)',
@@ -4333,6 +4381,10 @@ window.POINT_DETAILS = {
       {
         title: 'Patrón dual deficiencia-Calor-Humedad',
         text: 'Existe estrecha relación entre Calor-Humedad del jiao inferior y deficiencia del Riñón: la deficiencia de yin puede dar Calor que se combina con Humedad; el Calor-Humedad prolongado consume primero el yin y luego el yang del Riñón. Por su acción secundaria de beneficiar el Riñón, R-10 está indicado cuando ambos patrones coexisten, frecuente en trastornos urinarios repetidos.'
+      },
+      {
+        title: 'Diferencial en el canal · R-10 vs. R-7, B-9 y H-8',
+        text: 'R-10 (He-Mar Agua Raíz) lidera dentro del canal del Riñón en retención urinaria aguda (con Ren-3), impotencia o sangrado uterino por Calor-Humedad y dolor periumbilical/inguinal; frente a R-7 (más enfocado en edema, sudoración y tonificación Yang), B-9 (Humedad pura y digestión) y H-8 (prurito y genitales externos del canal del Hígado).'
       }
     ]
   },
@@ -4388,7 +4440,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Lumbar y talón',
-        text: 'El canal luo del Riñón se eleva desde R-4 hacia la columna lumbar, acentuando la relación cercana de los Riñones con esta región: indicado para rigidez y dolor lumbar. Como R-3, también se usa para dolor del talón.'
+        text: 'El canal luo del Riñón se eleva desde R-4 hacia la columna lumbar, acentuando la relación cercana de los Riñones con esta región: indicado para rigidez y dolor lumbar (pareja Luo-Yuán con V-64). Como R-3, también se usa para dolor del talón y retención urinaria.'
+      },
+      {
+        title: 'Diferencial en el canal · R-4 vs. R-3 y R-5',
+        text: 'R-4 (Luo) es la elección específica para el eje psicoemocional del Riñón (miedo paralizante, falta de voluntad, agorafobia, somnolencia) y para asma con plenitud torácica superior (con P-7); frente a R-3 (tónico base más nutritivo del Riñón) y R-5 (Xi-Hendidura centrado en trastornos menstruales y sangre uterina).'
       }
     ]
   },
@@ -4440,7 +4496,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Trastornos menstruales · regulación de qi y sangre',
-        text: 'Como Xi del canal del Riñón, capaz de tratar trastornos de la sangre, regula qi y sangre en los vasos del Riñón, Ren Mai y Chong Mai. Indicado en variedad de trastornos menstruales: amenorrea, menstruación irregular, dismenorrea y menstruación retrasada (con opresión y dolor debajo del Corazón al inicio de la menstruación), tanto por deficiencia (de sangre o qi) como por exceso (estasis de sangre).'
+        text: 'Como Xi del canal del Riñón, capaz de tratar trastornos de la sangre, regula qi y sangre en los vasos del Riñón, Ren Mai y Chong Mai. Indicado en variedad de trastornos menstruales: amenorrea, menstruación irregular, dismenorrea (dolor antes de la regla; excelente con B-6, Ren-4 o B-10), masas abdominales por estasis y menstruación retrasada (con opresión y dolor debajo del Corazón al inicio de la menstruación), tanto por deficiencia (de sangre o qi) como por exceso (estasis de sangre). Entre sus indicaciones clásicas figuran también la dificultad para orinar y la visión borrosa (el Jing renal nutre los ojos).'
+      },
+      {
+        title: 'Diferencial en el canal · R-5 vs. R-3, R-4 y B-8',
+        text: 'R-5 (Xi-Hendidura) es el punto ginecológico focalizado del canal del Riñón (amenorrea, dismenorrea y retraso menstrual por raíz renal o estasis en Ren y Chong); frente a R-3 (tonificación global del Riñón), R-4 (asma y miedo) y B-8 (Xi del Bazo, más potente en crisis aguda de dismenorrea con coágulos y estasis uterina intensa).'
       }
     ]
   },
@@ -6484,7 +6544,7 @@ window.POINT_DETAILS = {
     ],
     indications: [
       'Retención o incontinencia urinaria, disuria',
-      'Micción frecuente, dolorosa o turbia (Damp-Heat)',
+      'Micción frecuente, dolorosa o turbia (Humedad-Calor)',
       'Menstruación irregular, dismenorrea, amenorrea',
       'Leucorrea, prurito y dolor genital',
       'Impotencia, emisión seminal, infertilidad',
@@ -6516,20 +6576,24 @@ window.POINT_DETAILS = {
       'En la línea media anterior, 4 cun por debajo del ombligo, 1 cun por encima de la sínfisis púbica.',
     functions: [
       {
-        title: 'Mu de la Vejiga · regula la micción',
-        text: 'Como punto de Alarma de la Vejiga, es el punto principal para regular su función de transformación del qi y la micción. Indicado tanto en retención urinaria como en incontinencia, enuresis, micción frecuente o difícil.'
+        title: 'Mu de la Vejiga · ubicación y contraste con Ren-4',
+        text: 'Deadman subraya la clave anatómica que distingue a ambos puntos vecinos: situado 1 cun sobre el pubis, directamente sobre el fondo vesical, Ren-3 predomina en cuadros de exceso, Humedad-Calor y estancamiento del Jiao Inferior (mientras Ren-4, 1 cun más arriba en el Dan Tian inferior, predomina en deficiencia y consolidación del Yuan Qi). Además, al reunirse aquí los tres canales Yin de la pierna con el Ren Mai, proyecta su acción a la vez sobre la Vejiga y el aparato reproductor.'
+      },
+      {
+        title: 'Regula la micción · transformación del qi vesical',
+        text: 'Como punto de Alarma de la Vejiga, es el punto principal para regular su función de transformación del qi y la micción. Indicado tanto en retención urinaria como en incontinencia, enuresis, micción frecuente o difícil (excelente combinado con B-6 o en pareja Mu-Shu con V-28).'
       },
       {
         title: 'Aclara Humedad-Calor del Jiao Inferior',
-        text: 'Drena la Humedad-Calor que se acumula en la vejiga y los genitales: orina escasa, oscura, turbia o dolorosa, disuria, infecciones urinarias, leucorrea espesa y prurito genital.'
+        text: 'Drena la Humedad-Calor que se acumula en la vejiga y los genitales: orina escasa, oscura, turbia o dolorosa, disuria, infecciones urinarias, leucorrea espesa y prurito genital (combinar con B-9).'
       },
       {
-        title: 'Regula el útero · trastornos menstruales',
-        text: 'Punto importante para los trastornos ginecológicos: menstruación irregular, dismenorrea, amenorrea, sangrado uterino, infertilidad y leucorrea. Nutre y regula el Chong y el Ren en el bajo vientre.'
+        title: 'Regula el útero y el sistema genital',
+        text: 'Punto importante para trastornos ginecológicos (menstruación irregular, dismenorrea, amenorrea, sangrado uterino, infertilidad y leucorrea, regulando Chong y Ren) y para la esfera reproductiva en ambos sexos (impotencia, emisión seminal, dolor genital y frío en el bajo vientre por deficiencia de Yang del Riñón). Precaución: vaciar la vejiga antes de punzar y evitar punción profunda en el embarazo.'
       },
       {
-        title: 'Beneficia el sistema genital',
-        text: 'Tonifica y regula la función reproductiva en ambos sexos: impotencia, emisión seminal, dolor genital y frío en el bajo vientre por deficiencia de Yang del Riñón.'
+        title: 'Diferencial clínico · Ren-3 vs. V-28, Ren-4 y B-9',
+        text: 'Elige Ren-3 como punto anterior de elección en exceso, Humedad-Calor o estancamiento de la Vejiga y el útero (cistitis aguda, retención urinaria, disuria, leucorrea); frente a V-28 (Shu Dorsal en S2, gran complemento desde el dorso y dolor sacro; pareja Mu-Shu Ren-3 + V-28), Ren-4 (1 cun más arriba, más tonificante de Yuan Qi, Yang/Yin de Riñón y deficiencia uterina) y B-9 (drenador distal de Humedad pura).'
       }
     ]
   },
@@ -6579,20 +6643,24 @@ window.POINT_DETAILS = {
       'En la cara lateral del abdomen, justo bajo el extremo libre de la 12.ª costilla.',
     functions: [
       {
-        title: 'Mu del Riñón · tonifica y regula el órgano',
-        text: 'Como punto de Alarma del Riñón, fortalece su qi y su Yang. Indicado en lumbago y debilidad lumbar, frío en la región renal, agotamiento y deficiencia constitucional con frío.'
+        title: 'Mu del Riñón sobre la Vesícula Biliar · flanco y agua',
+        text: 'Deadman ilumina su singular ubicación anatómica: el Mu-Frontal del Riñón reside sobre el canal de la Vesícula Biliar, en el extremo libre de la 12.ª costilla y directamente sobre el riñón. Eso une el metabolismo del agua del Riñón con el libre flujo lateral del Qi del costado (Shaoyang), explicando su especial eficacia en cólico renal, cálculos, edema y dolor del flanco. Precaución: punción oblicua y superficial (0,5–0,8 cun) para evitar el riñón.'
+      },
+      {
+        title: 'Tonifica y regula el Riñón · región lumbar',
+        text: 'Como punto de Alarma del Riñón, fortalece su qi y su Yang. Indicado en lumbago y debilidad lumbar (especialmente sordo, crónico, con sensación de frío; pareja Mu-Shu con V-23 o con Ren-4), frío en la región renal, agotamiento, deficiencia constitucional con frío y dolor del flanco y el hipocondrio.'
       },
       {
         title: 'Regula las vías del agua · trata el edema',
-        text: 'El Riñón gobierna el agua; VB-25 estimula la transformación y eliminación de líquidos. Útil en edema, retención de líquidos, distensión abdominal por acumulación de agua y trastornos de la micción.'
-      },
-      {
-        title: 'Fortalece la región lumbar',
-        text: 'Punto local y energético para el dolor lumbar, especialmente el de origen renal (sordo, crónico, con sensación de frío y debilidad), y para el dolor del flanco y el costado.'
+        text: 'El Riñón gobierna el agua; VB-25 estimula la transformación y eliminación de líquidos. Útil en edema (combinar con B-9), retención de líquidos, disuria, cálculos renales y distensión abdominal por acumulación de agua.'
       },
       {
         title: 'Armoniza el Jiao Medio e Inferior',
         text: 'Regula la relación entre el Riñón y los intestinos: distensión abdominal, borborigmos y diarrea, especialmente la diarrea matutina por deficiencia de Yang del Riñón.'
+      },
+      {
+        title: 'Diferencial clínico · VB-25 vs. V-23, H-13 y Ren-4',
+        text: 'Elige VB-25 (Mu lateral en 12.ª costilla) cuando la patología renal cursa con retención de líquidos o edema, dolor de flanco/cálculos renales o diarrea matutina con frío lumbar; frente a V-23 (Shu Dorsal en L2, tónico más completo del Yin, Yang, Jing y oídos; pareja Mu-Shu VB-25 + V-23), H-13 (11.ª costilla, Mu del Bazo centrado en Hígado-Bazo) y Ren-4 (gran tónico anterior del Yuan Qi y el útero).'
       }
     ]
   },
@@ -7313,20 +7381,24 @@ window.POINT_DETAILS = {
       'A 1,5 cun lateral al borde inferior de la apófisis espinosa de la 2.ª vértebra lumbar (L2).',
     functions: [
       {
-        title: 'Shu del Riñón · tonifica yin y yang',
-        text: 'Punto principal del dorso para fortalecer el Riñón en todas sus deficiencias. Indicado en agotamiento, frío, debilidad constitucional, impotencia, infertilidad, emisión seminal y trastornos de la menopausia.'
+        title: 'Shu Dorsal del Riñón · morada dorsal de Yin, Yang y Jing',
+        text: 'Deadman destaca que su ubicación en L2, flanqueando a DU-4 (Mìngmén, «Puerta de la Vida») en plena «morada del Riñón», convierte a V-23 en el punto dorsal más completo del organismo para sostener simultáneamente Yin, Yang, Qi y Esencia (Jing) en todas las deficiencias crónicas: agotamiento, frío, debilidad constitucional, impotencia, infertilidad, emisión seminal y trastornos de la menopausia (excelente con moxibustión y junto con Ren-4).'
       },
       {
         title: 'Fortalece la región lumbar y los huesos',
-        text: 'El Riñón gobierna los huesos y «reside» en la zona lumbar. V-23 es punto cardinal para el lumbago crónico por deficiencia, la debilidad de rodillas y los problemas óseos.'
+        text: 'El Riñón gobierna los huesos y «reside» en la zona lumbar. V-23 es punto cardinal para el lumbago crónico por deficiencia (pareja Shu-Mu con VB-25), la debilidad de rodillas y los problemas óseos.'
       },
       {
         title: 'Beneficia los oídos · la esencia · el qi',
-        text: 'El Riñón «se abre en los oídos» y recibe el qi del Pulmón. V-23 trata tinnitus, sordera y vértigo, nutre la esencia y ayuda al Riñón a «captar» el qi en el asma crónica.'
+        text: 'El Riñón «se abre en los oídos» y recibe el qi del Pulmón. V-23 trata tinnitus, sordera y vértigo (pareja Shu-Yuán con R-3), nutre la esencia y ayuda al Riñón a «captar» el qi en el asma crónica.'
       },
       {
         title: 'Regula el agua · micción',
         text: 'Favorece la transformación de líquidos: edema, enuresis, micción frecuente o escasa y otros trastornos urinarios por deficiencia de Yang del Riñón.'
+      },
+      {
+        title: 'Diferencial clínico · V-23 vs. VB-25, R-3 y Ren-4',
+        text: 'V-23 es el gran punto dorsal de base para toda deficiencia crónica del Riñón (lumbago, huesos, oídos, asma, fertilidad, frío); frente a VB-25 (Mu lateral en flanco, más específico en edema y dolor costal o cálculos), R-3 (Yuán distal en el tobillo; pareja Shu-Yuán V-23 + R-3) y Ren-4 (en el bajo vientre, especialmente potente con moxa para rescatar Yang y consolidar el Dan Tian inferior).'
       }
     ]
   },
@@ -7499,16 +7571,20 @@ window.POINT_DETAILS = {
       'Al nivel del 2.º agujero sacro posterior, a aproximadamente 1,5 cun lateral a la cresta media del sacro.',
     functions: [
       {
-        title: 'Shu de la Vejiga · regula la micción',
-        text: 'Regula la función de la Vejiga desde el dorso: indicado tanto en retención urinaria como en incontinencia, enuresis, micción frecuente o difícil.'
+        title: 'Shu de la Vejiga · transformación del qi vesical (Qìhuà)',
+        text: 'Deadman explica su amplio alcance por su ubicación en S2, sobre el plexo sacro que gobierna la transformación del qi de la Vejiga (Qìhuà): desde el dorso regula la micción tanto en exceso (retención, Humedad-Calor aguda) como en vacío (enuresis, incontinencia o micción frecuente, especialmente reforzado con V-23). Combinado con Ren-3 forma la pareja Shu-Mu de la Vejiga.'
       },
       {
         title: 'Drena Humedad-Calor del Jiao Inferior',
-        text: 'Aclara la Humedad-Calor de la vejiga y los genitales: orina turbia, oscura o dolorosa, disuria, leucorrea y prurito genital.'
+        text: 'Aclara la Humedad-Calor de la vejiga y los genitales: orina turbia, oscura o dolorosa, disuria, leucorrea y prurito genital (combinar con B-6).'
       },
       {
-        title: 'Beneficia el Jiao Inferior · punto local',
+        title: 'Beneficia el Jiao Inferior · punto local sacro',
         text: 'Regula los intestinos (diarrea, estreñimiento, dolor del bajo vientre) y alivia el dolor y la rigidez sacra y lumbosacra como punto local.'
+      },
+      {
+        title: 'Diferencial clínico · V-28 vs. Ren-3, V-27 y V-23',
+        text: 'Elige V-28 en trastornos vesicales dorsales (retención o incontinencia, cistitis, enuresis) y dolor sacro/lumbosacro en S2; frente a Ren-3 (Mu anterior, primera opción en Humedad-Calor vesical aguda; pareja Shu-Mu V-28 + Ren-3), V-27 (Shu del ID en S1, más específico cuando se mezclan diarrea/disentería y orina turbia) y V-23 (Shu del Riñón en L2, que reconstruye la raíz del Yang y Yin renal detrás de la debilidad vesical).'
       }
     ]
   }
