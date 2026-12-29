@@ -2411,7 +2411,7 @@ window.POINT_DETAILS = {
       { points: ['C-9', 'SJ-1', 'V-67'], use: 'Retención de orina con agitación' },
       { points: ['C-9', 'DU-26', 'Pc-9'], use: 'Reanimación en pérdida de conciencia' }
     ],
-    clinicalNote: 'El <em>sangrado de C-9</em> es muy efectivo para <b>mastitis</b> y para <em>congestión sanguínea cerebral</em> (ACV con Yang ascendente). Por la relación con la Vesicula Biliar, trata deficiencia VB-Corazón con palpitaciones severas y retraimiento.',
+    clinicalNote: 'El <em>sangrado de C-9</em> es muy efectivo para <b>mastitis</b> y para <em>congestión sanguínea cerebral</em> (ACV con Yang ascendente). Por la relación con la Vesícula Biliar, trata deficiencia VB-Corazón con palpitaciones severas y retraimiento.',
     nameOrigin: {
       chars: [
         { char: '少', pinyin: 'shào', meaning: 'pequeño, menor, joven; también nombre dado al canal Shao Yin' },
@@ -2426,8 +2426,8 @@ window.POINT_DETAILS = {
       'En el ángulo ungueal radial del dedo meñique, a 0,1 cun de la esquina de la uña.',
     functions: [
       {
-        title: 'Naturaleza dual madera-fuego',
-        text: 'Como Jing-Pozo del canal del Corazón posee a la vez naturaleza Madera y Fuego. Por el principio «tratar la madre para nutrir al hijo», la Madera (madre) tonifica al Fuego (hijo). Aunque el uso clínico moderno enfatiza los trastornos de exceso, los textos clásicos le dan igual peso a su capacidad para tratar la deficiencia de qi del Corazón.'
+        title: 'Naturaleza dual madera-fuego · Punto Madre',
+        text: 'Como Jing-Pozo del canal del Corazón posee a la vez naturaleza Madera y Fuego. En los Cinco Elementos, la Madera genera al Fuego: C-9 es el Punto Madre del canal, por lo que según el principio «tratar la madre para nutrir al hijo», la Madera (madre) tonifica al Fuego (hijo). Aunque el uso clínico moderno enfatiza los trastornos de exceso, los textos clásicos le dan igual peso a su capacidad para tratar la deficiencia de qi del Corazón.'
       },
       {
         title: 'Congestión cerebral · hipertensión',
@@ -2447,7 +2447,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Aplicaciones agudas · sangrado',
-        text: 'Como Jing-Pozo es efectivo en inflamación aguda, especialmente para aclarar Calor y asentar el Corazón. Sangrar C-9 junto con IG-11 da muy buen resultado en fiebres altas. También trata calor en palmas y boca; sangrar C-9 es muy efectivo para mastitis; combinado con SJ-1 y V-67 trata la retención de orina.'
+        text: 'Como Jing-Pozo es efectivo en inflamación aguda, especialmente para aclarar Calor y asentar el Corazón. Sangrar C-9 junto con IG-11 da muy buen resultado en fiebres altas; para reanimación en pérdida de conciencia se combina con DU-26 y Pc-9. También trata calor en palmas y boca; sangrar C-9 es muy efectivo para mastitis; combinado con SJ-1 y V-67 trata la retención de orina.'
+      },
+      {
+        title: 'Diferencial en el canal · C-9 vs. C-8 y C-7',
+        text: 'Elige C-9 (Jing-Pozo Madre + sangrado) como opción de urgencia aguda en síncope/reanimación, fiebre alta con delirio, congestión cerebral hipertensiva, mastitis y Calor en garganta, ojos o lengua; frente a C-8 (Ying-Manantial Fuego que despeja Calor descendido al Jiao Inferior y genitales) y C-7 (Yuán-Fuente regulador de fondo del Shen, insomnio y deficiencia de Corazón).'
       }
     ]
   },
@@ -2497,12 +2501,12 @@ window.POINT_DETAILS = {
       'En la palma, entre el cuarto y quinto huesos metacarpianos, donde la punta del meñique toca la palma al cerrar el puño.',
     functions: [
       {
-        title: 'Fuego dentro del Fuego',
-        text: 'Punto de Fuego dentro del Fuego: «muy útil y efectivo para todas las afecciones dolorosas y pruriginosas, especialmente de la región genital, así como para la uretritis». Fortalece el Corazón y trata palpitaciones con latidos rápidos.'
+        title: 'Fuego dentro del Fuego · Punto Raíz',
+        text: 'Punto de Fuego dentro del Fuego (Punto Raíz del elemento): «muy útil y efectivo para todas las afecciones dolorosas y pruriginosas, especialmente de la región genital, así como para la uretritis». Fortalece el Corazón y trata palpitaciones con latidos rápidos.'
       },
       {
         title: 'Aclara Fuego del Corazón · vías urogenitales',
-        text: 'Según el Lingshu los Ying-Manantial están indicados para «calor en el cuerpo». Un dicho clásico afirma: «Cuando el corazón se libera del calor, la orina fluirá». C-8 elimina el Fuego del Corazón que se transmite al Intestino Delgado (Taiyang de la mano) y luego a la Vejiga (Taiyang del pie), causando dificultad para orinar, enuresis, picazón o dolor genital. Suelen acompañar: insomnio, disturbios emocionales, sed, llagas en boca y lengua. Aunque también aclara Fuego del Corazón en el jiao superior, P-7 y P-8 son más indicados para ese fin; la aplicación principal de C-8 es eliminar Calor del jiao inferior.'
+        text: 'Según el Lingshu los Ying-Manantial están indicados para «calor en el cuerpo». Un dicho clásico afirma: «Cuando el corazón se libera del calor, la orina fluirá». C-8 elimina el Fuego del Corazón que se transmite al Intestino Delgado (Taiyang de la mano) y luego a la Vejiga (Taiyang del pie), causando dificultad para orinar, enuresis, picazón o dolor genital. Suelen acompañar: insomnio, disturbios emocionales, sed, llagas en boca y lengua. Aunque también aclara Fuego del Corazón en el jiao superior, Pc-7 y Pc-8 son más indicados para ese fin; la aplicación principal de C-8 es eliminar Calor del jiao inferior.'
       },
       {
         title: 'Regula el qi del Corazón · estancamiento y deficiencia',
@@ -2515,6 +2519,10 @@ window.POINT_DETAILS = {
       {
         title: 'Bao Mai · prolapso uterino',
         text: 'Según el Su Wen, «el bao mai (canal uterino) pertenece al Corazón y está conectado con el útero». Por ello C-8 está indicado para el prolapso uterino.'
+      },
+      {
+        title: 'Diferencial en el canal · C-8 vs. C-7 y C-9',
+        text: 'Elige C-8 cuando el Fuego del Corazón desciende al Jiao Inferior (cistitis, prurito o dolor genital, enuresis acompañada de insomnio/aftas) o hay estancamiento torácico y prolapso uterino vía Bao Mai; frente a C-7 (más amplio y nutritivo en insomnio y deficiencia de sangre/yin del Corazón) y C-9 (sangrado agudo en reanimación y congestión cefálica).'
       }
     ]
   },
@@ -2568,8 +2576,8 @@ window.POINT_DETAILS = {
         text: 'El Corazón gobierna el Shen. C-7 suplementa el qi del Corazón y aquieta el Shen, drena el Fuego del Corazón y abre los orificios para potenciar las funciones mentales. Punto esencial en enfermedades mentales. Trata neurastenia con insomnio y pérdida de memoria (deficiencia dual Corazón-Bazo), palpitaciones severas, vejación, ausencia mental, demencia con dolor, manía-abstinencia y epilepsia.'
       },
       {
-        title: 'Naturaleza Tierra · afinidad Corazón-Bazo',
-        text: 'Como punto Tierra del canal del Corazón tiene la naturaleza especial de un Yuán-Fuente para suplementar el Yuán Qi: especialmente apto para pacientes con capacidad cardíaca reducida y qi débil, y aún más en enfermedades mentales acompañadas de debilidad gastrointestinal. El Fuego gobierna la mente y la Tierra el Bazo-Estómago, lo que explica la afinidad. En los cinco movimientos el Fuego genera Tierra: C-7 trata enfermedades relacionadas Corazón-Bazo. Combinado con VB-34 (o C-1 con C-4) trata insomnio, mareos y trastorno mental.'
+        title: 'Naturaleza Tierra · Punto Hijo · afinidad Corazón-Bazo',
+        text: 'Como punto Tierra del canal del Corazón (en los Cinco Elementos el Fuego genera a la Tierra), C-7 es además el Punto Hijo del meridiano: por eso no solo tonifica y suplementa el Yuán Qi en deficiencia, sino que también seda el exceso de Fuego del Corazón («en exceso, drena al hijo»). Especialmente apto para pacientes con capacidad cardíaca reducida y qi débil, y aún más en enfermedades mentales acompañadas de debilidad gastrointestinal. El Fuego gobierna la mente y la Tierra el Bazo-Estómago, lo que explica la afinidad: C-7 trata enfermedades relacionadas Corazón-Bazo. Combinado con VB-34 (o C-1 con C-4) trata insomnio, mareos y trastorno mental.'
       },
       {
         title: 'Detiene hemorragias · vómito de sangre y epistaxis',
@@ -2594,6 +2602,10 @@ window.POINT_DETAILS = {
       {
         title: 'Palpitaciones · garganta · enuresis por Calor en Vejiga',
         text: 'Indicado en todo tipo de palpitaciones (incluidas palpitaciones por susto y latidos fuertes). Aclara el Calor del canal del Corazón en la garganta (hinchazón, congestión, sequedad, dolor). Por la conexión Corazón → Intestino Delgado → Vejiga Taiyang, trata la enuresis por acumulación de Calor en la Vejiga.'
+      },
+      {
+        title: 'Diferencial en el canal · C-7 vs. C-5, C-6 y C-8',
+        text: 'Elige C-7 (Yuán-Fuente y Punto Hijo) como punto universal del Shen, el sueño, la memoria y la deficiencia de sangre/yin del Corazón; frente a C-5 (Luo, superior en arritmias/ritmo, trastornos del habla y la lengua post-ACV y bloqueo emocional sin predominio de insomnio), C-6 (Xi-Hendidura, líder en sudoración nocturna y susto agudo) y C-8 (Fuego descendido a vías urogenitales).'
       }
     ]
   },
@@ -2624,7 +2636,7 @@ window.POINT_DETAILS = {
       deqi: 'Distensión local hacia el meñique'
     },
     combinations: [
-      { points: ['C-4', 'C-7'], use: 'Técnica daomo (Maestro Tung) para insomnio' },
+      { points: ['C-4', 'C-7'], use: 'Insomnio, inquietud emocional y neuralgia cubital' },
       { points: ['C-4', 'Ren-23'], use: 'Pérdida de voz aguda' },
       { points: ['C-4', 'C-5'], use: 'Trastorno de inquietud emocional' }
     ],
@@ -2648,7 +2660,7 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Nervio cubital · combinación con C-7',
-        text: 'Siguiendo el curso del canal, C-4 es efectivo para dolor del nervio cubital o parálisis. Usar la técnica de acoplamiento daomo del Maestro Tung combinando C-4 con C-7 es efectivo para insomnio.'
+        text: 'Siguiendo el curso del canal, C-4 es efectivo para dolor del nervio cubital o parálisis. La sinergia clásica de C-4 junto con C-7 refuerza el efecto sobre el insomnio, la inquietud emocional y los trastornos del nervio cubital.'
       },
       {
         title: '«Camino del Espíritu» · trastorno de inquietud',
@@ -2656,11 +2668,15 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Pérdida súbita de la voz',
-        text: 'Su capacidad para tratar la pérdida repentina de voz refleja su estatus de Jing-Río: el Lingshu afirma que los puntos Jing-Río deben puncionarse cuando hay cambios en la voz del paciente.'
+        text: 'Su capacidad para tratar la pérdida repentina de voz refleja su estatus de Jing-Río: el Lingshu afirma que los puntos Jing-Río deben puncionarse cuando hay cambios en la voz del paciente (excelente junto con Ren-23).'
       },
       {
         title: 'Yin dentro del Yang · tendones, huesos y frío profundo',
         text: 'Según el Lingshu: «cuando la enfermedad está en el yin dentro del yang (tendones y huesos), punza el punto Jing-Río del yin». Esto indica patología en estructuras yin de soporte (tendones, huesos) que funcionan dentro del contexto yang del cuerpo. C-4 está indicado para contracción del codo y el brazo, así como para una sensación de frío intenso profundo en la médula y los huesos.'
+      },
+      {
+        title: 'Diferencial en el canal · C-4 vs. C-5 y C-7',
+        text: 'Elige C-4 (Jing-Río Metal) ante pérdida súbita de la voz, cuadro psicoemocional acompañado de tos o jadeo, o contracción/frío profundo de brazo y huesos; frente a C-5 (más potente en rigidez lingual post-ACV y arritmias) y C-7 (base para insomnio crónico y deficiencia de sangre/yin).'
       }
     ]
   },
@@ -2674,7 +2690,7 @@ window.POINT_DETAILS = {
       'Pedir al paciente que <b>flexione el codo a 90°</b>.',
       'Identificar el <b>pliegue cubital del codo</b>.',
       'Localizar el <b>extremo cubital</b> del pliegue (el extremo más cercano al cuerpo).',
-      'El punto se aloja en una <b>depresión</b> entre el extremo del pliegue y el <em>epícondilo medial</em> del húmero, formando pareja con ID-8 (al otro lado del olecranon).'
+      'El punto se aloja en una <b>depresión</b> entre el extremo del pliegue y el <em>epicóndilo medial</em> del húmero, formando pareja con ID-8 (al otro lado del olecranon).'
     ],
     indications: [
       'Entumecimiento y temblor del brazo y mano',
@@ -2732,6 +2748,10 @@ window.POINT_DETAILS = {
       {
         title: 'Dolor de brazo · neuralgia cubital · lumbago',
         text: 'Muy efectivo para dolor en manos y brazos, con mejores resultados al combinar E-33 o SJ-3. Trata neuralgia del nervio cubital y enfermedades del codo. Por correspondencia locacional (codo-rodilla), también es un punto efectivo para el lumbago.'
+      },
+      {
+        title: 'Diferencial en el canal · C-3 vs. C-7 e ID-8',
+        text: 'Elige C-3 (He-Mar Agua) como el gran punto del miembro superior (temblor, entumecimiento, hemiplejía punturado hacia IG-11), de la Flema que nubla el Shen y de la desarmonía Corazón-Riñón; frente a C-7 (más específico de muñeca, insomnio y nutrición de sangre/yin) e ID-8 (su gemelo Yang al otro lado del codo, más dispersante de Calor del Tai Yang y afectación directa del surco cubital).'
       }
     ]
   },
@@ -2798,7 +2818,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Ojos y cabeza · viento en la cabeza',
-        text: 'El canal del Corazón se conecta con los tejidos que rodean el ojo, y el luo desde C-5 se extiende hacia el canal del Intestino Delgado (acoplado interior-exteriormente). Indicado para viento en la cabeza, cefalea y mareos, frecuentemente con enrojecimiento o dolor de ojos — reflejando desarmonía de ambos canales acoplados.'
+        text: 'El canal del Corazón se conecta con los tejidos que rodean el ojo, y el luo desde C-5 se extiende hacia el canal del Intestino Delgado (acoplado interior-exteriormente; pareja Luo-Yuán con ID-4). Indicado para viento en la cabeza, cefalea y mareos, frecuentemente con enrojecimiento o dolor de ojos — reflejando desarmonía de ambos canales acoplados.'
+      },
+      {
+        title: 'Diferencial en el canal · C-5 vs. C-7, C-4 y C-6',
+        text: 'Elige C-5 (Luo) cuando lideran los trastornos del ritmo cardíaco (arritmias), la rigidez lingual, afasia o tartamudeo y la desregulación emocional diurna; frente a C-7 (sueño, memoria y deficiencia de sangre/yin), C-4 (afonía súbita y tendones/huesos del brazo) y C-6 (sudoración nocturna y crisis aguda por susto).'
       }
     ]
   },
@@ -2818,7 +2842,7 @@ window.POINT_DETAILS = {
       'Sudoración nocturna por deficiencia de yin',
       'Sudoración espontánea de origen cardiaco',
       'Susto agudo con palpitaciones',
-      'Qí de susto de inversión de contraflujo (síncope por ira/miedo)',
+      'Qi de susto de inversión de contraflujo (síncope por ira/miedo)',
       'Sangrado por Calor en sangre (hematemesis)',
       'Dolor agudo precordial'
     ],
@@ -2866,6 +2890,10 @@ window.POINT_DETAILS = {
       {
         title: 'Susto agudo · inversión por contraflujo',
         text: 'Como Xi del Corazón calma y tranquiliza al Corazón en agudo: susto agudo con o sin palpitaciones. Específicamente indicado para «qi de susto de inversión de contraflujo»: pérdida de conciencia (patrón de inversión) cuando la ira severa deprime el qi, o el susto y miedo lo descienden rápida y violentamente.'
+      },
+      {
+        title: 'Diferencial en el canal · C-6 vs. C-7, C-5 y Pc-4',
+        text: 'Elige C-6 (Xi-Hendidura) como primera opción en sudoración nocturna («sudor ladrón», especialmente junto con R-7 o ID-3), susto agudo y hematemesis por Calor en sangre; frente a Pc-4 (superior en dolor anginoso agudo severo por estasis precordial), C-7 (insomnio crónico) y C-5 (arritmias y trastornos del habla/lengua).'
       }
     ]
   },
@@ -2930,11 +2958,15 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Reanima · restaura la conciencia',
-        text: 'Como todo Jing-Pozo, se usa en emergencias para abrir los orificios y despertar el Shen. La estimulación fuerte o el sangrado rompen el bloqueo de Flema o Calor que obstruye la conciencia, reactivando la circulación de qi y sangre hacia cerebro y Corazón. Indicado en pérdida de conciencia, coma, desmayo, epilepsia y manía.'
+        text: 'Como todo Jing-Pozo, se usa en emergencias para abrir los orificios y despertar el Shen. La estimulación fuerte o el sangrado rompen el bloqueo de Flema o Calor que obstruye la conciencia, reactivando la circulación de qi y sangre hacia cerebro y Corazón. Indicado en pérdida de conciencia, coma (combinar con DU-26 y Pc-9), desmayo, epilepsia y manía.'
       },
       {
         title: 'Activa el canal · dedo meñique',
         text: 'Como punto local, mueve qi y sangre en el extremo del canal tratando el estancamiento local. Indicado en dolor, entumecimiento o frío en el dedo meñique.'
+      },
+      {
+        title: 'Diferencial en el canal · ID-1 vs. ID-2 e ID-3',
+        text: 'ID-1 (Jing-Pozo + sangrado) es insustituible para lactancia insuficiente, mastitis aguda y reanimación de urgencia; frente a ID-2 (Ying-Manantial Agua, mejor en otitis, parotiditis o fiebre Tai Yang sin necesidad de sangrado) e ID-3 (Shu-Arroyo y llave del Du Mai, líder en columna, cuello y epilepsia).'
       }
     ]
   },
@@ -2993,11 +3025,15 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Expulsa Viento-Calor · enfermedades febriles',
-        text: 'El sistema Tai Yang (ID y Vejiga) es la capa más externa del cuerpo y la primera atacada por patógenos externos. Eficaz para expulsar Viento-Calor de la superficie. Indicado en enfermedades febriles, especialmente con ausencia de sudoración o agitación.'
+        text: 'El sistema Tai Yang (ID y Vejiga) es la capa más externa del cuerpo y la primera atacada por patógenos externos. Eficaz para expulsar Viento-Calor de la superficie. Indicado en enfermedades febriles, especialmente con ausencia de sudoración o agitación, y fiebre y escalofríos alternados (la sensibilidad entre ID-2 e ID-3 al palpar, según Wang Yu-Yi, sugiere estancamiento Shao Yang con síntomas auditivos). En el registro clásico (Deadman) apoya también de forma secundaria la insuficiencia de lactancia cuando acompaña Calor.'
       },
       {
         title: 'Activa el canal · dedo meñique',
         text: 'Como punto local promueve la circulación de qi y sangre en el extremo distal del canal. Indicado en dolor y entumecimiento de los dedos, especialmente el meñique.'
+      },
+      {
+        title: 'Diferencial en el canal · ID-2 vs. ID-1, ID-3 e ID-5',
+        text: 'Elige ID-2 (Ying-Manantial Agua) cuando predomina Calor agudo o Viento-Calor en oídos (combinar con SJ-3 o VB-2), garganta (con P-10), parótidas y enfermedades febriles; frente a ID-1 (lactancia/mastitis y reanimación por sangrado), ID-3 (columna, tortícolis y Du Mai) e ID-5 (Calor-Fuego más profundo en cuello, mandíbula, dientes y muñeca cubital).'
       }
     ]
   },
@@ -3030,7 +3066,7 @@ window.POINT_DETAILS = {
     combinations: [
       { points: ['ID-3', 'V-62'], use: 'Pareja Du Mai + Yang Qiao — dolor de espalda y columna' },
       { points: ['ID-3', 'V-10'], use: 'Tortícolis agudo' },
-      { points: ['ID-3', 'GV-14'], use: 'Epilepsia, agitación por Calor en Du Mai' }
+      { points: ['ID-3', 'DU-14'], use: 'Epilepsia, agitación por Calor en Du Mai' }
     ],
     clinicalNote: '<b>Punto distal más importante para tortícolis agudo</b>: con estimulación fuerte mientras el paciente intenta mover el cuello suavemente, la rigidez se libera en minutos. Como confluente del Du Mai, accede a toda la columna desde la mano.',
     nameOrigin: {
@@ -3047,8 +3083,8 @@ window.POINT_DETAILS = {
       'En el borde cubital de la mano, en la depresión proximal a la cabeza del quinto metacarpiano, en la unión de la piel dorsal y palmar. Coincide con el extremo del pliegue palmar distal al cerrar el puño.',
     functions: [
       {
-        title: 'Llave del Du Mai · gobierna el Yang sistémico',
-        text: 'Su clasificación más potente. El Du Mai («Mar del Yang») gobierna todo el qi Yang del cuerpo y recorre la columna vertebral hasta el cerebro. ID-3 es la llave que abre el Vaso Gobernador, permitiéndole regular el Yang Qi sistémico, tratar la columna y afectar directamente al cerebro y al Shen. Como Shu-Arroyo donde se reúne el Wei Qi y como punto Madera (Madera genera Fuego), añade capacidad de tonificación intrínseca sobre el canal para mover qi y sangre.'
+        title: 'Llave del Du Mai · Punto Madre · gobierna el Yang sistémico',
+        text: 'Su clasificación más potente. El Du Mai («Mar del Yang») gobierna todo el qi Yang del cuerpo y recorre la columna vertebral hasta el cerebro. ID-3 es la llave que abre el Vaso Gobernador, permitiéndole regular el Yang Qi sistémico, tratar la columna y afectar directamente al cerebro y al Shen. Como Shu-Arroyo donde se reúne el Wei Qi y como punto Madera (Punto Madre del canal: Madera genera Fuego), añade capacidad de tonificación intrínseca sobre el canal para mover qi y sangre.'
       },
       {
         title: 'Beneficia occipucio, cuello y espalda (acción principal)',
@@ -3060,15 +3096,19 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Calma el Shen · epilepsia y manía',
-        text: 'El canal se conecta internamente con el Corazón y, vía Du Mai, entra al cerebro. Doble acción: aclara Calor del Corazón (que agita al Shen) y desobstruye el Du Mai para «despertar» el cerebro y calmar el Viento interno. Indicado en epilepsia (a menudo combinado con V-62 para tratar día y noche) y manía/locura.'
+        text: 'El canal se conecta internamente con el Corazón y, vía Du Mai, entra al cerebro. Doble acción: aclara Calor del Corazón (que agita al Shen) y desobstruye el Du Mai para «despertar» el cerebro y calmar el Viento interno. Indicado en epilepsia (combinado con DU-14 en agitación por Calor en Du Mai, o con V-62 para tratar día y noche) y manía/locura.'
       },
       {
-        title: 'Combinación clásica ID-3 + V-62',
-        text: 'Una de las ocho parejas de los Vasos Extraordinarios. ID-3 abre el Du Mai (gobierna Yang, espalda, columna); V-62 abre el Yang Qiao Mai (gobierna movilidad, lado lateral, ojos). Juntos activan todo el aspecto Yang y posterior del cuerpo. Pareja suprema para dolor de espalda, cuello, columna, ciática, epilepsia y problemas del sistema nervioso.'
+        title: 'Combinación clásica ID-3 + V-62 · sudoración nocturna y malaria',
+        text: 'Una de las ocho parejas de los Vasos Extraordinarios. ID-3 abre el Du Mai (gobierna Yang, espalda, columna); V-62 abre el Yang Qiao Mai (gobierna movilidad, lado lateral, ojos). Juntos activan todo el aspecto Yang y posterior del cuerpo: pareja suprema para dolor de espalda, cuello, columna, ciática, epilepsia y problemas del sistema nervioso. Deadman destaca además dos usos clásicos clave de ID-3: la sudoración nocturna (combinado con C-6) y la malaria/fiebre alternante por regular la frontera entre Tai Yang y Shao Yang.'
       },
       {
         title: 'Beneficia orificios · ojos y oídos',
         text: 'El canal recorre mejilla y entra en oído y ojo. El Calor del ID puede ascender y bloquear estos orificios. Indicado en ojos rojos y dolorosos, tinnitus y sordera.'
+      },
+      {
+        title: 'Diferencial en el canal · ID-3 vs. ID-6 e ID-7',
+        text: 'ID-3 (llave del Du Mai) domina el eje central posterior completo (columna, occipucio, tortícolis, epilepsia y síndrome Tai Yang); frente a ID-6 (Xi-Hendidura, más focalizado en hombro congelado, dolor agudo localizado y vista cansada del anciano) e ID-7 (Luo, más orientado a ansiedad y trastornos emocionales vía Corazón y a la debilidad para cerrar el puño).'
       }
     ]
   },
@@ -3131,7 +3171,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Activa el canal · muñeca y brazo',
-        text: 'Como Jing-Río en la muñeca tiene fuerte acción local para desobstruir el estancamiento de qi y sangre en la articulación y a lo largo del canal. Indicado en dolor y debilidad en la muñeca (lado cubital), dolor en brazo, codo y hombro a lo largo del Tai Yang.'
+        text: 'Como Jing-Río en la muñeca tiene fuerte acción local para desobstruir el estancamiento de qi y sangre en la articulación y a lo largo del canal. Indicado en dolor y debilidad en la muñeca (lado cubital, incluida tenosinovitis del extensor cubital del carpo; combinar con IG-5), dolor en brazo, codo y hombro a lo largo del Tai Yang.'
+      },
+      {
+        title: 'Diferencial en el canal · ID-5 vs. ID-4, ID-6 e ID-2',
+        text: 'ID-5 (Jing-Río Fuego Raíz) destaca en hinchazón febril o inflamatoria de cuello, mandíbula y parótidas (paperas con VB-12), odontalgia y dolor dorsal-cubital de muñeca; frente a ID-4 (Yuán-Fuente, específico para ictericia y Humedad-Calor de Hígado-VB), ID-6 (Xi-Hendidura para hombro agudo y visión senil) e ID-2 (Ying-Manantial distal más centrado en oído agudo y fiebre inicial).'
       }
     ]
   },
@@ -3143,7 +3187,7 @@ window.POINT_DETAILS = {
     clinicalKey: '<b>He-Mar</b>, <b>Tierra</b> y <em>Punto Hijo</em> del ID. Sedación principal del canal: drena Fuego del Corazón acoplado. Punto local sobre el <em>nervio cubital</em> («hueso de la risa»).',
     locationSteps: [
       'Pedir al paciente que <b>flexione el codo</b>.',
-      'Identificar el <b>olecranon</b> (la punta del codo) y el <b>epícondilo medial</b> del húmero (la prominencia ósea interna).',
+      'Identificar el <b>olécranon</b> (la punta del codo) y el <b>epicóndilo medial</b> del húmero (la prominencia ósea interna).',
       'El punto se aloja en la <b>depresión profunda</b> entre ambos huesos.',
       'Palpar el <em>nervio cubital</em> como un cordón rodante — el punto está sobre él, en el fondo del surco.'
     ],
@@ -3195,6 +3239,10 @@ window.POINT_DETAILS = {
       {
         title: 'Resuelve Flema-Calor y Humedad-Calor · acumulaciones cervicales',
         text: 'Como Tierra tiene influencia sobre la Humedad (Tierra controla Humedad). El canal recorre cuello y axila, zonas propensas a nódulos por Flema-Fuego o Humedad-Calor (escrófula, paperas). Dispersa estas acumulaciones aclarando el Calor y transformando la Humedad. Indicado en hinchazón de mejillas (paperas), nódulos cervicales e hinchazón axilar.'
+      },
+      {
+        title: 'Diferencial en el canal · ID-8 vs. C-3 e ID-5',
+        text: 'ID-8 (He-Mar Tierra Hijo) es el punto principal de sedación del ID para drenar Fuego del Corazón/ID (epilepsia, encías, nódulos cervicales) y tratar directamente el surco del nervio cubital («hueso de la risa»); frente a C-3 (su gemelo Yin al otro lado del codo, más enfocado en hemiplejía, temblor y eje Corazón-Riñón) e ID-5 (muñeca, mandíbula y cuello).'
       }
     ]
   },
@@ -3205,7 +3253,7 @@ window.POINT_DETAILS = {
     chinese: '支正',
     clinicalKey: '<b>Luo</b> del ID — conecta con el Corazón. Por esta conexión, su acción distintiva es <em>calmar el Shen</em> a través del canal yang acoplado (en lugar de tratar directamente el zang).',
     locationSteps: [
-      'Localizar primero <b>ID-5</b> (depresión cubital de la muñeca) e <b>ID-8</b> (entre el olecranon y el epícondilo medial del codo).',
+      'Localizar primero <b>ID-5</b> (depresión cubital de la muñeca) e <b>ID-8</b> (entre el olécranon y el epicóndilo medial del codo).',
       'La línea entre ambos mide <b>12 cun</b>. Medir <b>5 cun</b> desde ID-5 hacia el codo.',
       'Alternativa: punto medio entre ID-5 e ID-8 menos 1 cun hacia la muñeca.',
       'El punto se aloja sobre el <b>borde cubital del antebrazo</b>, junto al borde posterior del cúbito.'
@@ -3257,11 +3305,15 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Beneficia dedos y codo · debilidad del canal (Luo clásico)',
-        text: 'Patología clásica de los colaterales del ID: debilidad y flacidez articular, especialmente incapacidad para agarrar objetos o cerrar el puño. ID-7 tonifica y mueve el qi en el canal y sus colaterales fortaleciendo tendones y músculos del antebrazo y la mano. Indicado en debilidad del brazo, imposibilidad de apretar el puño, dolor en codo, brazo y dedos (especialmente meñique).'
+        text: 'Patología clásica de los colaterales del ID (Ling Shu): en exceso produce relajación articular y atrofia o debilidad del codo (incapacidad para agarrar objetos o cerrar el puño); en deficiencia se manifiesta con pequeñas verrugas o excrecencias cutáneas. ID-7 tonifica y mueve el qi en el canal y sus colaterales fortaleciendo tendones y músculos del antebrazo y la mano. Indicado en debilidad del brazo, imposibilidad de apretar el puño, dolor en codo, brazo y dedos (especialmente meñique).'
       },
       {
         title: 'Beneficia los ojos',
         text: 'El canal del ID asciende hasta el ojo. ID-7 mejora la circulación de qi hacia la cabeza y órganos sensoriales por su conexión con el canal principal. Indicado en visión borrosa y mareos visuales.'
+      },
+      {
+        title: 'Diferencial en el canal · ID-7 vs. ID-3, ID-4 y C-5',
+        text: 'ID-7 (Luo) es el punto psicoemocional distintivo del canal del ID (ansiedad, miedo o depresión vía puente al Corazón, muy útil cuando se prefiere actuar desde el canal Yang acoplado) y clave en incapacidad para cerrar el puño y verrugas; frente a ID-3 (columna, tortícolis y Du Mai), ID-4 (ictericia y Humedad-Calor; combinables como pareja Luo-Yuán ID-7 + ID-4) y C-5 (Luo del Corazón, más directo sobre arritmias y habla).'
       }
     ]
   },
@@ -3274,7 +3326,7 @@ window.POINT_DETAILS = {
     locationSteps: [
       'Pedir al paciente que apoye la palma <b>contra el pecho</b> (gesto de «llevarse la mano al corazón»).',
       'En esta posición, la <b>apófisis estiloides del cúbito</b> se eleva y aparece una hendidura ósea evidente en su <em>cara radial</em>.',
-      'Palpar contra el hueso: se siente una <em>fisura clára</em> que solo es palpable en esta posición.',
+      'Palpar contra el hueso: se siente una <em>fisura clara</em> que solo es palpable en esta posición.',
       'Si la palma está hacia abajo, el tendón cubre la hendidura y el punto se vuelve difícil de localizar.'
     ],
     indications: [
@@ -3287,7 +3339,7 @@ window.POINT_DETAILS = {
     ],
     technique: {
       depth: '0,3–0,5 cun',
-      direction: 'Perpendicular hacia el epícondilo medial',
+      direction: 'Perpendicular hacia el epicóndilo medial',
       moxa: 'Permitida',
       deqi: 'Distensión profunda con irradiación al hombro'
     },
@@ -3325,6 +3377,10 @@ window.POINT_DETAILS = {
       {
         title: 'Calma el Shen en dolor agudo',
         text: 'Como punto del canal del ID (acoplado al Corazón) y Xi (condiciones agudas), trata el dolor o la opresión aguda que afectan al espíritu o causan ansiedad. Indicado en ansiedad y agitación en situaciones de dolor agudo o crisis.'
+      },
+      {
+        title: 'Diferencial en el canal · ID-6 vs. ID-3 e ID-4',
+        text: 'Elige ID-6 (Xi-Hendidura) ante dolor agudo y limitación súbita del hombro o la escápula («hombro congelado», «hombro de cincuenta años»), lumbalgia aguda (con V-57) y trastornos visuales del anciano (presbicia, cataratas, visión borrosa con V-2); frente a ID-3 (eje espinal completo, tortícolis por Du Mai y epilepsia) e ID-4 (muñeca cubital e ictericia por Humedad-Calor).'
       }
     ]
   },
@@ -3359,7 +3415,7 @@ window.POINT_DETAILS = {
       { points: ['ID-4', 'ID-6'], use: 'Dolor lateral cubital de muñeca' },
       { points: ['ID-4', 'SJ-5'], use: 'Cefalea Shao Yang con tinnitus' }
     ],
-    clinicalNote: 'Punto distintivo para <b>ictericia</b>: como Yuán del IG (involucrado en separar lo claro de lo turbio), drena Humedad-Calor sistémica. Indicación inusual para un punto del miembro superior — patrimonio clásico del <em>Jia Yi Jing</em>.',
+    clinicalNote: 'Punto distintivo para <b>ictericia</b>: como Yuán del ID (involucrado en separar lo claro de lo turbio), drena Humedad-Calor sistémica. Indicación inusual para un punto del miembro superior — patrimonio clásico del <em>Jia Yi Jing</em>.',
     nameOrigin: {
       chars: [
         { char: '腕', pinyin: 'wàn', meaning: 'muñeca' },
@@ -3379,7 +3435,7 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Aclara Calor y Humedad-Calor · ictericia (indicación clásica)',
-        text: 'El ID participa en la separación de lo «claro» y lo «turbio». Cuando la Humedad-Calor se acumula en el canal u órgano produce inflamación, dolor y disfunción. Como Yuán activa el qi Original para expulsar estos patógenos y drenar la Humedad-Calor, especialmente en el Jiao Superior (ojos, oídos) y a lo largo del canal. Indicación clásica y específica: ictericia (la Humedad-Calor obstruye Hígado-Vesícula, pero el ID también participa en eliminar lo turbio). También colecistitis con dolor en hipocondrio (algunos textos lo indican para dolor en el costado que impide respirar) e hinchazón y dolor de cuello y mejilla.'
+        text: 'El ID participa en la separación de lo «claro» y lo «turbio». Cuando la Humedad-Calor se acumula en el canal u órgano produce inflamación, dolor y disfunción. Como Yuán activa el qi Original para expulsar estos patógenos y drenar la Humedad-Calor, especialmente en el Jiao Superior (ojos, oídos) y a lo largo del canal. Indicación clásica y específica: ictericia (la Humedad-Calor obstruye Hígado-Vesícula, pero el ID también participa en eliminar lo turbio; excelente con VB-34). También colecistitis con dolor en hipocondrio (algunos textos lo indican para dolor en el costado que impide respirar), hinchazón y dolor de cuello y mejilla, y según el registro clásico (Deadman) sed excesiva / síndrome de desgaste (Xiāo Kě) por Calor que consume fluidos.'
       },
       {
         title: 'Activa el canal · mano, muñeca y brazo',
@@ -3388,6 +3444,10 @@ window.POINT_DETAILS = {
       {
         title: 'Beneficia los sentidos · aclara la cabeza',
         text: 'Como punto distal, tiene efecto en el extremo opuesto del canal. Aclara Calor y Viento que obstruyen los orificios sensoriales. Indicado en tinnitus y dolor de oído, cefalea y rigidez de nuca.'
+      },
+      {
+        title: 'Diferencial en el canal · ID-4 vs. ID-5, ID-6 e ID-7',
+        text: 'ID-4 (Yuán-Fuente) es el punto elegido en ictericia, colecistitis o dolor costal por Humedad-Calor y dolor crónico del borde cubital de la muñeca; frente a ID-5 (Fuego agudo en cuello, mandíbula y dientes), ID-6 (hombro congelado y vista senil) e ID-7 (trastornos emocionales vía Corazón).'
       }
     ]
   },
@@ -6320,16 +6380,24 @@ window.POINT_DETAILS = {
       'En la línea media anterior, 6 cun por encima del ombligo, 1 cun por debajo de Ren-15.',
     functions: [
       {
-        title: 'Mu del Corazón · calma el Shen',
-        text: 'Como punto de Alarma del Corazón, es punto principal para calmar la mente y el espíritu (Shen). Indicado en ansiedad, palpitaciones, agitación, insomnio, mala memoria, tristeza y desasosiego.'
+        title: 'Mu del Corazón · eje Corazón-Estómago-diafragma',
+        text: 'La explicación de Deadman ilumina su doble acción torácica y digestiva: como punto de Alarma anterior del Corazón, Ren-14 se sitúa en el epigastrio superior — directamente bajo el corazón y sobre el estómago —, justo en la encrucijada donde el qi rebelde gástrico y la Flema formada en el Jiao Medio ascienden hacia el pecho y nublan el Shen.'
+      },
+      {
+        title: 'Calma el Shen · ansiedad e insomnio',
+        text: 'Como punto de Alarma del Corazón, es punto principal para calmar la mente y el espíritu (Shen). Indicado en ansiedad, palpitaciones, agitación, insomnio, mala memoria, tristeza y desasosiego (excelente combinado con Pc-6 o C-7).'
       },
       {
         title: 'Transforma la Flema · trastornos mentales',
-        text: 'Abre los «orificios del Corazón» cuando están obstruidos por Flema: punto importante para trastornos mentales graves —manía, retraimiento, epilepsia y comportamiento incoherente— de etiología Flema-Fuego o Flema fría.'
+        text: 'Abre los «orificios del Corazón» cuando están obstruidos por Flema: punto importante para trastornos mentales graves —manía, retraimiento, epilepsia y comportamiento incoherente— de etiología Flema-Fuego o Flema fría (combinar con Ren-12 cuando la Flema nace en el Estómago).'
       },
       {
         title: 'Regula el pecho · desciende el qi rebelde',
-        text: 'Hace descender el qi rebelde que asciende al pecho y al epigastrio: opresión y dolor torácico, dolor cardiaco, así como náuseas, vómitos, reflujo e hipo cuando el qi del Estómago contracorriente afecta la región del Corazón.'
+        text: 'Hace descender el qi rebelde que asciende al pecho y al epigastrio: opresión y dolor torácico, dolor cardiaco (angina) con sensación de plenitud, así como náuseas, vómitos, reflujo e hipo cuando el qi del Estómago contracorriente afecta la región del Corazón. Precaución: no punzar profundo ni hacia arriba por el lóbulo izquierdo del hígado.'
+      },
+      {
+        title: 'Diferencial clínico · Ren-14 vs. V-15, Ren-17 y C-7',
+        text: 'Elige Ren-14 cuando la patología del Corazón involucra exceso, Flema que nubla la mente, dolor precordial o eje Corazón-Estómago (reflujo, náuseas, opresión epigástrica alta); frente a V-15 (Shu Dorsal, superior en deficiencia crónica de sangre/yin del Corazón; combinables como pareja Shu-Mu V-15 + Ren-14), Ren-17 (Hui del Qi en medio del pecho, centrado en estancamiento de qi torácico/pulmonar y lactancia) y C-7 (punto distal base para el Shen).'
       }
     ]
   },
@@ -6378,20 +6446,28 @@ window.POINT_DETAILS = {
       'En la línea media anterior, 3 cun por debajo del ombligo.',
     functions: [
       {
+        title: 'Mu del Intestino Delgado · paradoja del Dan Tian inferior',
+        text: 'Deadman explica la aparente paradoja de su clasificación: aunque es el Mu-Frontal del Intestino Delgado (y regula la separación de líquidos y el dolor del bajo vientre), su ubicación en el Dan Tian inferior y su cruce con los tres canales Yin de la pierna (Bazo, Hígado y Riñón) lo convierten en el gran reservorio capaz de consolidar tanto el Yang (especialmente con moxa) como el Yin y la Sangre (con aguja).'
+      },
+      {
         title: 'Tonifica el Yuan Qi · raíz del Yang y la esencia',
-        text: 'Aunque es Mu del Intestino Delgado, su función capital es nutrir el Qi Original (Yuan Qi), el Yang del Riñón y la esencia (Jing). Punto fundamental en todo estado de agotamiento, debilidad constitucional y deficiencia de Yang: cansancio profundo, frío, impotencia, infertilidad y envejecimiento prematuro.'
+        text: 'Su función capital es nutrir el Qi Original (Yuan Qi), el Yang del Riñón y la esencia (Jing). Punto fundamental en todo estado de agotamiento, debilidad constitucional y deficiencia de Yang: cansancio profundo, frío, impotencia, emisión seminal, infertilidad y envejecimiento prematuro (combinar con E-36 o DU-4).'
       },
       {
         title: 'Rescata el Yang colapsado · reanimación',
-        text: 'Con moxibustión abundante, es uno de los puntos clave para «devolver el Yang y rescatar del colapso»: extremidades frías, pulso desvanecido, sudor frío, shock. Consolida la vitalidad cuando la vida se apaga.'
+        text: 'Junto con Ren-6 y Ren-8, con moxibustión abundante es uno de los puntos clave para «devolver el Yang y rescatar del colapso»: extremidades frías, pulso desvanecido, sudor frío, shock. Consolida la vitalidad cuando la vida se apaga.'
       },
       {
         title: 'Beneficia el útero · regula la menstruación',
-        text: 'Punto principal del bajo vientre para los trastornos ginecológicos por deficiencia y frío: menstruación irregular, dismenorrea, amenorrea, leucorrea, infertilidad y sangrado uterino. Nutre el Chong y el Ren.'
+        text: 'Punto principal del bajo vientre para los trastornos ginecológicos por deficiencia y frío: menstruación irregular, dismenorrea, amenorrea, leucorrea, infertilidad y sangrado uterino. Nutre el Chong y el Ren (combinar con B-6). Precaución: vaciar la vejiga antes de punzar y contraindicado punzar en el embarazo.'
       },
       {
         title: 'Regula el Jiao Inferior · micción y deposición',
         text: 'Beneficia la Vejiga y los intestinos: incontinencia o retención de orina, enuresis, micción frecuente, diarrea crónica y dolor por frío en el bajo vientre.'
+      },
+      {
+        title: 'Diferencial clínico · Ren-4 vs. V-27, Ren-6 y Ren-3',
+        text: 'Elige Ren-4 para reconstruir la raíz (Yuan Qi, Yang/Yin de Riñón, Jing, útero y colapso de Yang); frente a V-27 (Shu Dorsal del ID, más específico para drenar Humedad-Calor urinaria/intestinal y dolor sacro; combinables como pareja Shu-Mu V-27 + Ren-4), Ren-6 (más enfocado en mover y tonificar el Qi del bajo vientre y el estancamiento) y Ren-3 (Mu de la Vejiga, primera elección en exceso o Humedad-Calor aguda de la vejiga).'
       }
     ]
   },
@@ -6865,16 +6941,24 @@ window.POINT_DETAILS = {
       'A 1,5 cun lateral al borde inferior de la apófisis espinosa de la 5.ª vértebra dorsal (T5).',
     functions: [
       {
-        title: 'Shu del Corazón · calma el Shen',
-        text: 'Punto principal del dorso para regular el Corazón y calmar la mente. Indicado en palpitaciones, ansiedad, agitación, insomnio, mala memoria, sueños excesivos y, en exceso, manía y epilepsia.'
+        title: 'Shu Dorsal del Corazón · puerta dorsal del soberano',
+        text: 'Según la fisiología clásica (Deadman), en T5 el qi del Corazón —emperador de los órganos y residencia del Shen— se infunde directamente en la espalda. Por eso V-15 actúa tanto reconstruyendo en profundidad los cuatro vacíos del Corazón (qi, sangre, yin y yang) como despejando el exceso de Fuego o Flema-Fuego que agita la mente. Su acción psicoemocional se potencia en la línea externa de la Vejiga junto con V-44 (Shéntáng) y desde el frente con la pareja Shu-Mu V-15 + Ren-14.'
+      },
+      {
+        title: 'Calma el Shen · exceso y deficiencia',
+        text: 'Punto principal del dorso para regular el Corazón y calmar la mente. Indicado en palpitaciones, ansiedad, agitación, insomnio, mala memoria, sueños excesivos y, en exceso, manía, retraimiento y epilepsia.'
       },
       {
         title: 'Nutre la sangre y el yin del Corazón',
-        text: 'Tonifica el Corazón en deficiencia: palpitaciones por deficiencia de sangre, sudores nocturnos por deficiencia de yin, fatiga mental y desánimo.'
+        text: 'Tonifica el Corazón en deficiencia: palpitaciones por deficiencia de sangre (combinar con B-6), sudores nocturnos por deficiencia de yin, sudoración espontánea, tos con sangre, fatiga mental y desánimo.'
       },
       {
-        title: 'Regula el pecho · vigoriza la sangre',
-        text: 'Beneficia el tórax y la circulación de la sangre en el Corazón: dolor y opresión torácica, dolor cardiaco, y patrones con estasis de sangre del Corazón.'
+        title: 'Regula el pecho · vigoriza la sangre · precaución',
+        text: 'Beneficia el tórax y la circulación de la sangre en el Corazón: dolor y opresión torácica, dolor cardiaco y patrones con estasis de sangre del Corazón. Precaución: punción oblicua medial (0,5–0,8 cun) por riesgo de neumotórax.'
+      },
+      {
+        title: 'Diferencial clínico · V-15 vs. Ren-14, C-7 y V-14',
+        text: 'Elige V-15 como base dorsal tanto para deficiencia crónica de sangre/yin/qi del Corazón (insomnio, sudor nocturno, memoria) como para regular el Shen en profundidad (junto con V-44 o en pareja Shu-Mu con Ren-14); frente a Ren-14 (más centrado en Flema-Fuego y eje gástrico-epigástrico), C-7 (regulador distal en la muñeca) y V-14 (Shu del Pericardio en T4, más focalizado en opresión torácica y estasis/angina del pericardio).'
       }
     ]
   },
@@ -7353,16 +7437,20 @@ window.POINT_DETAILS = {
       'Al nivel del 1.er agujero sacro posterior, a aproximadamente 1,5 cun lateral a la cresta media del sacro.',
     functions: [
       {
-        title: 'Shu del Intestino Delgado · separa claro y turbio',
-        text: 'Regula la función del Intestino Delgado desde el dorso: favorece la separación de lo claro y lo turbio y normaliza el tránsito, tratando diarrea, disentería y dolor del bajo vientre.'
+        title: 'Shu del Intestino Delgado · eje claro/turbio entre heces y orina',
+        text: 'Deadman aclara por qué este punto dorsal (a nivel de S1) actúa a la vez sobre el tránsito intestinal y la micción: el Intestino Delgado recibe lo digerido del Estómago y «separa lo claro de lo turbio», enviando los fluidos puros hacia el Bazo y repartiendo los impuros entre la Vejiga (orina) y el Intestino Grueso (heces). Cuando falla por Humedad-Calor o vacío aparecen simultáneamente diarrea, disentería o sangre en heces junto con disuria, orina turbia, emisión seminal o enuresis, además de dolor del bajo vientre.'
       },
       {
         title: 'Drena Humedad-Calor del Jiao Inferior',
-        text: 'Aclara la Humedad-Calor que desciende a la vejiga y los genitales: orina escasa, turbia o dolorosa, disuria, leucorrea y prurito genital.'
+        text: 'Aclara la Humedad-Calor que desciende a la vejiga y los genitales: orina escasa, turbia o dolorosa, retención urinaria, disuria, leucorrea y prurito genital (combinar con Ren-3).'
       },
       {
         title: 'Punto local · dolor sacro',
-        text: 'Beneficia la región sacra: dolor sacro y de la articulación sacroilíaca, y hemorroides.'
+        text: 'Beneficia la región sacra: dolor sacro y de la articulación sacroilíaca (combinar con V-31), y hemorroides.'
+      },
+      {
+        title: 'Diferencial clínico · V-27 vs. Ren-4, V-28 y V-25',
+        text: 'Elige V-27 cuando hay Humedad-Calor mixta intestinal-urinaria (diarrea o disentería junto con orina turbia/disuria) o dolor sacroilíaco alto (S1); frente a Ren-4 (Mu anterior, mucho más tonificante del Yuan Qi, Riñón y útero; pareja Shu-Mu V-27 + Ren-4), V-28 (Shu de la Vejiga en S2, más focalizado en retención y micción pura de la Vejiga) y V-25 (Shu del Intestino Grueso en L4, centrado en estreñimiento, motilidad colónica y lumbalgia lumbar baja).'
       }
     ]
   },
