@@ -4549,12 +4549,12 @@ window.POINT_DETAILS = {
         text: 'Como Jing-Pozo, el qi del canal es más superficial, extremadamente dinámico y cambia de polaridad (de Yin a Yang). Los Jing-Pozo son los más potentes para actuar sobre el extremo opuesto del canal — Corazón, pecho y cabeza — y para tratar emergencias agudas. Capacidad inigualable para restaurar la conciencia, aclarar el Calor del sistema Corazón/Pericardio y calmar el Shen de forma rápida y contundente: su acción es como un estímulo de shock energético para revertir un colapso.'
       },
       {
-        title: 'Madera genera Fuego · función tonificante intrínseca',
-        text: 'Como punto Madera de un canal de Fuego Ministerial, la Madera es la madre del Fuego (Cinco Movimientos). Pc-9 tiene la capacidad intrínseca de fortalecer y dar soporte al Pericardio y al Corazón en casos de deficiencia, aunque esta función tonificante es menos prominente que su poderosa acción de aclarar Calor.'
+        title: 'Madera genera Fuego · Punto Madre del Pericardio',
+        text: 'Como punto Madera de un canal de Fuego Ministerial, la Madera es la madre del Fuego (Cinco Movimientos): Pc-9 es el Punto Madre del Pericardio y tiene la capacidad intrínseca de fortalecer y dar soporte al Pericardio y al Corazón en casos de deficiencia, aunque esta función tonificante es menos prominente que su poderosa acción de aclarar Calor.'
       },
       {
         title: 'Restaura la conciencia · abre los orificios del Corazón (acción más espectacular)',
-        text: 'La pérdida de conciencia (síncope, coma, ACV, golpe de calor) se entiende como Calor extremo o Flema-Calor que «obstruye los orificios del Corazón»: el Shen queda atrapado, incapaz de manifestarse. Como Jing-Pozo del canal del Pericardio (protector directo del Corazón), Pc-9 tiene la capacidad más directa y rápida para desbloquear estos orificios y drenar el Calor que los obstruye. La estimulación fuerte (típicamente sangrado) provoca un estímulo intenso que viaja instantáneamente por el canal al Corazón, dispersando el bloqueo, enfriando el Calor y permitiendo que el Shen «despierte». Reinicio de emergencia del sistema Corazón-Mente. Indicado en pérdida de conciencia por ACV, golpe de calor, síncope y epilepsia; fiebre alta con delirio o confusión; convulsiones febriles infantiles.'
+        text: 'La pérdida de conciencia (síncope, coma, ACV, golpe de calor) se entiende como Calor extremo o Flema-Calor que «obstruye los orificios del Corazón»: el Shen queda atrapado, incapaz de manifestarse. Como Jing-Pozo del canal del Pericardio (protector directo del Corazón), Pc-9 tiene la capacidad más directa y rápida para desbloquear estos orificios y drenar el Calor que los obstruye. La estimulación fuerte (típicamente sangrado) provoca un estímulo intenso que viaja instantáneamente por el canal al Corazón, dispersando el bloqueo, enfriando el Calor y permitiendo que el Shen «despierte». Reinicio de emergencia del sistema Corazón-Mente. Indicado en pérdida de conciencia por ACV, golpe de calor, síncope y epilepsia (combinar con DU-26); fiebre alta con delirio o confusión (con IG-11); convulsiones febriles infantiles.'
       },
       {
         title: 'Calma el Shen · agitación mental severa',
@@ -4563,6 +4563,10 @@ window.POINT_DETAILS = {
       {
         title: 'Aclara Calor del Jiao Superior · lengua y garganta',
         text: 'El canal interno del Pericardio tiene conexiones con pecho, garganta y raíz de la lengua; además, el Corazón «se abre a la lengua». Cuando el Calor del Corazón/Pericardio asciende por estas vías, se manifiesta como inflamación, dolor, hinchazón, rigidez o úlceras. Como punto distal, Pc-9 «tira» del Calor hacia abajo y afuera, alejándolo del Jiao Superior. Indicado en úlceras bucales y linguales, lengua hinchada o rígida e incapacidad para hablar (sangrar acelera la curación); dolor de garganta agudo y severo (actúa como antiinflamatorio y analgésico a distancia).'
+      },
+      {
+        title: 'Diferencial en el canal · Pc-9 vs. Pc-8 y C-9',
+        text: 'Pc-9 (Jing-Pozo Madre + sangrado en la punta del dedo medio) es la primera opción de emergencia para reanimar, cortar convulsiones febriles y enfriar lengua o garganta; frente a Pc-8 (Ying-Manantial Fuego en la palma, más enfocado en Fuego intenso del Corazón, psicosis/manía, aftas y Calor gástrico) y C-9 (Jing-Pozo del Corazón, más vinculado a hipertensión/congestión cerebral y mastitis).'
       }
     ]
   },
@@ -4606,11 +4610,11 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Fuego dentro del Fuego · Punto Raíz',
-        text: 'Como Ying-Manantial el qi fluye con rapidez, lo que confiere capacidad inherente para aclarar Calor del canal y del órgano relacionado (Corazón/Pericardio): ideal para síndromes de Calor agudos o con manifestaciones mentales. Como Fuego en canal de Fuego es el punto Raíz (Ben): comparte la misma naturaleza elemental que el propio canal y órgano. Esto lo convierte en uno de los puntos más potentes del cuerpo para drenar el Fuego directamente desde Corazón y Pericardio. Como Punto Fantasma (Gui Xin · «Corazón Fantasma»), está vinculado al tratamiento de trastornos mentales severos, especialmente con Flema o Calor que obstruyen el Shen.'
+        text: 'Como Ying-Manantial el qi fluye con rapidez, lo que confiere capacidad inherente para aclarar Calor del canal y del órgano relacionado (Corazón/Pericardio): ideal para síndromes de Calor agudos o con manifestaciones mentales. Como Fuego en canal de Fuego es el punto Raíz (Ben): comparte la misma naturaleza elemental que el propio canal y órgano. Esto lo convierte en uno de los puntos más potentes del cuerpo para drenar el Fuego directamente desde Corazón y Pericardio. Como Punto Fantasma (Guǐ Kū · «Cueva Fantasma» en los 13 Puntos Fantasma de Sūn Sī-miǎo), está vinculado al tratamiento de trastornos mentales severos, especialmente con Flema o Calor que obstruyen el Shen.'
       },
       {
         title: 'Aclara Fuego del Corazón · calma el Shen (acción principal)',
-        text: 'El «Fuego del Corazón» es un estado patológico de hiperactividad extrema que consume el yin y agita violentamente al Shen. Como punto Fuego de un canal de Fuego, Pc-8 actúa como una «chimenea» o «ventilación» directa para este Fuego: con dispersión o sangrado libera el Calor del Jiao Superior de forma rápida y eficaz, reduciendo la «temperatura» y la «presión» del sistema Corazón/Pericardio. Indicado en trastornos mentales graves (manía, agitación psicótica, epilepsia — sedación potente del Corazón y la mente), ansiedad/insomnio/palpitaciones por Calor que agita el Corazón, y úlceras bucales/linguales (aftas) — especialmente en la punta de la lengua.'
+        text: 'El «Fuego del Corazón» es un estado patológico de hiperactividad extrema que consume el yin y agita violentamente al Shen. Como punto Fuego de un canal de Fuego, Pc-8 actúa como una «chimenea» o «ventilación» directa para este Fuego: con dispersión o sangrado libera el Calor del Jiao Superior de forma rápida y eficaz, reduciendo la «temperatura» y la «presión» del sistema Corazón/Pericardio. Indicado en trastornos mentales graves (manía, agitación psicótica con DU-26, epilepsia — sedación potente del Corazón y la mente), ansiedad/insomnio/palpitaciones por Calor que agita el Corazón, úlceras bucales/linguales (aftas) — especialmente en la punta de la lengua (combinar con C-8) — y sudoración excesiva o nerviosa de las palmas.'
       },
       {
         title: 'Enfría la sangre · trastornos cutáneos y hemorragias',
@@ -4618,7 +4622,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Armoniza el Estómago · aclara Calor del Jiao Medio',
-        text: 'El canal interno del Pericardio desciende a través del diafragma y conecta con el Jiao Medio (Estómago y Bazo). El Fuego del Corazón puede transmitirse hacia abajo, afectando al Estómago. Al aclarar el Fuego en su origen, Pc-8 elimina el Calor transmitido al Estómago y restaura su función descendente. Indicado en vómitos, náuseas y mal aliento por Calor de Estómago; sed intensa por Calor interno que consume fluidos.'
+        text: 'El canal interno del Pericardio desciende a través del diafragma y conecta con el Jiao Medio (Estómago y Bazo). El Fuego del Corazón puede transmitirse hacia abajo, afectando al Estómago. Al aclarar el Fuego en su origen, Pc-8 elimina el Calor transmitido al Estómago y restaura su función descendente. Indicado en vómitos, náuseas y mal aliento por Calor de Estómago (combinar con Ren-12); sed intensa por Calor interno que consume fluidos.'
+      },
+      {
+        title: 'Diferencial en el canal · Pc-8 vs. Pc-7, Pc-9 y C-8',
+        text: 'Pc-8 (Fuego Raíz y Punto Fantasma) es la «chimenea» más directa para el Fuego del Corazón en el Jiao Superior (aftas en punta lingual, manía, halitosis, palmas sudorosas); frente a Pc-7 (Yuán Hijo, más equilibrado en cuadros crónicos por Fuego y túnel carpiano), Pc-9 (urgencia de reanimación por sangrado) y C-8 (Fuego del Corazón descendido al Jiao Inferior y vías urogenitales).'
       }
     ]
   },
@@ -4661,8 +4669,8 @@ window.POINT_DETAILS = {
       'En el centro del pliegue transversal de la muñeca, entre los tendones del palmar largo y el flexor radial del carpo.',
     functions: [
       {
-        title: 'Yuán-Fuente · Tierra como Hijo del Fuego',
-        text: 'Como Yuán-Fuente conecta directamente con el Yuan Qi del sistema funcional Pericardio/Corazón: capacidad para regular profundamente la función del Pericardio (y por extensión del Corazón), tratando tanto exceso como deficiencia. Como Shu-Arroyo es eficaz para «pesadez corporal y dolor articular». Como Tierra de un canal de Fuego es el punto Hijo (Cinco Movimientos: Fuego genera Tierra): poderosa capacidad de drenar y sedar el Fuego excesivo del Corazón/Pericardio — punto clave para «apagar el Fuego» cuando causa agitación o afecta al Estómago.'
+        title: 'Yuán-Fuente · Tierra como Hijo del Fuego · Punto Fantasma (Guǐ Xīn)',
+        text: 'Como Yuán-Fuente conecta directamente con el Yuan Qi del sistema funcional Pericardio/Corazón: capacidad para regular profundamente la función del Pericardio (y por extensión del Corazón), tratando tanto exceso como deficiencia. Como Shu-Arroyo es eficaz para «pesadez corporal y dolor articular». Como Tierra de un canal de Fuego es el punto Hijo (Cinco Movimientos: Fuego genera Tierra): poderosa capacidad de drenar y sedar el Fuego excesivo del Corazón/Pericardio — punto clave para «apagar el Fuego» cuando causa agitación o afecta al Estómago. Es además uno de los 13 Puntos Fantasma de Sūn Sī-miǎo (Guǐ Xīn · «Corazón Fantasma»).'
       },
       {
         title: 'Aclara Fuego del Corazón · calma el Shen',
@@ -4678,7 +4686,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Desobstruye el canal · muñeca y brazo',
-        text: 'Como Shu-Arroyo es eficaz para el dolor y la obstrucción a lo largo del canal, especialmente en la muñeca donde se localiza. Promueve la circulación de qi y sangre aliviando el estancamiento por Frío, Humedad o Calor. Indicado en dolor, hinchazón y restricción de movimiento de la muñeca (síndrome del túnel carpiano — punto local clave para desobstruir qi y sangre y aliviar la presión), dolor en brazo y codo.'
+        text: 'Como Shu-Arroyo es eficaz para el dolor y la obstrucción a lo largo del canal, especialmente en la muñeca donde se localiza. Promueve la circulación de qi y sangre aliviando el estancamiento por Frío, Humedad o Calor. Indicado en dolor, hinchazón y restricción de movimiento de la muñeca (síndrome del túnel carpiano — punto local clave evitando el nervio mediano; combinar con SJ-5), dolor en brazo y codo.'
+      },
+      {
+        title: 'Diferencial en el canal · Pc-7 vs. Pc-6, Pc-4 y C-7',
+        text: 'Pc-7 (Yuán-Fuente Hijo) destaca en cuadros subagudos y crónicos por Fuego de Corazón/Estómago (halitosis con E-44, insomnio caluroso con C-7, psicosis) y túnel carpiano; frente a Pc-6 (Luo, líder en náuseas, opresión torácica y estrés emocional), Pc-4 (Xi-Hendidura para dolor precordial agudo por estasis) y C-7 (Yuán del Corazón, más nutritivo en deficiencia pura de sangre/yin e insomnio por vacío).'
       }
     ]
   },
@@ -4738,7 +4750,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Fiebres intermitentes (indicación clásica de los Jing-Río)',
-        text: 'Las fiebres intermitentes (alternancia de escalofríos y fiebre) se entienden como un patógeno alojado en un nivel intermedio del cuerpo, entre el interior y el exterior (a menudo asociado al nivel Shaoyang o, en este caso, Jueyin). Como Jing-Río, Pc-5 moviliza el Wei Qi para expulsar el patógeno: su acción penetrante «arrastra» el patógeno fuera de su escondite intermedio.'
+        text: 'Las fiebres intermitentes (alternancia de escalofríos y fiebre, tipo malaria; combinar con DU-13) se entienden como un patógeno alojado en un nivel intermedio del cuerpo, entre el interior y el exterior (a menudo asociado al nivel Shaoyang o, en este caso, Jueyin). Como Jing-Río, Pc-5 moviliza el Wei Qi para expulsar el patógeno: su acción penetrante «arrastra» el patógeno fuera de su escondite intermedio.'
+      },
+      {
+        title: 'Diferencial en el canal · Pc-5 vs. Pc-6, Pc-7 y E-40',
+        text: 'Elige Pc-5 (Jing-Río Metal) cuando el eje causal es la Flema que nubla el Corazón y la mente (habla incoherente, epilepsia, globus hystericus, bocio con Ren-22) o en fiebres intermitentes; frente a Pc-6 (estancamiento de qi emocional, pecho y náuseas), Pc-7 (Fuego puro de Corazón/Estómago) y E-40 (gran transformador de Flema sistémica y pulmonar desde el Estómago; combinables Pc-5 + E-40).'
       }
     ]
   },
@@ -4799,6 +4815,10 @@ window.POINT_DETAILS = {
       {
         title: 'Activa el canal · dolor en brazo, codo y pecho',
         text: 'Como He-Mar localizado en el codo, fuerte acción local y distal para desobstruir el canal y aliviar el dolor. Promueve circulación de qi y sangre disipando el estancamiento por trauma, Frío, Humedad o Calor. Su conexión con el Corazón lo hace útil para ciertos tipos de dolor cardíaco. Indicado en dolor, espasmo y temblor en codo y brazo (punto local clave a lo largo del canal del Pericardio), dolor de corazón/angina (mejora la circulación de qi y sangre en el canal que envuelve al Corazón).'
+      },
+      {
+        title: 'Diferencial en el canal · Pc-3 vs. Pc-8, Pc-6 y Pc-4',
+        text: 'Pc-3 (He-Mar Agua + sangrado) es la herramienta principal del canal para Calor profundo en Ying y Xue, golpe de calor y gastroenteritis aguda calurosa (combinado con V-40, IG-11 o Pc-6); frente a Pc-8 (Fuego agitado en boca, palma y Shen), Pc-6 (náuseas de cualquier causa y pecho) y Pc-4 (estasis sanguínea precordial aguda).'
       }
     ]
   },
@@ -4858,7 +4878,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Regula el qi · alivia el dolor',
-        text: 'Como Luo, capacidad general para regular y armonizar el flujo de qi en el Pericardio, en su canal acoplado (San Jiao) y, a través del Yin Wei Mai, en todos los canales Yin. «Donde no hay libre flujo, hay dolor»: al restablecer el flujo suave de qi, Pc-6 alivia eficazmente el dolor por bloqueo en pecho, abdomen, brazo o cabeza. Indicado en dolor de hipocondrio (qi estancado del Hígado), dolor de brazo y muñeca (síndrome del túnel carpiano — punto local y distal clave), cefaleas por ascenso de qi o estancamiento.'
+        text: 'Como Luo, capacidad general para regular y armonizar el flujo de qi en el Pericardio, en su canal acoplado (San Jiao) y, a través del Yin Wei Mai, en todos los canales Yin (potenciado en pareja con B-4 para todo el tronco anterior). «Donde no hay libre flujo, hay dolor»: al restablecer el flujo suave de qi, Pc-6 alivia eficazmente el dolor por bloqueo en pecho, abdomen, brazo o cabeza. Indicado en dolor de hipocondrio (qi estancado del Hígado), dolor de brazo y muñeca (síndrome del túnel carpiano — punto local y distal clave), cefaleas por ascenso de qi o estancamiento.'
+      },
+      {
+        title: 'Diferencial en el canal · Pc-6 vs. Pc-7, Pc-5 y Pc-4',
+        text: 'Pc-6 (Luo + Yin Wei Mai) es el punto más versátil del canal para náuseas y vómitos (embarazo, quimioterapia, mareo por movimiento), opresión torácica y somatización emocional (con B-4 cubre todo el tronco anterior); frente a Pc-7 (Fuego en boca/mente y túnel carpiano local), Pc-5 (Flema densa que nubla el Shen y malaria) y Pc-4 (dolor isquémico/anginoso agudo por estasis).'
       }
     ]
   },
@@ -4914,7 +4938,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Enfría la sangre · detiene hemorragias por Calor',
-        text: 'Por su profunda conexión con la Sangre, los Xi tratan trastornos hemorrágicos, particularmente cuando el sangrado es causado por Calor intenso que ha penetrado en el nivel de la Sangre (Xue), agitándola y forzándola a salir de los vasos. Aunque no es primariamente enfriador como Pc-3, Pc-4 ayuda a enfriar el nivel de la sangre y a contenerla por su profunda acción en este nivel. Indicado en hematemesis y epistaxis por Calor extremo en la sangre (especialmente con afectación del Corazón/Pericardio), forúnculos dolorosos (carbunco) — enfría la sangre y reduce inflamación severa.'
+        text: 'Por su profunda conexión con la Sangre, los Xi tratan trastornos hemorrágicos, particularmente cuando el sangrado es causado por Calor intenso que ha penetrado en el nivel de la Sangre (Xue), agitándola y forzándola a salir de los vasos. Aunque no es primariamente enfriador como Pc-3, Pc-4 ayuda a enfriar el nivel de la sangre y a contenerla por su profunda acción en este nivel. Indicado en hematemesis (combinar con V-17) y epistaxis por Calor extremo en la sangre (especialmente con afectación del Corazón/Pericardio), mastitis y forúnculos dolorosos (carbunco) — enfría la sangre y reduce inflamación severa.'
+      },
+      {
+        title: 'Diferencial en el canal · Pc-4 vs. Pc-6, Pc-7 y C-6',
+        text: 'Pc-4 (Xi-Hendidura) es la válvula de emergencia en dolor precordial agudo o punzante por estasis de sangre (angina, con Pc-6 o Ren-17) y hemorragias por Calor en sangre; frente a Pc-6 (regulación más amplia de pecho, estómago y emociones), Pc-7 (Fuego crónico del Shen) y C-6 (Xi del Corazón, líder en sudoración nocturna y susto agudo).'
       }
     ]
   },
@@ -4981,6 +5009,10 @@ window.POINT_DETAILS = {
       {
         title: 'Activa el canal · alivia el dolor',
         text: 'Como punto de origen del canal, su estimulación mueve el qi y la sangre estancados en todo el recorrido, especialmente en el Jiao Superior. Indicado en dolor en la punta del dedo, mano, brazo y hombro a lo largo del Shao Yang, y cefalea (migraña temporal) por exceso del canal Shao Yang que rodea la cabeza.'
+      },
+      {
+        title: 'Diferencial en el canal · SJ-1 vs. SJ-2 y SJ-3',
+        text: 'SJ-1 (Jing-Pozo + sangrado) es la opción de urgencia aguda en amigdalitis con Fuego-Tóxico (con IG-1), rigidez lingual febril y golpe de calor/reanimación (con DU-26); frente a SJ-2 (Ying-Manantial Agua, mejor en otitis aguda y síndrome Shao Yang sin sangrado) y SJ-3 (Shu-Arroyo Madera, líder en tinnitus/sordera de exceso y dolor del brazo).'
       }
     ]
   },
@@ -5037,6 +5069,10 @@ window.POINT_DETAILS = {
       {
         title: 'Activa el canal · brazo y hombro',
         text: 'Como punto distal, eficaz para tratar la obstrucción de qi y sangre (síndrome Bi) a lo largo del canal Shao Yang en la extremidad superior. Indicado en dolor, rigidez e hinchazón de los nudillos (4.º y 5.º dedo) y dorso de la mano, dolor en brazo y hombro.'
+      },
+      {
+        title: 'Diferencial en el canal · SJ-2 vs. SJ-1, SJ-3 y SJ-5',
+        text: 'Elige SJ-2 (Ying-Manantial Agua) cuando predomina Calor agudo o inflamación en oídos (con VB-2 o SJ-3), garganta (con P-10) y fase febril Shao Yang; frente a SJ-1 (sangrado de emergencia en amigdalitis y coma), SJ-3 (más movilizador del qi estancado en tinnitus/sordera y articulaciones) y SJ-5 (libera el exterior amplio y migrañas vía Yang Wei Mai).'
       }
     ]
   },
@@ -5079,8 +5115,8 @@ window.POINT_DETAILS = {
       'En el dorso de la mano, en la depresión proximal a la cuarta y quinta articulación metacarpofalángica (palpable al cerrar el puño).',
     functions: [
       {
-        title: 'Shu-Arroyo + Madera · transporte y movimiento',
-        text: 'SJ-3 combina la naturaleza de un Shu-Arroyo (que transporta) con la de un punto Madera (que promueve movimiento y libre flujo). Esta combinación le confiere una capacidad excepcional para mover vigorosamente el qi en todo el canal Shao Yang: su función principal es regular el qi.'
+        title: 'Shu-Arroyo + Madera (Punto Madre) · transporte y movimiento',
+        text: 'SJ-3 combina la naturaleza de un Shu-Arroyo (que transporta) con la de un punto Madera sobre un canal de Fuego Ministerial (Madera genera Fuego: Punto Madre del San Jiao), promoviendo movimiento y libre flujo. Esta doble naturaleza le confiere una capacidad excepcional para mover vigorosamente el qi en todo el canal Shao Yang: su función principal es regular el qi.'
       },
       {
         title: 'Beneficia los oídos · aclara Calor del Shao Yang (acción principal)',
@@ -5092,7 +5128,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Activa el canal · síndrome Bi (Shu-Arroyo clásico)',
-        text: 'Función clásica de los Shu-Arroyo. El Clásico de las Dificultades establece que estos puntos son primordiales para «pesadez corporal y dolor en las articulaciones» (síndrome Bi) — el Wei Qi se reúne en ellos. Con su fuerte naturaleza Madera (movimiento), SJ-3 desobstruye el estancamiento de qi y sangre y expulsa Viento, Frío o Humedad del canal. Indicado en dolor en dedos, mano, muñeca, codo, brazo, hombro y cuello (punto distal clave para todo el canal Shao Yang de la mano), rigidez de los dedos e incapacidad para flexionar/extender.'
+        text: 'Función clásica de los Shu-Arroyo. El Clásico de las Dificultades establece que estos puntos son primordiales para «pesadez corporal y dolor en las articulaciones» (síndrome Bi) — el Wei Qi se reúne en ellos. Con su fuerte naturaleza Madera (movimiento), SJ-3 desobstruye el estancamiento de qi y sangre y expulsa Viento, Frío o Humedad del canal. Indicado en dolor en dedos, mano, muñeca, codo, brazo, hombro y cuello (combinar con V-62; punto distal clave para todo el canal Shao Yang de la mano), rigidez de los dedos e incapacidad para flexionar/extender.'
+      },
+      {
+        title: 'Diferencial en el canal · SJ-3 vs. SJ-2, SJ-5 y SJ-7',
+        text: 'SJ-3 (Shu-Arroyo Madre) es la primera línea en tinnitus y sordera por estancamiento o estrés (con SJ-17), migraña lateral y rigidez de los dedos/hombro; frente a SJ-2 (más enfriador en otitis aguda con fiebre), SJ-5 (síndrome exterior Shao Yang y pareja con VB-41) y SJ-7 (Xi-Hendidura para sordera súbita aguda).'
       }
     ]
   },
@@ -5140,7 +5180,7 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Mueve el qi estancado · drena Shao Yang e Hígado (acción más usada)',
-        text: 'Función más importante y ampliamente utilizada. El sistema Shao Yang actúa como pivote del qi para todo el cuerpo; el Hígado depende de este pivote para su función de drenaje y dispersión. Cuando el qi de Hígado o Shao Yang se estanca (típicamente por estrés emocional o frustración), bloquea el libre flujo, especialmente en costados (hipocondrios) y Jiao Medio e Inferior. Con su naturaleza Fuego (dinámico) y Jing-Río (movilizador), SJ-6 «rompe» vigorosamente este estancamiento — actúa como un desatascador para el sistema pivote. Indicado en constipación por estancamiento de qi (indicación clave: el bloqueo del qi de Hígado/Shao Yang impide la función descendente del Intestino Grueso), dolor en hipocondrio y costados, dolor intercostal y herpes zoster (dolores clásicos del Shao Yang por estancamiento de qi y Calor), síndrome premenstrual, distensión mamaria y dismenorrea por estancamiento de qi de Hígado/Shao Yang.'
+        text: 'Función más importante y ampliamente utilizada. El sistema Shao Yang actúa como pivote del qi para todo el cuerpo; el Hígado depende de este pivote para su función de drenaje y dispersión. Cuando el qi de Hígado o Shao Yang se estanca (típicamente por estrés emocional o frustración), bloquea el libre flujo, especialmente en costados (hipocondrios) y Jiao Medio e Inferior. Con su naturaleza Fuego (dinámico) y Jing-Río (movilizador), SJ-6 «rompe» vigorosamente este estancamiento — actúa como un desatascador para el sistema pivote. Indicado en constipación por estancamiento de qi (indicación clave: el bloqueo del qi de Hígado/Shao Yang impide la función descendente del Intestino Grueso; excelente con VB-34 o E-25), dolor en hipocondrio y costados, dolor intercostal y herpes zóster (con VB-41; dolores clásicos del Shao Yang por estancamiento de qi y Calor), síndrome premenstrual, distensión mamaria y dismenorrea por estancamiento de qi de Hígado/Shao Yang.'
       },
       {
         title: 'Aclara Calor de los tres calentadores',
@@ -5149,6 +5189,10 @@ window.POINT_DETAILS = {
       {
         title: 'Activa el canal · ciática Shao Yang',
         text: 'Como Jing-Río, eficaz para la obstrucción (síndrome Bi) en el canal del Sanjiao, especialmente cuando el estancamiento de qi predomina. Indicado en dolor en brazo, codo y hombro a lo largo del Shao Yang de la mano, y dolor del nervio ciático que recorre el lateral de la pierna (canal de la Vesícula Biliar) como punto distal basándose en la fuerte conexión Shao Yang–Shao Yang (mismo nombre).'
+      },
+      {
+        title: 'Diferencial en el canal · SJ-6 vs. SJ-5, SJ-7 y SJ-10',
+        text: 'SJ-6 (Jing-Río Fuego Raíz) es el gran desbloqueador interno del Shao Yang — líder en estreñimiento por estancamiento de qi, dolor costal/hipocondrio, herpes zóster y ciática lateral (especialmente junto con VB-34); frente a SJ-5 (libera el exterior y migrañas vía Yang Wei Mai), SJ-7 (emergencias auditivas y constricción crónica) y SJ-10 (nódulos de Flema-Fuego en cuello).'
       }
     ]
   },
@@ -5160,9 +5204,9 @@ window.POINT_DETAILS = {
     clinicalKey: '<b>He-Mar</b>, <b>Tierra</b> y <em>Punto Hijo</em> del San Jiao. Acción única: <em>transforma la Flema y disipa nódulos</em> (escrófula, bocio). Sedación principal del canal.',
     locationSteps: [
       'Pedir al paciente que <b>flexione el codo</b>.',
-      'Identificar el <b>olecranon</b> (la punta del codo).',
-      'Subir <b>1 cun</b> proximal desde la punta del olecranon, sobre la cara posterior del brazo.',
-      'El punto se aloja en la <b>depresión</b> sobre el olecranon, en el tendón del tríceps.'
+      'Identificar el <b>olécranon</b> (la punta del codo).',
+      'Subir <b>1 cun</b> proximal desde la punta del olécranon, sobre la cara posterior del brazo.',
+      'El punto se aloja en la <b>depresión</b> sobre el olécranon, en el tendón del tríceps.'
     ],
     indications: [
       'Escrófula, bocio, nódulos cervicales',
@@ -5204,7 +5248,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Activa el canal · síndrome Bi (codo y cabeza)',
-        text: 'Como He-Mar, punto local clave para la obstrucción en la articulación del codo: mueve qi y sangre en el Shao Yang desobstruyendo Viento, Frío, Humedad o Calor. Su capacidad de aclarar Calor lo hace especialmente útil en inflamación articular (Bi Caliente). Indicado en dolor del codo (codo de tenista), brazo, hombro y cuello; migraña Shao Yang en la sien, sordera y dolor de ojos (extremo opuesto del canal); urticaria y eczema (el Dr. Wang lo combina con B-10/Xuèhǎi por su capacidad de drenar el Fuego de Shao Yang que agita el Viento y la sangre).'
+        text: 'Como He-Mar, punto local clave para la obstrucción en la articulación del codo: mueve qi y sangre en el Shao Yang desobstruyendo Viento, Frío, Humedad o Calor. Su capacidad de aclarar Calor lo hace especialmente útil en inflamación articular (Bi Caliente). Indicado en dolor del codo (codo de tenista), brazo, hombro y cuello; migraña Shao Yang en la sien, sordera y dolor de ojos (extremo opuesto del canal); urticaria y eccema (el Dr. Wang lo combina con B-10/Xuèhǎi por su capacidad de drenar el Fuego de Shao Yang que agita el Viento y la sangre).'
+      },
+      {
+        title: 'Diferencial en el canal · SJ-10 vs. SJ-6 y SJ-5',
+        text: 'SJ-10 (He-Mar Tierra Hijo) es único en el canal para disolver masas y nódulos de Flema-Fuego (escrófula, bocio con Ren-22, lipomas cervicales) y tratar el codo posterior; frente a SJ-6 (estreñimiento y dolor costal por estancamiento de qi) y SJ-5 (exterior Shao Yang y migrañas).'
       }
     ]
   },
@@ -5261,6 +5309,10 @@ window.POINT_DETAILS = {
       {
         title: 'Activa el canal · alivia dolor · síndrome Bi',
         text: 'Como Luo, crucial para desobstruir el estancamiento de qi y sangre en el canal del Sanjiao, especialmente en la extremidad superior. Mueve vigorosamente el qi y la sangre en los colaterales disipando obstrucción por Viento, Frío o Humedad. Indicado en dolor de hombro, codo, muñeca y mano (punto distal fundamental del Shao Yang), temblor de la mano (alivia al desobstruir el canal), parálisis y dolor por estrés psicoemocional (el Dr. Wang lo combina con V-62/Shēnmài para activar la red Yang).'
+      },
+      {
+        title: 'Diferencial en el canal · SJ-5 vs. SJ-3, SJ-6 y Pc-6',
+        text: 'SJ-5 (Luo + Yang Wei Mai) es el punto maestro para liberar el exterior en fase Shao Yang, migrañas temporales (con VB-20) y patología lateral del cuerpo (pareja con VB-41); frente a SJ-3 (más específico de oído y nudillos), SJ-6 (estancamiento costal y estreñimiento) y Pc-6 (su contraparte palmar interna orientada al pecho, estómago y emociones).'
       }
     ]
   },
@@ -5300,7 +5352,7 @@ window.POINT_DETAILS = {
     element: '—',
     types: ['Xi-Hendidura (郄)'],
     location:
-      'En el lado cubital del antebrazo, al mismo nivel que SJ-6 (3 cun proximal al pliegue de la muñeca), en el borde radial del músculo cubital anterior (flexor carpi ulnaris).',
+      'En la cara dorsal del antebrazo, al mismo nivel que SJ-6 (3 cun proximal al pliegue dorsal de la muñeca), a un ancho de dedo hacia el lado cubital de SJ-6, sobre el borde radial del cúbito.',
     functions: [
       {
         title: 'Xi-Hendidura del Sanjiao · puerta de emergencia para el oído',
@@ -5317,6 +5369,10 @@ window.POINT_DETAILS = {
       {
         title: 'Constricción crónica del qi del Shao Yang',
         text: 'El Dr. Wang Yu-Yi señala que la zona entre SJ-6 y SJ-7 es diagnóstica para condiciones crónicas que afectan la función del Sanjiao: la palpación de dolor o nódulos superficiales aquí indica «constricción de qi» — estancamiento más severo y crónico que el simple «estancamiento de qi», significando que el pivote Shao Yang ha estado bloqueado crónicamente. Como Xi (potente para estancamiento), SJ-7 puede romper esta constricción crónica cuando se agudiza o causa dolor. Indicado en dolor generalizado, constipación, menstruación irregular, dismenorrea y leucorrea cuando se relacionan con constricción severa del qi de Shao Yang (Fuego Ministerial); epilepsia (los Xi se usan en trastornos agudos, y la epilepsia se considera un trastorno agudo de Viento-Flema que bloquea los canales).'
+      },
+      {
+        title: 'Diferencial en el canal · SJ-7 vs. SJ-6, SJ-3 y SJ-2',
+        text: 'SJ-7 (Xi-Hendidura) es la válvula de urgencia en sordera súbita aguda (con SJ-17), tinnitus intenso (con SJ-3) y brotes agudos de constricción crónica del Shao Yang; frente a SJ-6 (estreñimiento y dolor costal subagudo/crónico), SJ-3 (tinnitus crónico o por estrés y dolor articular) y SJ-2 (Calor febril e inflamación aguda de oído/garganta).'
       }
     ]
   },
@@ -5372,7 +5428,11 @@ window.POINT_DETAILS = {
       },
       {
         title: 'Aclara Calor del Jiao Superior · oídos y garganta',
-        text: 'Aunque su función principal es tonificar el Yang deficiente, como punto del canal Shao Yang también puede regular el canal y aclarar Calor por exceso cuando asciende y bloquea el Jiao Superior. Indicado en sordera y tinnitus por bloqueo del qi en el Shao Yang, dolor de garganta (drena el Calor del canal), fiebre intermitente (los Yuán-Fuente de los canales Yang pueden usarse para liberar patógenos externos).'
+        text: 'Aunque su función principal es tonificar el Yang deficiente, como punto del canal Shao Yang también puede regular el canal y aclarar Calor por exceso cuando asciende y bloquea el Jiao Superior. Indicado en sordera y tinnitus por bloqueo del qi en el Shao Yang, dolor de garganta (drena el Calor del canal), fiebre intermitente (los Yuán-Fuente de los canales Yang pueden usarse para liberar patógenos externos) y parálisis facial (combinado con E-4).'
+      },
+      {
+        title: 'Diferencial en el canal · SJ-4 vs. SJ-5 y SJ-6',
+        text: 'SJ-4 (Yuán-Fuente) es el único punto distal del canal orientado a tonificar el Yang sistémico y distribuir el Yuan Qi con moxa (frío en extremidades, Xiao Ke, muñeca dorsal con P-7 y Ren-4); frente a SJ-5 (liberar el exterior y migrañas) y SJ-6 (dispersar estancamiento de qi costal y estreñimiento).'
       }
     ]
   },
@@ -6709,20 +6769,24 @@ window.POINT_DETAILS = {
       'En la línea media del esternón, al nivel del 4.º espacio intercostal (entre los pezones en el varón).',
     functions: [
       {
-        title: 'Hui-Reunión del Qi · regula el qi del pecho',
-        text: 'Como punto de reunión del Qi y Mar de Qi superior, es el punto maestro para regular y movilizar el qi, en especial el del tórax. Indicado en opresión, plenitud y dolor del pecho, y en cualquier patrón de estancamiento de qi torácico.'
+        title: 'Mu del Pericardio · Hui del Qi · encrucijada del mediastino',
+        text: 'Deadman explica su alcance excepcional por su ubicación en el 4.º espacio intercostal sobre el mediastino y el pericardio: aquí se reúne el Zong Qi (Qi Ancestral) que impulsa simultáneamente la respiración pulmonar y el latido cardíaco. Como Hui-Reunión del Qi y Mar de Qi superior, es el punto maestro para regular y movilizar el qi, en especial el del tórax: opresión, plenitud, angina y dolor del pecho, y cualquier patrón de estancamiento de qi torácico. Punción siempre transversa/subcutánea sobre el esternón.'
       },
       {
         title: 'Tonifica el Zong Qi · desciende el qi rebelde del Pulmón',
-        text: 'Refuerza el Qi Ancestral que sostiene la respiración y el latido, y hace descender el qi del Pulmón contracorriente: tos, asma, disnea y sibilancias. Punto importante en debilidad respiratoria y voz débil.'
+        text: 'Refuerza el Qi Ancestral que sostiene la respiración y el latido, y hace descender el qi del Pulmón contracorriente: tos, asma, disnea y sibilancias (excelente con P-7). Punto importante en debilidad respiratoria y voz débil.'
       },
       {
-        title: 'Mu del Pericardio · calma y desciende',
-        text: 'Como punto de Alarma del Pericardio, beneficia al Corazón y calma: palpitaciones y ansiedad. También hace descender el qi rebelde del Estómago que asciende al pecho: hipo, náuseas y reflujo.'
+        title: 'Calma el pecho · desciende el qi rebelde gástrico',
+        text: 'Como punto de Alarma del Pericardio, beneficia al Corazón y calma palpitaciones y ansiedad (combinar con Pc-6). También hace descender el qi rebelde del Estómago que asciende al pecho: hipo, náuseas, reflujo y sensación de nudo en la garganta por qi estancado.'
       },
       {
         title: 'Beneficia las mamas · favorece la lactancia',
-        text: 'Punto local de elección para los trastornos del pecho: insuficiente producción de leche, distensión y dolor mamario y mastitis, al movilizar el qi estancado en la región torácica.'
+        text: 'Punto local de elección para los trastornos del pecho: insuficiente producción de leche (combinar con ID-1), distensión y dolor mamario y mastitis, al movilizar el qi estancado en la región torácica.'
+      },
+      {
+        title: 'Diferencial clínico · Ren-17 vs. V-14, Ren-14 y Pc-6',
+        text: 'Elige Ren-17 como eje anterior del tórax cuando predomina estancamiento o vacío de Qi en el pecho (opresión torácica, asma/disnea, nudo en la garganta, lactancia); frente a V-14 (Shu Dorsal del Pericardio en T4; pareja Mu-Shu Ren-17 + V-14), Ren-14 (Mu del Corazón más abajo, centrado en Flema-Shen y epigastrio) y Pc-6 (gran regulador distal del pecho y antiemético).'
       }
     ]
   },
@@ -6771,16 +6835,20 @@ window.POINT_DETAILS = {
       'En la línea media anterior, 2 cun por debajo del ombligo.',
     functions: [
       {
-        title: 'Mu del San Jiao · regula las vías del agua',
-        text: 'Como punto de Alarma del San Jiao —que gobierna la circulación y eliminación de los líquidos—, regula el metabolismo del agua en el Jiao Inferior. Indicado en edema, ascitis, retención de líquidos y distensión abdominal por acumulación de agua.'
+        title: 'Mu del San Jiao · vías del agua en el Jiao Inferior',
+        text: 'Deadman sitúa su acción a partir de su posición exacta a 2 cun bajo el ombligo (entre Ren-6 y Ren-4): como punto de Alarma anterior del San Jiao —el «funcionario de las vías del agua»—, gobierna el drenaje y la transformación de los líquidos en el Jiao Inferior. Indicado en edema, ascitis, retención de líquidos y distensión abdominal por acumulación de agua (excelente combinado con B-9 y Ren-9).'
       },
       {
         title: 'Regula el Jiao Inferior · micción y deposición',
-        text: 'Beneficia la vejiga y los intestinos: retención o goteo de orina, disuria, diarrea y dolor abdominal por frío y deficiencia de Yang en el bajo vientre.'
+        text: 'Beneficia la vejiga y los intestinos: retención o goteo de orina, disuria (con E-28), diarrea, hernia y dolor abdominal por frío y deficiencia de Yang en el bajo vientre.'
       },
       {
-        title: 'Trata trastornos del útero (con cautela)',
-        text: 'Históricamente empleado en sangrado uterino, leucorrea y masas del bajo vientre. Por la advertencia clásica sobre la fertilidad, muchos terapeutas eligen puntos vecinos (Ren-4, Ren-6) cuando se busca tonificar sin riesgo.'
+        title: 'Trastornos del útero · cautela clásica («Puerta de Piedra»)',
+        text: 'Históricamente empleado en sangrado uterino, leucorrea y masas del bajo vientre. Por la advertencia clásica sobre la fertilidad femenina («mujer de piedra»), muchos terapeutas eligen puntos vecinos (Ren-4, Ren-6) cuando se busca tonificar sin riesgo.'
+      },
+      {
+        title: 'Diferencial clínico · Ren-5 vs. V-22, Ren-9 y Ren-4',
+        text: 'Elige Ren-5 para drenar estancamiento de agua y frío en el Jiao Inferior (edema, ascitis, retención urinaria, hernia) respetando la cautela clásica en mujeres en edad fértil; frente a V-22 (Shu Dorsal del San Jiao en L1, seguro en cualquier paciente y útil con lumbago; pareja Mu-Shu Ren-5 + V-22), Ren-9 (sobre el ombligo, líder anterior seguro para edema) y Ren-4 (1 cun abajo, preferido para tonificar Yuan Qi y útero).'
       }
     ]
   },
@@ -6951,16 +7019,20 @@ window.POINT_DETAILS = {
       'A 1,5 cun lateral al borde inferior de la apófisis espinosa de la 4.ª vértebra dorsal (T4).',
     functions: [
       {
-        title: 'Shu del Pericardio · regula el Corazón',
-        text: 'Como punto de Asentimiento del Pericardio, regula el Corazón y su envoltura desde el dorso. Indicado en dolor y opresión torácica, palpitaciones, dolor cardiaco y angina.'
+        title: 'Shu del Pericardio · puente dorsal Pulmón-Corazón',
+        text: 'Deadman destaca su ubicación en T4, exactamente entre V-13 (Pulmón, T3) y V-15 (Corazón, T5): esa posición convierte a V-14 en puente dorsal entre la dinámica respiratoria del Pulmón y la circulación sanguínea del Corazón/Pericardio. Como punto de Asentimiento del Pericardio, regula el Corazón y su envoltura desde la espalda: dolor y opresión torácica, palpitaciones, dolor cardiaco y angina (combinar con V-15 o en pareja Shu-Mu con Ren-17). Precaución: punción oblicua medial (0,5–0,8 cun) por riesgo de neumotórax.'
       },
       {
         title: 'Desbloquea el pecho · desciende el qi rebelde',
-        text: 'Abre y moviliza el qi del tórax y hace descender el qi contracorriente: tos, disnea, náuseas y vómitos asociados a constricción del pecho.'
+        text: 'Abre y moviliza el qi del tórax y hace descender el qi contracorriente: tos, disnea, náuseas y vómitos asociados a constricción del pecho (excelente con Pc-6).'
       },
       {
         title: 'Calma el Shen',
         text: 'Beneficia la mente a través del Corazón: ansiedad, agitación e insomnio, especialmente cuando coexisten con molestias torácicas.'
+      },
+      {
+        title: 'Diferencial clínico · V-14 vs. Ren-17, V-15 y Pc-4',
+        text: 'Elige V-14 desde la espalda en opresión torácica, angina, palpitaciones o tos/vómito por constricción del pecho (pareja Shu-Mu con Ren-17); frente a V-15 (en T5, superior en deficiencia crónica de sangre/yin del Corazón y trastornos profundos del Shen), Ren-17 (en el esternón, mejor para movilizar Zong Qi y lactancia) y Pc-4 (válvula distal en crisis precordial aguda).'
       }
     ]
   },
@@ -7323,16 +7395,20 @@ window.POINT_DETAILS = {
       'A 1,5 cun lateral al borde inferior de la apófisis espinosa de la 1.ª vértebra lumbar (L1).',
     functions: [
       {
-        title: 'Shu del San Jiao · regula las vías del agua',
-        text: 'Regula el Triple Calentador desde el dorso y normaliza el metabolismo de los líquidos: edema, retención de agua, disuria y distensión abdominal por acumulación de líquidos.'
+        title: 'Shu del San Jiao · enlace dorsal Jiao Medio ↔ Jiao Inferior',
+        text: 'Deadman resalta la clave topográfica de V-22: situado en L1 exactamente entre V-21 (Estómago, T12) y V-23 (Riñón, L2), enlaza la transformación digestiva del Jiao Medio con la regulación de los líquidos del Jiao Inferior. Como Shu Dorsal del Triple Calentador normaliza el metabolismo de las aguas: edema, retención de agua, disuria y distensión abdominal por acumulación de líquidos (combinar con B-9 o en pareja Shu-Mu con Ren-5).'
       },
       {
-        title: 'Beneficia el Jiao Inferior · intestinos',
-        text: 'Favorece la función del bajo vientre: diarrea, borborigmos, indigestión y distensión, especialmente por deficiencia y frío.'
+        title: 'Beneficia el Jiao Inferior · digestión e intestinos',
+        text: 'Favorece la función digestiva y del bajo vientre: diarrea, borborigmos, indigestión, vómitos, falta de apetito y distensión, especialmente por deficiencia y frío.'
       },
       {
         title: 'Fortalece la región lumbar',
-        text: 'Punto local y energético para el lumbago y la rigidez lumbar, a menudo asociados a debilidad del Jiao Inferior.'
+        text: 'Punto local y energético para el lumbago y la rigidez lumbar alta (L1), a menudo asociados a debilidad del Jiao Inferior (combinar con V-23).'
+      },
+      {
+        title: 'Diferencial clínico · V-22 vs. Ren-5, V-23 y V-20',
+        text: 'Elige V-22 desde el dorso cuando coexisten retención de líquidos o edema, trastorno digestivo (diarrea, borborigmos, vómitos) y lumbago alto (L1); frente a Ren-5 (Mu anterior, con cautela clásica en fertilidad femenina), V-23 (en L2, raíz profunda del Yin, Yang y Jing renal) y V-20 (en T11, centrado en tonificar el Bazo y la sangre).'
       }
     ]
   },
