@@ -423,7 +423,234 @@ function buildMeridianCard(m, uid){
   `;
 }
 
+/* ===================== EXTRAORDINARY VESSELS (REN MAI & DU MAI) ===================== */
+function resolvePointCode(code){
+  if(!code) return null;
+  const details = window.POINT_DETAILS || {};
+  if(details[code]) return code;
+  const low = String(code).trim().toLowerCase();
+  const match = Object.keys(details).find(k => k.toLowerCase() === low);
+  return match || null;
+}
+
+function buildExtraVesselSVG(v, uid){
+  const isRen = v.code === 'Ren';
+  const strokeMain = v.accent;
+  const softFill = isRen ? 'rgba(53,84,140,0.08)' : 'rgba(168,106,24,0.08)';
+  const pathGlow = isRen ? 'rgba(92,138,224,0.38)' : 'rgba(224,162,48,0.42)';
+  const silhouette = isRen
+    ? `<g fill="${softFill}" stroke="#b89c6a" stroke-width="1.2" stroke-linejoin="round">
+         <ellipse cx="150" cy="36" rx="22" ry="26"/>
+         <path d="M138 60 L138 74 C112 78, 86 92, 74 114 L94 128 L104 112 L106 184 C104 206, 98 228, 96 248 L128 264 L172 264 L204 248 C202 228, 196 206, 194 184 L196 112 L206 128 L226 114 C214 92, 188 78, 162 74 L162 60"/>
+       </g>
+       <g stroke="#c6b186" stroke-width="0.8" stroke-dasharray="3 4" fill="none">
+         <path d="M108 118 Q150 132 192 118"/>
+         <path d="M108 164 Q150 172 192 164"/>
+         <path d="M102 220 Q150 228 198 220"/>
+       </g>
+       <path d="M150 258 L150 50" stroke="${pathGlow}" stroke-width="6" stroke-linecap="round"/>
+       <path d="M150 258 L150 50" stroke="${strokeMain}" stroke-width="2.2" stroke-linecap="round"/>
+       <text x="64" y="130" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">PECHO</text>
+       <text x="64" y="168" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">ABDOMEN</text>
+       <text x="64" y="226" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">PELVIS</text>
+       <text x="236" y="70" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">CUELLO</text>
+       <text x="236" y="256" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">PERINÉ</text>`
+    : `<g fill="${softFill}" stroke="#b89c6a" stroke-width="1.2" stroke-linejoin="round">
+         <ellipse cx="150" cy="36" rx="22" ry="25"/>
+         <path d="M138 60 L138 78 C110 82, 84 96, 74 118 L94 130 L106 114 L108 188 C104 208, 96 226, 98 250 L134 264 L166 264 L202 250 C204 226, 196 208, 192 188 L194 114 L206 130 L226 118 C216 96, 190 82, 162 78 L162 60"/>
+         <path d="M114 106 L132 146 L112 158 Z" fill="none" stroke="#c6b186" stroke-width="0.9"/>
+         <path d="M186 106 L168 146 L188 158 Z" fill="none" stroke="#c6b186" stroke-width="0.9"/>
+       </g>
+       <g stroke="#c6b186" stroke-width="0.8" stroke-dasharray="2 3" fill="none">
+         <line x1="126" y1="100" x2="174" y2="100"/>
+         <line x1="124" y1="150" x2="176" y2="150"/>
+         <line x1="122" y1="204" x2="178" y2="204"/>
+       </g>
+       <path d="M150 258 L150 18" stroke="${pathGlow}" stroke-width="6" stroke-linecap="round"/>
+       <path d="M150 258 L150 18" stroke="${strokeMain}" stroke-width="2.2" stroke-linecap="round"/>
+       <text x="64" y="24" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">VÉRTEX</text>
+       <text x="64" y="103" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">C7</text>
+       <text x="64" y="153" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">T7</text>
+       <text x="64" y="207" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">L2</text>
+       <text x="236" y="72" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">NUCA</text>
+       <text x="236" y="256" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">CÓCCIX</text>`;
+
+  const nodesHTML = (v.keyNodes || []).map((n, idx) => {
+    const resolved = resolvePointCode(n.code);
+    const side = isRen ? (idx % 2 === 0 ? 1 : -1) : (n.code === 'Du-26' ? 1 : (idx % 2 === 0 ? 1 : -1));
+    const tx = n.x + side * 19;
+    const anchor = side > 0 ? 'start' : 'end';
+    const ty = n.code === 'Du-20' ? n.y + 4 : n.y + 3.5;
+    return `
+      <g class="${resolved ? 'clickable' : ''}" ${resolved ? `data-point="${resolved}"` : ''} data-ev-mode="complete">
+        <circle cx="${n.x}" cy="${n.y}" r="11" fill="${strokeMain}" opacity="0.16"/>
+        <circle class="ring" cx="${n.x}" cy="${n.y}" r="6.8" fill="url(#ev-node-${uid})" stroke="${darkenColor(strokeMain, 0.35)}" stroke-width="0.9"/>
+        <ellipse cx="${n.x - 1.8}" cy="${n.y - 2.1}" rx="2.3" ry="1.3" fill="rgba(255,255,255,0.55)"/>
+        <text x="${tx}" y="${ty}" text-anchor="${anchor}" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="${strokeMain}">${n.code}</text>
+      </g>`;
+  }).join('');
+
+  return `
+    <svg viewBox="0 0 300 280" aria-label="Recorrido de ${v.name}">
+      <defs>
+        <radialGradient id="ev-bg-${uid}" cx="50%" cy="48%" r="54%">
+          <stop offset="0%" stop-color="rgba(255,255,255,0.72)"/>
+          <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+        </radialGradient>
+        <radialGradient id="ev-node-${uid}" cx="35%" cy="30%" r="75%">
+          <stop offset="0%" stop-color="${lightenColor(strokeMain, 0.58)}"/>
+          <stop offset="55%" stop-color="${strokeMain}"/>
+          <stop offset="100%" stop-color="${darkenColor(strokeMain, 0.36)}"/>
+        </radialGradient>
+      </defs>
+      <rect x="0" y="0" width="300" height="280" rx="10" fill="url(#ev-bg-${uid})"/>
+      ${silhouette}
+      ${nodesHTML}
+    </svg>`;
+}
+
+function buildExtraVesselPointRow(item, v){
+  const code = resolvePointCode(item.code) || item.code;
+  const d = (window.POINT_DETAILS || {})[code] || {};
+  const hasDetail = !!d.name;
+  const keyCls = item.isKey ? ' is-key' : '';
+  const ch = d.chinese ? `<span class="ev-ch">${d.chinese}</span>` : '';
+  const py = d.name ? `<span class="ev-py">${d.name}</span>` : '';
+  const role = item.role ? `<span class="ev-role">${item.role}</span>` : '';
+  const shortNum = code.replace(/^(Ren|Du)-/i, '');
+  const prefix = code.startsWith('Du') ? 'Du' : 'Ren';
+  return `
+    <div class="ev-row${keyCls}">
+      <button type="button" class="ev-lbl${hasDetail ? ' clickable' : ''}" ${hasDetail ? `data-point="${code}"` : ''} data-ev-mode="complete">
+        <span class="ev-dot" aria-hidden="true"></span>
+        <span class="ev-lbl-copy">
+          <span class="ev-lbl-top">${ch}${py}</span>
+          ${role}
+        </span>
+      </button>
+      <button type="button" class="ev-orb${keyCls}${hasDetail ? ' clickable' : ''}" style="--ev-hi:${v.orbPalette.hi};--ev-mid:${v.orbPalette.mid};--ev-deep:${v.orbPalette.deep};--ev-accent:${v.accent};" ${hasDetail ? `data-point="${code}"` : ''} data-ev-mode="complete" aria-label="Ver ficha completa de ${code}">
+        <span>${prefix}-${shortNum}</span>
+      </button>
+    </div>`;
+}
+
+function buildExtraVesselBack(v, borderColor, accent){
+  const back = v.back || { physiology: '', items: [] };
+  const itemsHTML = (back.items || []).map(item => {
+    const typeKey = SYN_TYPE_LABEL[item.type] ? item.type : 'mixto';
+    const ptsHTML = (item.points || []).map(pt => {
+      const resolved = resolvePointCode(pt);
+      if(resolved){
+        return `<button type="button" class="syn-pt clickable" data-point="${resolved}" data-ev-mode="complete">${resolved}</button>`;
+      }
+      return `<span class="syn-pt">${pt}</span>`;
+    }).join('');
+    return `
+      <div class="syn-item">
+        <button type="button" class="syn-toggle" aria-expanded="false">
+          <span class="syn-t-main">
+            <span class="syn-name">${item.name}</span>
+            <span class="syn-zh">${item.chinese}</span>
+          </span>
+          <span class="syn-t-right">
+            <span class="syn-badge type-${typeKey}">${SYN_TYPE_LABEL[typeKey]}</span>
+            <span class="syn-chev" aria-hidden="true">▾</span>
+          </span>
+        </button>
+        <div class="syn-body">
+          <div class="syn-row">
+            <span class="syn-lbl">Fisiología y trayecto</span>
+            <p class="syn-txt">${item.mechanism}</p>
+          </div>
+          <div class="syn-row">
+            <span class="syn-lbl">Manifestaciones / alcance</span>
+            <p class="syn-txt">${item.signs}</p>
+          </div>
+          <div class="syn-row">
+            <span class="syn-lbl">Puntos clave</span>
+            <div class="syn-points">${ptsHTML}</div>
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+
+  return `
+    <div class="meridian meridian-face meridian-back" style="border:2px solid ${borderColor};box-shadow:0 0 0 1px ${lightenColor(borderColor,0.7)} inset;--card-accent:${accent};">
+      <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
+      <div class="meridian-head syn-head">
+        <span class="meridian-name">${v.name} <small class="syn-ch">${v.chinese}</small></span>
+        <button type="button" class="card-flip-btn is-back" aria-label="Volver a puntos de ${v.name}">↺ Puntos</button>
+      </div>
+      <div class="syn-sub">${v.subtitle} · Teoría y patologías</div>
+      <p class="syn-physio">${back.physiology}</p>
+      <div class="ev-back-keys">
+        <button type="button" class="ev-key-chip${resolvePointCode(v.opening)?' clickable':''}" ${resolvePointCode(v.opening)?`data-point="${resolvePointCode(v.opening)}" data-ev-mode="complete"`:'disabled'}><b>Apertura</b> ${v.opening}</button>
+        <button type="button" class="ev-key-chip${resolvePointCode(v.coupled)?' clickable':''}" ${resolvePointCode(v.coupled)?`data-point="${resolvePointCode(v.coupled)}" data-ev-mode="complete"`:'disabled'}><b>Acoplado</b> ${v.coupled}</button>
+        <button type="button" class="ev-key-chip${resolvePointCode(v.luo)?' clickable':''}" ${resolvePointCode(v.luo)?`data-point="${resolvePointCode(v.luo)}" data-ev-mode="complete"`:'disabled'}><b>Luo</b> ${v.luo}</button>
+      </div>
+      <div class="syn-list">${itemsHTML}</div>
+    </div>`;
+}
+
+function buildExtraVesselCard(v, uid){
+  const borderColor = lightenColor(v.border, 0.22);
+  const accent = v.accent;
+  const allPoints = (v.regions || []).flatMap(r => r.points);
+  const tabsHTML = [
+    ...(v.regions || []).map((r, i) =>
+      `<button type="button" class="ev-tab${i === 0 ? ' active' : ''}" data-region="${r.id}" aria-pressed="${i === 0 ? 'true' : 'false'}">${r.label} <small>${r.range}</small></button>`
+    ),
+    `<button type="button" class="ev-tab" data-region="all" aria-pressed="false">Todos <small>${v.count}</small></button>`
+  ].join('');
+  const panelsHTML = [
+    ...(v.regions || []).map((r, i) =>
+      `<div class="ev-panel${i === 0 ? ' active' : ''}" data-region-panel="${r.id}">${r.points.map(item => buildExtraVesselPointRow(item, v)).join('')}</div>`
+    ),
+    `<div class="ev-panel" data-region-panel="all">${allPoints.map(item => buildExtraVesselPointRow(item, v)).join('')}</div>`
+  ].join('');
+
+  return `
+    <div class="meridian-flip ev-card ev-${v.code.toLowerCase()}" data-vessel="${v.code}" style="--ev-accent:${accent};--ev-hi:${v.orbPalette.hi};--ev-mid:${v.orbPalette.mid};--ev-deep:${v.orbPalette.deep};">
+      <div class="meridian-flip-inner">
+        <div class="meridian meridian-face meridian-front" style="border:2px solid ${borderColor};box-shadow:0 0 0 1px ${lightenColor(borderColor,0.7)} inset;--card-accent:${accent};">
+          <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
+          <div class="meridian-head">
+            <span class="meridian-name">${v.name} <small class="ev-zh-head">${v.chinese}</small></span>
+            <span class="meridian-head-r">
+              <span class="meridian-code ev-count-pill">${v.count} pts</span>
+              <button type="button" class="card-flip-btn" aria-pressed="false" aria-label="Ver teoría de ${v.name}">↻ Teoría</button>
+            </span>
+          </div>
+          <div class="yinyang ev-meta-row ${v.polarity}">
+            <span class="dot" style="background:${accent}"></span>
+            <span>${v.subtitle}</span>
+          </div>
+          <div class="ev-keys-bar">
+            <button type="button" class="ev-key-chip${resolvePointCode(v.opening)?' clickable':''}" ${resolvePointCode(v.opening)?`data-point="${resolvePointCode(v.opening)}" data-ev-mode="complete"`:'disabled'}><b>Apertura</b> ${v.opening}</button>
+            <button type="button" class="ev-key-chip${resolvePointCode(v.coupled)?' clickable':''}" ${resolvePointCode(v.coupled)?`data-point="${resolvePointCode(v.coupled)}" data-ev-mode="complete"`:'disabled'}><b>Acoplado</b> ${v.coupled}</button>
+            <button type="button" class="ev-key-chip${resolvePointCode(v.luo)?' clickable':''}" ${resolvePointCode(v.luo)?`data-point="${resolvePointCode(v.luo)}" data-ev-mode="complete"`:'disabled'}><b>Luo</b> ${v.luo}</button>
+          </div>
+          <div class="ev-diagram">${buildExtraVesselSVG(v, uid)}</div>
+          <div class="ev-tabs" role="tablist" aria-label="Regiones de ${v.name}">${tabsHTML}</div>
+          <div class="ev-panels">${panelsHTML}</div>
+        </div>
+        ${buildExtraVesselBack(v, borderColor, accent)}
+      </div>
+    </div>`;
+}
+
 document.getElementById('meridians').innerHTML = meridians.map(buildMeridianCard).join('');
+
+const extraVesselsEl = document.getElementById('extraVessels');
+if(extraVesselsEl && window.EXTRAORDINARY_VESSELS){
+  const list = [window.EXTRAORDINARY_VESSELS.Ren, window.EXTRAORDINARY_VESSELS.Du].filter(Boolean);
+  extraVesselsEl.innerHTML = list.map(v => buildExtraVesselCard(v, v.code + '-desk')).join('');
+  extraVesselsEl.addEventListener('click', e => {
+    if(handleCardInteractiveClick(e)) return;
+    const node = e.target.closest('g.clickable[data-point]');
+    if(node){ openPointModal(node.getAttribute('data-point'), 'complete'); }
+  });
+}
 
 /* ===================== clock ===================== */
 function buildClock(){
@@ -526,8 +753,10 @@ function getMeridianSeries(meridianName){
 }
 
 function openPointModal(code, mode){
-  const d = (window.POINT_DETAILS||{})[code];
+  const resolvedCode = resolvePointCode(code);
+  const d = resolvedCode ? (window.POINT_DETAILS||{})[resolvedCode] : null;
   if(!d) return;
+  code = resolvedCode;
   pmCurrentMode = mode || pmCurrentMode || 'full';
   const series = getMeridianSeries(d.meridian);
   const idx = series.indexOf(code);
@@ -535,16 +764,17 @@ function openPointModal(code, mode){
   const nextCode = idx >= 0 && idx < series.length-1 ? series[idx+1] : null;
   if(modalPrev){ if(prevCode){ modalPrev.removeAttribute('disabled'); modalPrev.onclick = () => openPointModal(prevCode, pmCurrentMode); } else { modalPrev.setAttribute('disabled',''); modalPrev.onclick = null; } }
   if(modalNext){ if(nextCode){ modalNext.removeAttribute('disabled'); modalNext.onclick = () => openPointModal(nextCode, pmCurrentMode); } else { modalNext.setAttribute('disabled',''); modalNext.onclick = null; } }
-  const elemColor = ELEM_COLOR[d.element] || 'var(--ink)';
+  const elemColor = ELEM_COLOR[d.element] || (d.meridian === 'Ren Mai' ? '#35548c' : (d.meridian === 'Du Mai' ? '#a86a18' : 'var(--ink)'));
   // Modes:
   //   'full'          (sphere click)  → image + location text + functions  [DEFAULT]
   //   'location-rich' (code click)    → image + clinical key + paso a paso + indicaciones + técnica + combos + nota
   //   'name-only'     (name click)    → origen del nombre only
+  //   'complete'      (Ren/Du click)  → full unified study sheet
   mode = mode || 'full';
-  const showLocation  = mode === 'full' || mode === 'location-rich';
-  const showFunctions = mode === 'full';
-  const showRich      = mode === 'location-rich';
-  const showNameOrigin = mode === 'name-only';
+  const showLocation   = mode === 'full' || mode === 'location-rich' || mode === 'complete';
+  const showFunctions  = mode === 'full' || mode === 'complete';
+  const showRich       = mode === 'location-rich' || mode === 'complete';
+  const showNameOrigin = mode === 'name-only' || mode === 'complete';
   modalBody.innerHTML = `
     <div class="point-modal-header">
       <div class="pm-eyebrow">
@@ -703,10 +933,33 @@ function handleCardInteractiveClick(e){
     }
     return true;
   }
+  const tabBtn = e.target.closest('.ev-tab[data-region]');
+  if(tabBtn){
+    const card = tabBtn.closest('.ev-card');
+    if(card){
+      const regId = tabBtn.getAttribute('data-region');
+      card.querySelectorAll('.ev-tab').forEach(b => {
+        const active = b === tabBtn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      card.querySelectorAll('.ev-panel').forEach(p => {
+        p.classList.toggle('active', p.getAttribute('data-region-panel') === regId);
+      });
+    }
+    return true;
+  }
+  const evPt = e.target.closest('.ev-lbl.clickable[data-point], .ev-orb.clickable[data-point], .ev-key-chip.clickable[data-point]');
+  if(evPt){
+    const code = evPt.getAttribute('data-point');
+    if(code && typeof openPointModal === 'function') openPointModal(code, 'complete');
+    return true;
+  }
   const synPt = e.target.closest('.syn-pt.clickable[data-point]');
   if(synPt){
     const code = synPt.getAttribute('data-point');
-    if(code && typeof openPointModal === 'function') openPointModal(code, 'full');
+    const mode = synPt.getAttribute('data-ev-mode') || 'full';
+    if(code && typeof openPointModal === 'function') openPointModal(code, mode);
     return true;
   }
   return false;
@@ -740,17 +993,26 @@ document.getElementById('meridians').addEventListener('click', e => {
 (function(){
   const details = window.POINT_DETAILS || {};
   const table = document.getElementById('commands-table');
-  if(!table) return;
-  table.querySelectorAll('tbody tr:not(.hour-row) td').forEach(td => {
-    const code = td.textContent.trim();
-    if(details[code]){
+  if(table){
+    table.querySelectorAll('tbody tr:not(.hour-row) td').forEach(td => {
+      const resolved = resolvePointCode(td.textContent.trim());
+      if(resolved){
+        td.classList.add('cmd-clickable');
+        td.setAttribute('data-point', resolved);
+      }
+    });
+    table.addEventListener('click', e => {
+      const td = e.target.closest('td.cmd-clickable');
+      if(td){ openPointModal(td.getAttribute('data-point'), 'full'); }
+    });
+  }
+  document.querySelectorAll('.extra-tables table.simple td:last-child').forEach(td => {
+    const resolved = resolvePointCode(td.textContent.trim());
+    if(resolved){
       td.classList.add('cmd-clickable');
-      td.setAttribute('data-point', code);
+      td.setAttribute('data-point', resolved);
+      td.addEventListener('click', () => openPointModal(resolved, /^Ren-|^Du-/i.test(resolved) ? 'complete' : 'full'));
     }
-  });
-  table.addEventListener('click', e => {
-    const td = e.target.closest('td.cmd-clickable');
-    if(td){ openPointModal(td.getAttribute('data-point'), 'full'); }
   });
 })();
 
@@ -785,6 +1047,7 @@ document.getElementById('meridians').addEventListener('click', e => {
   const orbit      = document.getElementById('maOrbit');
   const stage      = document.getElementById('maStage');
   const silWrap    = document.getElementById('maSilhouette');
+  const extraCrown = document.getElementById('maExtraCrown');
   const app        = document.getElementById('mobileApp');
   const detail     = document.getElementById('maDetail');
   const hud        = document.getElementById('maActiveHud');
@@ -963,6 +1226,64 @@ document.getElementById('meridians').addEventListener('click', e => {
     </svg>`;
   }
 
+  /* ---------- Build 2 upper crown celestial spheres (Ren Mai & Du Mai) ---------- */
+  function extraOrbSVG(v){
+    const p = v.orbPalette;
+    const id = 'ex-' + v.code;
+    return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="${id}-bg" cx="34%" cy="28%" r="74%">
+          <stop offset="0%" stop-color="${p.hi}"/>
+          <stop offset="46%" stop-color="${p.mid}"/>
+          <stop offset="88%" stop-color="${p.deep}"/>
+          <stop offset="100%" stop-color="${p.rim}" stop-opacity="0.82"/>
+        </radialGradient>
+        <linearGradient id="${id}-spec" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82"/>
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </linearGradient>
+        <clipPath id="${id}-clip"><circle cx="60" cy="60" r="56"/></clipPath>
+      </defs>
+      <g clip-path="url(#${id}-clip)">
+        <circle cx="60" cy="60" r="56" fill="url(#${id}-bg)"/>
+        <ellipse cx="60" cy="64" rx="54" ry="15" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1" transform="rotate(-14 60 60)"/>
+        <circle cx="34" cy="78" r="1.3" fill="#fff" opacity="0.65"/>
+        <circle cx="88" cy="40" r="1.2" fill="#fff" opacity="0.62"/>
+        <ellipse cx="42" cy="30" rx="18" ry="9" fill="url(#${id}-spec)" transform="rotate(-32 42 30)"/>
+      </g>
+      <text x="60" y="56" text-anchor="middle" font-family="Noto Serif, serif" font-size="19" font-weight="700" fill="#fffaf0" stroke="${p.deep}" stroke-opacity="0.65" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">${v.code === 'Ren' ? 'Ren' : 'Du'}</text>
+      <text x="60" y="75" text-anchor="middle" font-family="Noto Serif, serif" font-size="15.5" font-weight="700" fill="#fffaf0" stroke="${p.deep}" stroke-opacity="0.65" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke">Mai</text>
+      <circle cx="60" cy="60" r="55.5" fill="none" stroke="${p.rim}" stroke-opacity="0.58" stroke-width="1.3"/>
+      <circle cx="60" cy="60" r="52.5" fill="none" stroke="${p.hi}" stroke-opacity="0.28" stroke-width="0.7" stroke-dasharray="3 4"/>
+    </svg>`;
+  }
+
+  if(extraCrown && window.EXTRAORDINARY_VESSELS){
+    const renV = window.EXTRAORDINARY_VESSELS.Ren;
+    const duV  = window.EXTRAORDINARY_VESSELS.Du;
+    if(renV && duV){
+      extraCrown.innerHTML = `
+        <svg class="ma-crown-arc" viewBox="0 0 360 76" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M58 46 Q180 -6 302 46" fill="none" stroke="rgba(230,190,120,0.34)" stroke-width="1.2" stroke-dasharray="4 6"/>
+        </svg>
+        <button type="button" class="ma-extra-orb is-ren" data-extra="Ren" aria-label="Abrir Ren Mai (${renV.count} puntos)" style="--orb-glow:${renV.orbPalette.glow};--orb-glow-soft:${renV.orbPalette.glowSoft};">
+          <div class="sphere">${extraOrbSVG(renV)}</div>
+          <span class="ex-lbl">${renV.chinese} · ${renV.count}</span>
+        </button>
+        <button type="button" class="ma-extra-orb is-du" data-extra="Du" aria-label="Abrir Du Mai (${duV.count} puntos)" style="--orb-glow:${duV.orbPalette.glow};--orb-glow-soft:${duV.orbPalette.glowSoft};">
+          <div class="sphere">${extraOrbSVG(duV)}</div>
+          <span class="ex-lbl">${duV.chinese} · ${duV.count}</span>
+        </button>`;
+      extraCrown.addEventListener('click', e => {
+        const btn = e.target.closest('.ma-extra-orb[data-extra]');
+        if(btn){
+          e.stopPropagation();
+          openExtraVessel(btn.getAttribute('data-extra'));
+        }
+      });
+    }
+  }
+
   /* ---------- Build 12 orbital spheres & dots ---------- */
   const N = meridians.length;
   const STEP = (Math.PI * 2) / N;
@@ -1111,6 +1432,7 @@ document.getElementById('meridians').addEventListener('click', e => {
   // Pointer drag-to-orbit on stage
   stage.addEventListener('pointerdown', e => {
     if(app.classList.contains('detail')) return;
+    if(e.target.closest('.ma-extra-crown')) return;
     isDragging = true;
     totalDragPx = 0;
     velocity = 0;
@@ -1301,6 +1623,33 @@ document.getElementById('meridians').addEventListener('click', e => {
     app.classList.add('detail');
     window.scrollTo(0, 0);
   }
+  function openExtraVessel(code){
+    const v = (window.EXTRAORDINARY_VESSELS || {})[code];
+    if(!v) return;
+    const other = code === 'Ren' ? (window.EXTRAORDINARY_VESSELS || {}).Du : (window.EXTRAORDINARY_VESSELS || {}).Ren;
+    if(app){
+      app.style.setProperty('--active-accent', v.orbPalette.hi);
+      app.style.setProperty('--active-glow', v.orbPalette.glow);
+      app.style.setProperty('--active-glow-soft', v.orbPalette.glowSoft);
+    }
+    const leftNav = (code === 'Du' && other)
+      ? `<button type="button" class="ma-nav-ch prev" data-nav-extra="${other.code}" aria-label="Ir a ${other.name}"><span class="arr" aria-hidden="true">‹</span><span class="ch-dot" style="background:${other.accent}"></span><span class="ch-lbl">${other.name}</span></button>`
+      : `<span></span>`;
+    const rightNav = (code === 'Ren' && other)
+      ? `<button type="button" class="ma-nav-ch next" data-nav-extra="${other.code}" aria-label="Ir a ${other.name}"><span class="ch-lbl">${other.name}</span><span class="ch-dot" style="background:${other.accent}"></span><span class="arr" aria-hidden="true">›</span></button>`
+      : `<span></span>`;
+    detail.innerHTML = `
+      <nav class="ma-detail-nav" aria-label="Navegación de vasos extraordinarios">
+        ${leftNav}
+        <button type="button" class="ma-back" id="maBack" aria-label="Volver a todos los meridianos">Meridianos</button>
+        ${rightNav}
+      </nav>
+      <div class="ma-card-wrap">${buildExtraVesselCard(v, v.code + '-ma')}</div>
+      <p class="ma-note">Explora por región anatómica o pulsa «Todos» · Toca cualquier punto para ver su ficha completa.</p>
+    `;
+    app.classList.add('detail');
+    window.scrollTo(0, 0);
+  }
   function closeOrgan(){
     app.classList.remove('detail');
     window.scrollTo(0, 0);
@@ -1309,12 +1658,17 @@ document.getElementById('meridians').addEventListener('click', e => {
 
   detail.addEventListener('click', e => {
     if(e.target.closest('#maBack')){ closeOrgan(); return; }
+    const navExtra = e.target.closest('.ma-nav-ch[data-nav-extra]');
+    if(navExtra){ openExtraVessel(navExtra.getAttribute('data-nav-extra')); return; }
     const navBtn = e.target.closest('.ma-nav-ch[data-nav-code]');
     if(navBtn){ openOrgan(navBtn.getAttribute('data-nav-code')); return; }
     if(handleCardInteractiveClick(e)) return;
     if(typeof openPointModal !== 'function') return;
     const sphere = e.target.closest('g.clickable');
-    if(sphere && sphere.getAttribute('data-point')){ openPointModal(sphere.getAttribute('data-point'), 'full'); return; }
+    if(sphere && sphere.getAttribute('data-point')){
+      openPointModal(sphere.getAttribute('data-point'), sphere.getAttribute('data-ev-mode') || 'full');
+      return;
+    }
     const valEl = e.target.closest('.val.shu-row.clickable');
     if(valEl){ openPointModal(valEl.getAttribute('data-point'), 'location-rich'); return; }
     const lblEl = e.target.closest('.lbl.shu-row.clickable');
