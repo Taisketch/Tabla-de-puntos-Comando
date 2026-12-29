@@ -1264,23 +1264,27 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Jing-Pozo · transición Yang↔Yin · acción rápida sobre la cabeza',
-        text: 'Esta clasificación lo sitúa en el origen (o final, en este caso) del flujo de qi del canal, donde la energía es más superficial y dinámica y cambia de polaridad (de Yang a Yin). Los Jing-Pozo tienen la acción más potente y rápida sobre el extremo opuesto del canal. El canal del Estómago atraviesa toda la cara, las encías y la frente: E-45 es punto de primera línea para drenar el Calor y el Fuego del canal Yang Ming de cara y cabeza. Como todos los Jing-Pozo, tiene además la capacidad de restaurar la conciencia y calmar el Espíritu (Shen) en emergencias.'
+        text: 'Esta clasificación lo sitúa en el punto final del flujo del canal del Estómago, donde la energía es más superficial y dinámica y cambia de polaridad (del Yang Ming al Tai Yin del Bazo). Los Jing-Pozo tienen la acción más potente y rápida sobre el extremo opuesto del canal: como el Estómago nace bajo el ojo y atraviesa toda la cara, las encías y la frente, E-45 es primera línea para drenar el Calor y el Fuego del Yang Ming en cara y cabeza, además de reanimar en emergencias.'
       },
       {
         title: 'Metal sobre Tierra · Punto Hijo del Estómago',
-        text: 'El Estómago pertenece al elemento Tierra. Según los Cinco Elementos, la Tierra genera al Metal: E-45 es el punto Hijo del canal del Estómago. Principio terapéutico clave: «en los casos de exceso, drena al hijo». Esto refuerza enormemente la capacidad de E-45 para sedar el exceso de Calor y Fuego en el sistema del Estómago.'
+        text: 'El Estómago pertenece a la Tierra. Según los Cinco Elementos, la Tierra genera al Metal: E-45 es el punto Hijo del canal. Bajo el principio terapéutico «en los casos de exceso, drena al hijo», su naturaleza Metal refuerza enormemente su poder para sedar el exceso de Calor y Fuego en el sistema del Estómago.'
       },
       {
         title: 'Aclara Calor del Yang Ming · alivia el dolor facial (acción principal)',
-        text: 'El canal Yang Ming (Estómago e Intestino Grueso) tiene «abundante qi y abundante sangre»: propenso a generar Calor y Fuego intensos. Este Fuego, por su naturaleza Yang, asciende con violencia por el canal manifestándose en cara, boca y cabeza. Como Jing-Pozo y punto Hijo (Metal), E-45 actúa como una potente válvula de drenaje en el extremo distal del canal: el sangrado «tira» del Calor acumulado hacia abajo y afuera del cuerpo, despejando todo el canal y reduciendo inflamación, hinchazón y dolor en la cara de forma casi inmediata. Indicado en odontalgia e inflamación de encías (especialmente mandíbula superior — punto distal de los más importantes para el dolor de muelas por Fuego del Estómago); dolor facial, neuralgia del trigémino (rama maxilar), parálisis facial; epistaxis y dolor de garganta agudo (drena el Calor que asciende y «quema» los vasos y la garganta); fiebre alta (punto clave para reducir la fiebre, especialmente en la fase Yang Ming de las enfermedades febriles).'
+        text: 'El canal Yang Ming (Estómago e Intestino Grueso) tiene «abundante qi y abundante sangre»: es propenso a generar Calor y Fuego intensos que ascienden violentamente hacia cara, boca y cabeza. Como Jing-Pozo e Hijo (Metal), el sangrado de E-45 «tira» del Calor hacia abajo y afuera despejando todo el canal: indicado en odontalgia e inflamación de encías (especialmente mandíbula superior), dolor facial, neuralgia del trigémino (rama maxilar), parálisis facial, epistaxis, dolor de garganta agudo y fiebre alta (especialmente en la fase Yang Ming de enfermedades febriles).'
       },
       {
-        title: 'Calma el Shen · restaura la conciencia',
-        text: 'El Fuego intenso del Estómago no solo asciende a la cara sino que puede «transmitirse» al Corazón (que alberga el Shen). Cuando el Shen es acosado por este Fuego se produce agitación mental extrema, confusión, manía o delirio; en casos extremos el Fuego puede «obstruir los orificios del Corazón» llevando a la pérdida de conciencia. Como Jing-Pozo con conexión directa al estado de conciencia, al drenar potentemente el Fuego del Estómago (la fuente del problema), E-45 «enfría el cerebro» y calma la hiperactividad del sistema nervioso central — punto clave para emergencias psicoemocionales y neurológicas. Indicado en manía, agitación severa y comportamiento psicótico (especialmente con signos de Fuego de Estómago: cara roja, sed de bebidas frías, pulso fuerte); insomnio con sueños excesivos y pesadillas (el paciente a menudo reporta sueños vívidos y perturbadores de comida o discusiones); desmayo, síncope y golpe de calor (sangrado combinado con otros Jing-Pozo como Pc-9 o H-1 para reanimar y aclarar la conciencia).'
+        title: 'Calma el Shen · restaura la conciencia (vía divergente al Corazón)',
+        text: 'Deadman explica el mecanismo anatómico-energético detrás de sus célebres síntomas mentales: el meridiano divergente del Estómago asciende y conecta directamente con el Corazón (que alberga el Shen). Cuando el Fuego intenso del Estómago se transmite al Corazón, aparecen manía, agitación severa, comportamiento psicótico (con cara roja, sed de bebidas frías y pulso fuerte), insomnio con sueños excesivos y pesadillas clásicas de comida, peleas o discusiones (el sangrado nocturno antes de dormir corta esa dispepsia onirológica), y en casos extremos pérdida de conciencia, síncope o golpe de calor (sangrado combinado con Jing-Pozo como Pc-9 o H-1).'
       },
       {
         title: 'Armoniza el Estómago · alivia el estancamiento',
-        text: 'El Calor en el Estómago no solo asciende sino que también perturba la función del propio órgano impidiendo su movimiento descendente normal. El estancamiento de alimentos también puede generar Calor. Como punto final del canal y punto Hijo (drenaje), E-45 ayuda a restablecer el movimiento descendente del qi del Estómago: al eliminar el Calor reduce la inflamación en el Jiao Medio y resuelve el estancamiento de alimentos. Indicado en distensión abdominal y sensación de plenitud postprandial (ayuda a mover el qi y despejar el Calor de la indigestión); halitosis por Fuego de Estómago (trata la causa al eliminar el Calor digestivo); apetito excesivo y hambre voraz (signo de Fuego en el Estómago — normaliza el apetito al enfriar el órgano).'
+        text: 'El Calor gástrico y el estancamiento de alimentos se retroalimentan e impiden el descenso fisiológico del Estómago. Como punto Hijo (drenaje), E-45 restablece el movimiento descendente y despeja el Jiao Medio: indicado en distensión abdominal, plenitud postprandial, halitosis por Fuego de Estómago, apetito excesivo / hambre voraz y bruxismo nocturno (combinado con IG-1).'
+      },
+      {
+        title: 'Diferencial en el canal · E-45 vs. E-44 y E-41',
+        text: 'Frente a E-44 (Ying-Manantial que se punza sin sangrar para encía superior, hambre voraz y Humedad-Calor intestinal), E-45 se reserva para sangrado de urgencia en Fuego explosivo, pesadillas/manía, bruxismo y reanimación. Frente a E-41 (Punto Madre tonificante en deficiencia fría del Jiao Medio), E-45 es estrictamente dispersante.'
       }
     ]
   },
@@ -1298,8 +1302,8 @@ window.POINT_DETAILS = {
       'Cae en una <b>depresión</b> proximal a la articulación metatarsofalángica, en la <em>unión piel roja-blanca</em>.'
     ],
     indications: [
-      'Odontalgia (mandíbula inferior) por Fuego',
-      'Halitosis, encias inflamadas y sangrantes',
+      'Odontalgia (encía superior) por Fuego',
+      'Halitosis, encías inflamadas y sangrantes',
       'Hambre voraz con sed',
       'Diarrea fétida con ardor anal',
       'Insomnio con sueños y hambre nocturna',
@@ -1316,7 +1320,7 @@ window.POINT_DETAILS = {
       { points: ['E-44', 'B-9'], use: 'Diarrea por Humedad-Calor de intestinos' },
       { points: ['E-44', 'C-7'], use: 'Insomnio por Calor de Estómago' }
     ],
-    clinicalNote: '<em>Antiinflamatorio digestivo</em> por excelencia. Indicación característica: paciente con <b>halitosis intensa</b>, encias rojas/inflamadas, sed de bebidas frías y deposiciones malolientes con ardor. Cuando se combina con E-25 trata diarreas agudas por intoxicación alimentaria.',
+    clinicalNote: '<em>Antiinflamatorio digestivo</em> por excelencia. Indicación característica: paciente con <b>halitosis intensa</b>, encías rojas/inflamadas, sed de bebidas frías y deposiciones malolientes con ardor. Cuando se combina con E-25 trata diarreas agudas por intoxicación alimentaria.',
     nameOrigin: {
       chars: [
         { char: '內', pinyin: 'nèi', meaning: 'interior, dentro, parte interna' },
@@ -1332,23 +1336,27 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Ying-Manantial · función inherente de aclarar Calor',
-        text: 'Como Ying-Manantial, el qi del canal fluye con rapidez como un arroyo: los más potentes para aclarar el Calor del canal. Ideales para tratar síndromes febriles e inflamatorios.'
+        text: 'Como Ying-Manantial, el qi del canal fluye con rapidez como un arroyo: son los puntos por excelencia para aclarar el Calor del canal y tratar cuadros febriles e inflamatorios.'
       },
       {
         title: 'Agua sobre Tierra · «agua sobre la tierra ardiente»',
-        text: 'El Estómago pertenece a la Tierra, que cuando está en exceso es propenso a generar Calor Seco o Fuego. Según los Cinco Movimientos, el Agua controla el Fuego y, en un sentido de equilibrio, enfría la Tierra. Como punto Agua del canal de Tierra, E-44 tiene la capacidad fisiológica de «echar agua sobre la tierra ardiente» — uno de los puntos más eficaces y específicos para enfriar y extinguir el Fuego del Estómago.'
+        text: 'El Estómago pertenece a la Tierra, que en exceso genera Calor Seco o Fuego. Como punto Agua del canal de Tierra, E-44 actúa fisiológicamente echando «agua sobre la tierra ardiente»: uno de los puntos más eficaces y específicos para enfriar y extinguir el Fuego del Estómago.'
       },
       {
-        title: 'Aclara el Fuego del Estómago (acción principal)',
-        text: 'Función principal de E-44. El canal Yang Ming tiene «abundante qi y abundante sangre» y es una vía principal por la cual el Calor patógeno asciende con violencia. El «Fuego del Estómago» es un Calor intenso que asciende por el canal atacando cara, boca y encías. Como Ying-Manantial (enfriador) y punto Agua (controlador del Fuego), E-44 actúa como potente punto distal para «drenar» este Fuego hacia abajo y afuera reduciendo eficazmente la hiperactividad en el Jiao Superior y Medio. Indicado en odontalgia y dolor facial (punto distal de elección para dolor agudo e inflamación de encías, especialmente mandíbula inferior — recorrido del canal del Estómago); parálisis facial y neuralgia del trigémino (mueve el qi y elimina el Calor del canal en la cara); dolor de garganta y epistaxis (drena el Calor del Yang Ming que «quema» garganta y vasos nasales); apetito excesivo (hambre voraz) — el Fuego «quema» los alimentos demasiado rápido causando hambre constante; E-44 «enfría el motor» y normaliza el apetito.'
+        title: 'Aclara el Fuego del Estómago · cara y boca (acción principal)',
+        text: 'El canal Yang Ming, rico en qi y sangre, conduce el Fuego del Estómago hacia cara, boca y encía superior (recorrido directo del Estómago, apoyando también la inferior por el eje Yang Ming). Como Ying-Manantial y Agua, E-44 «drena» este Fuego hacia abajo y afuera: indicado en odontalgia aguda e inflamación o sangrado de encías (encía superior), halitosis intensa, aftas, regurgitación ácida, parálisis facial, neuralgia del trigémino, dolor de garganta, epistaxis y hambre voraz (el Fuego «quema» los alimentos demasiado rápido y E-44 enfría el motor digestivo).'
       },
       {
         title: 'Armoniza los Intestinos · elimina Humedad-Calor',
-        text: 'El Calor del Estómago (Jiao Medio) puede descender fácilmente y combinarse con Humedad en los Intestinos (Jiao Inferior), o el Calor-Humedad puede afectar todo el sistema Yang Ming. Esta combinación patológica interrumpe la función intestinal de «separar lo claro de lo turbio» y controlar los fluidos causando diarrea aguda, dolor y urgencia. Como Ying-Manantial, E-44 aclara excelentemente el componente de Calor; como punto Agua, ayuda a mover y drenar los fluidos estancados (Humedad), restaurando la función normal de los intestinos. Indicado en diarrea aguda y disentería (especialmente si es maloliente, ardiente y de color oscuro — signos de Calor-Humedad); dolor y distensión abdominal por Humedad-Calor en Jiao Medio e Inferior.'
+        text: 'El Calor del Estómago desciende fácilmente a mezclarse con Humedad en los Intestinos, rompiendo la separación de lo claro y lo turbio. Como Ying-Manantial (aclara Calor) y Agua (moviliza y drena fluidos), E-44 trata diarrea aguda y disentería maloliente con ardor anal, dolor y distensión abdominal por Humedad-Calor, e intoxicación alimentaria (combinado con E-25).'
       },
       {
-        title: 'Calma el Shen · trata el insomnio',
-        text: 'El Fuego del Estómago, al ser intenso, no se limita al sistema digestivo: puede ascender y «acosar» o perturbar al Corazón. Este Calor que asciende desde el Jiao Medio agita el Jiao Superior impidiendo que el Shen se asiente y descanse, causando insomnio, agitación y sueños perturbadores. Al aclarar potentemente el Fuego del Estómago, E-44 calma indirectamente el Shen. Indicado en insomnio y sueños excesivos (pesadillas) — particularmente eficaz si se acompañan de síntomas digestivos, indigestión, hambre nocturna o sensación general de Calor; agitación mental por Fuego de Estómago.'
+        title: 'Calma el Shen · trata el insomnio digestivo',
+        text: 'El Fuego del Estómago asciende por el canal divergente hacia el Corazón e impide que el Shen descanse. Al enfriar el Jiao Medio, E-44 calma indirectamente el Shen en insomnio, agitación mental y sueños excesivos/pesadillas ligados a indigestión, hambre nocturna o sensación general de calor.'
+      },
+      {
+        title: 'Diferencial en el canal · E-44 vs. E-45, E-43 e IG-2',
+        text: 'Para odontalgia por Calor: E-44 se elige para encía/maxilar superior e IG-2 para mandíbula inferior. Frente a E-45 (sangrado de urgencia, reanimación y pesadillas severas), E-44 se punza para Calor-Humedad intestinal, hambre voraz, halitosis y encías inflamadas. Frente a E-43 (edema facial y pesadez por Humedad), E-44 enfría con mayor fuerza el componente de Calor.'
       }
     ]
   },
@@ -1400,23 +1408,27 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Shu-Arroyo · síndrome Bi y plenitud',
-        text: 'Los Shu-Arroyo son donde el qi del canal fluye con más fuerza, como un arroyo que se ensancha y profundiza. El Clásico de las Dificultades establece que son los principales para tratar la «pesadez corporal y el dolor en las articulaciones» (síndrome Bi): el qi defensivo (Wei Qi) se reúne en estos puntos y su estimulación puede movilizarlo para expulsar factores patógenos (como la Humedad) de canales y articulaciones.'
+        text: 'En los Shu-Arroyo el qi se ensancha y reúne junto al Wei Qi. El Clásico de las Dificultades establece que son los principales para tratar la «pesadez corporal y el dolor en las articulaciones» (síndrome Bi), movilizando qi y sangre para expulsar factores patógenos (sobre todo Humedad).'
       },
       {
         title: 'Madera sobre Tierra · controla la hiperactividad del Estómago',
-        text: 'Según los Cinco Movimientos, la Madera controla o restringe a la Tierra. Como punto Madera del canal de Tierra, E-43 encarna esta relación de control: capacidad de restringir y someter la hiperactividad (exceso) del Estómago. Cuando el qi del Estómago se estanca o se rebela, E-43 actúa como un freno para regularlo y drenar el exceso.'
+        text: 'Según los Cinco Movimientos, la Madera controla o restringe a la Tierra. Como punto Madera del canal de Tierra, E-43 actúa como freno regulador cuando el qi del Estómago se estanca, se rebela o retiene humedad.'
       },
       {
         title: 'Elimina el edema · especialmente facial (acción más notable)',
-        text: 'Una de las funciones más notables de E-43. El canal del Estómago (Yang Ming) tiene un recorrido extenso por la cara, pasando por debajo del ojo. El edema facial se considera a menudo un signo de que los fluidos no están siendo transformados o transportados correctamente por el sistema Yang Ming o su acoplado el Bazo (Tierra). E-43 actúa de dos maneras: como Shu-Arroyo moviliza el qi para transformar la Humedad estancada que causa la hinchazón; como Madera «controla» la Tierra (Estómago/Bazo) ayudando a drenar el exceso de fluidos y dirigirlos hacia abajo. Como punto distal en el canal que atraviesa la cara, tiene fuerte efecto descendente que «drena» la hinchazón de la cara. Indicado en edema facial e hinchazón alrededor de los ojos (punto distal clave para «deshinchar» la cara promoviendo la circulación de fluidos en el Yang Ming); pesadez corporal (indicación clásica de los Shu-Arroyo — al movilizar el qi para transformar la Humedad sistémica, alivia la sensación de pesadez).'
+        text: 'Deadman resalta la lógica anatómica del canal: el meridiano del Estómago nace justo debajo del ojo (E-1) y recorre toda la mejilla antes de descender al tronco y al pie. Cuando el sistema Yang Ming / Bazo falla en transformar líquidos, éstos se estancan en la cara y los párpados. Como Shu-Arroyo (moviliza Humedad) y Madera (controla la Tierra y drena el exceso hacia abajo), E-43 «deshincha» el edema facial y periorbitario (combinado con B-9) y alivia la pesadez corporal generalizada.'
       },
       {
         title: 'Armoniza Estómago e Intestinos',
-        text: 'El canal del Estómago (Yang Ming del pie) está acoplado con el canal del Intestino Grueso (Yang Ming de la mano), y ambos dominan el Jiao Medio e Inferior. El estancamiento del qi o la acumulación de Humedad-Calor en este sistema interrumpe la digestión. Como Shu-Arroyo (movilizador) y Madera (controlador), E-43 restablece el flujo ordenado del qi en el Jiao Medio: «controla» la hiperactividad del Estómago y «mueve» el qi estancado en los intestinos. Indicado en dolor abdominal, distensión y borborigmos (signos de qi estancado en el Jiao Medio); diarrea o disentería por Humedad-Calor (aunque E-44 es más fuerte para el Calor, E-43 es excelente para eliminar el componente de Humedad que causa la pesadez y la diarrea).'
+        text: 'El Estómago (Yang Ming del pie) y el Intestino Grueso (Yang Ming de la mano) comparten el gobierno del Jiao Medio e Inferior. Como movilizador (Shu-Arroyo) y controlador (Madera), E-43 restablece el tránsito ordenado: dolor abdominal, distensión, borborigmos y diarrea o disentería por Humedad / Humedad-Calor (donde E-44 enfría más el Calor y E-43 despeja mejor el componente de Humedad y pesadez).'
       },
       {
-        title: 'Trata el síndrome Bi (obstrucción dolorosa)',
-        text: 'Segunda indicación clásica de los Shu-Arroyo: tratan la «pesadez corporal y el dolor en las articulaciones» porque el Wei Qi fluye con fuerza en ellos. El síndrome Bi es causado por Viento, Frío o Humedad que invaden canales y articulaciones obstruyendo el flujo de qi y sangre y causando dolor, rigidez e hinchazón. Como punto situado en el pie, E-43 es un punto local y distal crucial. Indicado en dolor, hinchazón y rigidez en el dorso del pie (punto local fundamental para artritis, gota o dolor por estancamiento en las articulaciones metatarsianas); dolor articular generalizado con pesadez (como Shu-Arroyo, trata la obstrucción por Humedad en todo el cuerpo).'
+        title: 'Trata el síndrome Bi (dorso del pie y articulaciones)',
+        text: 'Por la reunión del Wei Qi en los Shu-Arroyo, E-43 es un punto local y distal crucial para Viento, Frío y Humedad en articulaciones: dolor, hinchazón y rigidez del dorso del pie (artritis, gota o estancamiento metatarsiano) y dolor articular generalizado con pesadez.'
+      },
+      {
+        title: 'Diferencial en el canal · E-43 vs. E-44 y E-42',
+        text: 'Frente a E-44 (más potente enfriando Fuego, halitosis, encías y diarrea ardiente), E-43 destaca en edema facial/periorbitario, pesadez corporal por Humedad y artritis/gota metatarsiana. Frente a E-42 (Yuán-Fuente tonificante para vacío del Jiao Medio), E-43 se orienta a drenar Humedad y obstrucción.'
       }
     ]
   },
@@ -1468,27 +1480,31 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Jing-Río · río caudaloso del canal',
-        text: 'Los Jing-Río son donde el qi del canal fluye de manera amplia, como un río caudaloso. Potentes para movilizar qi y sangre, tratar el dolor en las articulaciones y, según los clásicos, tratar fiebres intermitentes y enfermedades de la voz.'
+        text: 'Los Jing-Río son donde el qi del canal fluye ampliamente: eficaces para movilizar qi y sangre en articulaciones y tendones (como el tobillo), y clásicamente para fiebres intermitentes y trastornos de la voz.'
       },
       {
         title: 'Fuego sobre Tierra · Punto Madre del Estómago',
-        text: 'Según el ciclo de generación, el Fuego genera o es la Madre de la Tierra. Por lo tanto, E-41 es el punto Madre del canal del Estómago. A diferencia de los puntos más distales (E-43, E-44, E-45) que se usan para drenar el exceso, la función principal de E-41 como Punto Madre es tonificar y fortalecer el Jiao Medio (Estómago y Bazo) en casos de deficiencia.'
+        text: 'En el ciclo de generación, el Fuego genera a la Tierra: E-41 es el punto Madre del Estómago. A diferencia de los puntos más distales (E-43, E-44, E-45) orientados a drenar exceso, E-41 tiene la doble lógica que subraya Deadman: como Madre tonifica el Jiao Medio debilitado, y como Jing-Río del Yang Ming desata obstrucciones y despeja el Calor que sube por la frente o se acumula en el tobillo.'
       },
       {
-        title: 'Tonifica Bazo y Estómago · fortalece la deficiencia de la Tierra (acción principal)',
-        text: 'Función principal derivada de su clasificación como Punto Madre (Fuego) de un canal de Tierra. La digestión depende del «fuego digestivo» del Jiao Medio. Cuando este fuego es débil (deficiencia de qi o Yang de Bazo/Estómago), la comida no se transforma adecuadamente llevando a fatiga, distensión y heces sueltas. Estimular E-41 es como «añadir leña (Fuego) a la estufa digestiva (Tierra)»: revitaliza la función de transformación y transporte del Bazo y la función de recepción y maduración del Estómago — punto tonificante clave en el canal Yang Ming. Indicado en distensión abdominal, falta de apetito y fatiga (signos clásicos de deficiencia de Bazo/Estómago — restaura energía y función digestiva); diarrea crónica por deficiencia (al fortalecer el «fuego» digestivo ayuda a consolidar las heces).'
+        title: 'Tonifica Bazo y Estómago · fortalece la Tierra deficiente (acción principal)',
+        text: 'Cuando el «fuego digestivo» decae (deficiencia de qi o Yang de Bazo/Estómago), los alimentos no se transforman bien. Estimular E-41 equivale a «añadir leña (Fuego) a la estufa digestiva (Tierra)»: revitaliza la recepción y transformación, útil en distensión abdominal por deficiencia, falta de apetito, fatiga postprandial y diarrea crónica por deficiencia (lengua pálida, heces sueltas).'
       },
       {
-        title: 'Aclara Calor del Yang Ming · cara y cabeza',
-        text: 'Aunque su naturaleza primaria es tonificante, E-41 sigue siendo un punto del canal Yang Ming, conocido por su abundancia de qi y sangre que a menudo transporta Calor patógeno hacia la cabeza. Como Jing-Río, tiene fuerte capacidad para mover el qi a lo largo del canal: actúa como punto distal para «tirar» del Calor y el Fuego hacia abajo. Particularmente eficaz para Calor por deficiencia, ya que puede tonificar el Jiao Medio mientras elimina el calor patógeno. Indicado en cefalea (especialmente frontal) y mareos por Calor o Yang que asciende por el canal Yang Ming (territorio en la frente — E-41 drena el exceso hacia abajo); enrojecimiento y dolor ocular, dolor de muelas (mandíbula superior) por Fuego del Estómago que asciende a la cara; hinchazón facial (edema) — al mover el qi del Yang Ming, ayuda a resolver el estancamiento de fluidos en la cara.'
+        title: 'Aclara Calor del Yang Ming · frente, ojos y cara',
+        text: 'Aunque es tonificante, como Jing-Río de un canal Yang Ming «tira» hacia abajo del Calor que asciende a la cabeza (especialmente Calor sobre fondo de deficiencia del Jiao Medio): cefalea frontal, mareos, enrojecimiento y dolor ocular, dolor de muelas en la mandíbula superior e hinchazón/edema facial.'
       },
       {
         title: 'Calma el Shen',
-        text: 'Cuando el Fuego del Estómago (o el Calor del canal Yang Ming) asciende sin control, puede acosar o perturbar el Corazón (donde reside el Shen). Este Calor que asciende desde el Jiao Medio agita el Jiao Superior causando inquietud mental, manía o delirio. Al drenar potentemente el Fuego del Yang Ming (la fuente de la perturbación), E-41 elimina el factor que está agitando al Corazón. Indicado en manía, agitación y delirio (especialmente con signos de Calor Yang Ming: fiebre alta, pulso desbordante, sed); palpitaciones por Calor subyacente del Estómago.'
+        text: 'Cuando el Fuego del Estómago asciende y perturba el Corazón (vía meridiano divergente), agita la mente. Al drenar el calor del canal Yang Ming, E-41 apoya cuadros de manía (clásicamente con risa excesiva), agitación, delirio febril y palpitaciones ligadas a Calor de Estómago.'
       },
       {
-        title: 'Activa el canal · alivia el dolor (tobillo)',
-        text: 'Función como punto local y Jing-Río (trata articulaciones). La punción vigoriza la circulación de qi y sangre en la articulación del tobillo disipando el estancamiento (síndrome Bi) por Viento, Frío, Humedad o trauma. Indicado en dolor, hinchazón, enrojecimiento y rigidez del tobillo (punto local primario para esguinces, artritis o cualquier dolor en la parte anterior del tobillo); pie caído y flacidez de los músculos (como punto principal del canal Yang Ming que controla los músculos que dorsiflexionan el pie — estimula el qi del canal para tratar atrofia o debilidad muscular).'
+        title: 'Activa el canal · tobillo y dorsiflexores',
+        text: 'Anatómicamente en el centro del pliegue anterior del tobillo entre los tendones extensores, es punto local primario para esguinces (combinado con V-60 o VB-40), artritis, dolor, hinchazón y rigidez del tobillo, y para pie caído o debilidad/flacidez de la pierna por falta de nutrición del canal Yang Ming.'
+      },
+      {
+        title: 'Diferencial en el canal · E-41 vs. E-42 y E-36',
+        text: 'Frente a E-42 (Yuán-Fuente del dorso del pie, más enfocado en apoyar el Qi Postnatal y el pulso pedio), E-41 destaca cuando además hay deficiencia fría que necesita «calor de Madre» o patología local del tobillo. Frente a E-36 (gran tónico sistémico y regulador abdominal), E-41 es más distal y específico de tobillo, cefalea frontal y el matiz tonificante del Fuego sobre Tierra.'
       }
     ]
   },
@@ -1540,28 +1556,32 @@ window.POINT_DETAILS = {
       'A 3 cun por debajo de E-35 (Dúbí, borde inferior de la rótula), un ancho de dedo lateral a la cresta tibial anterior, en el músculo tibial anterior.',
     functions: [
       {
-        title: 'Punto cardinal · clasificaciones múltiples',
-        text: 'Uno de los puntos más famosos y potentes. He-Mar (Mar): el qi del canal fluye profundamente como un río que desemboca en el mar — conexión directa y poderosa con los órganos Fu (Estómago) y maestros en tratar el contraflujo del qi (náuseas, vómitos) y la diarrea. Tierra (Raíz): es el punto Tierra dentro de un canal de Tierra — esta correspondencia le confiere el poder más puro para regular y fortalecer el Jiao Medio. Punto de Comando del Abdomen (Gāo Wǔ): designado específicamente para tratar todos los desórdenes del abdomen. Una de las 12 Estrellas Celestiales (Mǎ Dān-yáng): grupo de puntos clásicos reconocidos por su profunda y amplia influencia terapéutica. Mar del Agua y los Alimentos: uno de los puntos que constituyen el «Mar del Agua y los Alimentos», origen de toda la energía y nutrición postnatal del cuerpo.'
+        title: 'Punto cardinal · clasificaciones múltiples y eje Tierra posnatal',
+        text: 'E-36 reúne cinco jerarquías mayores: He-Mar (conexión directa con la víscera Estómago, maestro contra el contraflujo de qi y la diarrea), Tierra / Raíz (Tierra dentro de canal de Tierra: pureza máxima para fortalecer el Jiao Medio), Punto de Comando del Abdomen (Gāo Wǔ), una de las 12 Estrellas Celestiales de Mǎ Dān-yáng y Mar del Agua y los Alimentos. Deadman sintetiza el porqué de su poder universal: al sostener la Tierra posnatal, alimenta simultáneamente la Sangre, el Qi del Pulmón (la Tierra genera el Metal) y la reserva del Riñón (lo posnatal sostiene a lo prenatal).'
       },
       {
         title: 'Armoniza el Jiao Medio · regula la digestión (función principal)',
-        text: 'Como He-Mar y Tierra del canal de Tierra, es el punto central del sistema digestivo. E-36 fortalece la función del Estómago de «recibir y madurar» los alimentos y la del Bazo de «transformar y transportar» la esencia nutritiva — punto maestro para generar Qi Postnatal (la energía adquirida de la comida y la bebida). Acción reguladora dual: tonifica la deficiencia (fortaleciendo la digestión) y drena el exceso (eliminando el estancamiento de alimentos o la Humedad). Indicado en dolor epigástrico, náuseas, vómitos, hipo y eructos (signos de que el qi del Estómago no desciende — como He-Mar, somete potentemente el qi rebelde dirigiéndolo hacia abajo); diarrea y constipación (acción reguladora bidireccional sobre los intestinos: trata diarrea fortaleciendo el Bazo y constipación moviendo el qi del Yang Ming promoviendo el peristaltismo); distensión abdominal, borborigmos y falta de apetito (al tonificar el qi del Bazo elimina Humedad y estancamiento).'
+        text: 'Fortalece la recepción/maduración del Estómago y la transformación/transporte del Bazo con acción reguladora dual (tonifica deficiencia y drena estancamiento o Humedad): dolor epigástrico, náuseas, vómitos, hipo y eructos (somete el qi rebelde hacia abajo); diarrea y constipación (bidireccional: consolida heces al fortalecer Bazo y activa el peristaltismo Yang Ming); distensión abdominal, borborigmos y falta de apetito.'
       },
       {
         title: 'Tonifica qi y sangre · apoya el Qi Correcto (Zheng Qi · función más famosa)',
-        text: 'Función que lo convierte en pilar para la salud general y la longevidad. El qi y la sangre del cuerpo dependen de la nutrición generada por el Jiao Medio (fuente del Qi Postnatal). Como «Mar del Agua y los Alimentos» y punto clave para fortalecer Bazo y Estómago, E-36 es el punto más importante del cuerpo para tonificar qi y sangre. Al fortalecer la producción de Qi Postnatal, este nutre y repone el Qi Original (Yuan Qi) almacenado en los Riñones y fortalece el Qi Correcto (Zheng Qi), la resistencia general del cuerpo a las enfermedades. La moxibustión en E-36 es práctica preventiva clásica para mantener la salud y fortalecer el sistema inmunológico (longevidad). Indicado en fatiga crónica, debilidad general y lasitud (punto principal para cualquier síndrome de deficiencia de qi y sangre); anemia, mareos y palpitaciones por deficiencia (al fortalecer la fuente de la sangre, el Bazo, trata la deficiencia de sangre en su raíz); convalecencia y prevención de enfermedades (acelera la recuperación y fortalece el Wei Qi).'
+        text: 'Es el punto principal del cuerpo para tonificar qi y sangre al activar la fuente de energía adquirida: repone el Yuan Qi renal, refuerza el Wei Qi y sostiene el Zheng Qi (resistencia frente a enfermedades). La moxibustión diaria en E-36 («el punto de los cien días» en Japón) es práctica preventiva clásica de longevidad e inmunidad. Indicado en fatiga crónica, debilidad general, anemia, mareos, palpitaciones por deficiencia y convalecencia.'
       },
       {
         title: 'Aclara el Fuego · somete el contraflujo · calma el Shen',
-        text: 'Aunque es un punto tonificante, E-36 pertenece al canal Yang Ming, propenso al exceso de Calor y Fuego. Como He-Mar tiene poderosa acción descendente. Cuando el Fuego del Estómago (o el Calor patógeno en el Yang Ming) asciende y perturba el Jiao Superior, agita al Corazón y al Shen causando trastornos mentales. E-36 drena este Fuego hacia abajo anclando el qi rebelde y eliminando el Calor. Indicado en manía, agitación y comportamiento psicótico (especialmente en síndromes de Fuego de Estómago o Flema-Fuego que acosa al Corazón); insomnio por Calor en el Estómago que perturba la Mente; hipertensión por ascenso de Yang o Fuego (dirige la energía hacia abajo).'
+        text: 'Por su rango He-Mar con vector fuertemente descendente en el canal Yang Ming, ancla el qi rebelde y drena el Fuego que asciende al Jiao Superior: manía, agitación y comportamiento psicótico (Fuego de Estómago o Flema-Fuego), insomnio por Calor gástrico e hipertensión por ascenso de Yang o Fuego.'
       },
       {
-        title: 'Activa el canal · alivia dolor (síndrome Bi)',
-        text: 'Como He-Mar, fuerte acción sobre todo el canal del Estómago que recorre pierna, rodilla, abdomen, pecho y cara. Mueve potentemente qi y sangre disipando la obstrucción (síndrome Bi) por Viento, Frío, Humedad o trauma — punto local y distal clave para el dolor en pierna y rodilla, y eficaz como distal para dolor en cara o pecho a lo largo del canal. Indicado en dolor, hinchazón y rigidez de la rodilla (uno de los puntos más importantes para cualquier trastorno de la rodilla); atrofia muscular, debilidad o parálisis de la pierna y pie caído (al tonificar el qi y la sangre del Yang Ming, que gobierna los músculos, nutre y fortalece las extremidades inferiores); dolor en pecho/senos y parálisis facial como punto distal en el extremo opuesto del canal.'
+        title: 'Activa el canal · síndrome Bi, Wei y distales',
+        text: 'Moviliza qi y sangre en todo el trayecto pierna–rodilla–abdomen–pecho–cara: dolor, hinchazón y rigidez de rodilla (punto cardinal), atrofia muscular, debilidad/parálisis de la pierna y pie caído (nutre músculos vía Yang Ming), además de dolor de pecho/mamas y parálisis facial como distal.'
       },
       {
         title: 'Resuelve Humedad y Flema',
-        text: 'El Bazo fuerte transforma líquidos. Como punto clave para tonificar el Bazo y mover el qi del Yang Ming, E-36 trata la acumulación de Humedad y Flema en todo el cuerpo. Indicado en edema, obesidad y acumulación de Flema (incluso obstinada con Flema-Calor), expectoración crónica, cuerpo pesado y mente nublada.'
+        text: 'Un Bazo fuerte transforma líquidos sin dejar residuos: al sostener la Tierra y movilizar el Yang Ming, E-36 trata edema, obesidad, Flema (incluso Flema-Calor obstinada), expectoración crónica (combinado con E-40), cuerpo pesado y mente nublada.'
+      },
+      {
+        title: 'Diferencial en el canal · E-36 vs. Ren-12, E-40 y E-34',
+        text: 'Frente a E-34 (emergencia aguda, espasmo y gastritis en crisis), E-36 es el regulador profundo y tónico estructural. Frente a E-40 (especialista específico en disolver Flema física y mental), E-36 fortalece la raíz productora del Bazo/Estómago. Frente a Ren-12 (Mu anterior y Hui de todos los Fu), E-36 tiene además mayor impacto sistémico sobre Qi/Sangre, Zheng Qi, inmunidad y extremidades.'
       }
     ]
   },
@@ -1612,15 +1632,19 @@ window.POINT_DETAILS = {
     functions: [
       {
         title: 'Xi-Hendidura del Estómago · interruptor de emergencia',
-        text: 'Los Xi son lugares donde qi y sangre del canal fluyen profundamente y tienden a «acumularse» o estancarse, como agua en una grieta profunda. Acción potente, rápida y penetrante para tratar condiciones agudas, severas y dolorosas que afectan al canal y órgano Fu correspondiente — actúan como un «interruptor de emergencia» para liberar el estancamiento súbito y aliviar el dolor intenso de forma inmediata.'
+        text: 'Los Xi son grietas donde el qi y la sangre del canal se acumulan profundamente: funcionan como un «interruptor de emergencia» para romper estancamientos súbitos y calmar dolores agudos, severos y espasmódicos en el órgano Fu y en todo el recorrido del meridiano.'
       },
       {
-        title: 'Armoniza el Estómago · alivia el dolor epigástrico agudo (función más célebre)',
-        text: 'El dolor agudo de estómago (gastralgia) se entiende como bloqueo súbito del qi en el Jiao Medio, a menudo causado por Frío o estancamiento de alimentos. Como Xi-Hendidura, E-34 tiene la capacidad de movilizar vigorosamente el qi y la sangre acumulados en el canal del Estómago para romper este bloqueo agudo: envía una señal potente a través del canal Yang Ming que relaja los espasmos del órgano, restablece el flujo normal del qi, calma el contraflujo y alivia el dolor agudo de forma inmediata. Punto distal de elección para cualquier emergencia gástrica dolorosa. Indicado en dolor epigástrico agudo y espasmos estomacales (potente analgésico y antiespasmódico, se combina frecuentemente con E-36 para estos casos), regurgitación ácida y náuseas (alivia el qi rebelde del Estómago forzando el descenso del qi). Diagnóstico (Dr. Wang Yu-Yi): la palpación de nódulos en E-34 puede tener valor diagnóstico — nódulos suaves indican Frío en el Estómago o úlceras tipo Frío, nódulos duros sugieren que el Frío crónico ha causado cambios físicos (estasis) en el órgano.'
+        title: 'Armoniza el Estómago · gastralgia aguda y diagnóstico por palpación (acción principal)',
+        text: 'El dolor agudo de estómago nace de un bloqueo repentino del qi en el Jiao Medio (Frío, estrés o retención alimentaria). E-34 relaja el espasmo gástrico y fuerza el descenso del qi con alivio rápido: dolor epigástrico agudo, espasmos, crisis ulcerosa (combinado con E-36 o Ren-12), regurgitación ácida y náuseas. Diagnóstico clínico (Dr. Wang Yu-Yi): palpar nódulos suaves en E-34 sugiere Frío en el Estómago o úlceras tipo Frío; nódulos duros indican Frío crónico con cambios estructurales o estasis.'
       },
       {
-        title: 'Activa el canal · síndrome Bi · trastornos mamarios',
-        text: 'El canal del Estómago tiene un recorrido extenso: desciende por la pierna (atraviesa la rodilla) y asciende por el pecho (atraviesa la mama). Como Xi-Hendidura, E-34 es extremadamente eficaz para eliminar obstrucciones agudas de qi y sangre a lo largo de todo el canal, no solo en el órgano Fu. Rodilla: como punto local, desobstruye el estancamiento en la articulación aliviando el dolor agudo, hinchazón y rigidez por trauma o síndrome Bi. Mamas: el dolor e hinchazón agudos de la mama (mastitis aguda) se consideran estancamiento agudo de qi y Fuego en el canal del Estómago (que atraviesa el pezón); a pesar de estar en la pierna, E-34 actúa como potente punto distal para drenar el Calor y el estancamiento del canal en el pecho. Indicado en dolor, hinchazón y dificultad para mover la rodilla (punto local clave para el dolor agudo de rodilla); mastitis aguda y dolor de mamas (punto distal esencial para estas condiciones agudas del Yang Ming); atrofia o debilidad de la pierna.'
+        title: 'Activa el canal · rodilla aguda y mastitis (trayecto E-17)',
+        text: 'El canal del Estómago cruza la rodilla y asciende por el pecho atravesando exactamente el pezón (E-17). Como Xi-Hendidura, drena obstrucciones agudas de qi, sangre y Fuego en ambos extremos: dolor, hinchazón y rigidez aguda de rodilla (local), atrofia o debilidad de la pierna, y mastitis aguda o dolor mamario agudo (distal cardinal, combinado a menudo con VB-21).'
+      },
+      {
+        title: 'Diferencial en el canal · E-34 vs. E-36 y Ren-12',
+        text: 'E-34 es el punto de crisis aguda y espasmo (gastralgia súbita, crisis ulcerosa, mastitis aguda, dolor agudo de rodilla). Frente a E-36 (regulación profunda y tonificación crónica del Jiao Medio) y Ren-12 (armonización central y de todos los Fu), E-34 desbloquea primero el dolor agudo tipo exceso.'
       }
     ]
   },
@@ -1639,7 +1663,7 @@ window.POINT_DETAILS = {
     indications: [
       'Deficiencia de qi de Estómago (inapetencia, fatiga)',
       'Distensión postprandial',
-      'Anémia, complexión pálida',
+      'Anemia, complexión pálida',
       'Parálisis facial',
       'Dolor del dorso del pie',
       'Depresión por deficiencia'
@@ -1670,28 +1694,32 @@ window.POINT_DETAILS = {
       'En el punto más alto del dorso del pie, en la depresión entre los tendones del extensor largo de los dedos y el extensor largo del dedo gordo, donde se palpa la pulsación de la arteria dorsal del pie.',
     functions: [
       {
-        title: 'Yuán-Fuente · conexión con el Qi Postnatal',
-        text: 'Los Yuán-Fuente son donde el Qi Original (Yuan Qi) del cuerpo emerge y se reúne. Tienen conexión directa con el Sanjiao que distribuye el Yuan Qi a los doce canales principales. Como Yuán-Fuente del Estómago (la «Raíz del Qi Postnatal» y el «Mar del Agua y los Alimentos»), E-42 tiene la función teórica de tonificar y regular el sistema del Jiao Medio (Estómago y Bazo) tratando fundamentalmente la deficiencia del Qi Postnatal. Es también un punto importante de diagnóstico por palpación del pulso para evaluar el qi del Estómago.'
+        title: 'Yuán-Fuente · conexión con el Qi Postnatal y pulso clásico',
+        text: 'En los Yuán-Fuente emerge el Yuan Qi distribuido por el San Jiao. Como Yuán-Fuente del Estómago («Raíz del Qi Postnatal» y «Mar del Agua y los Alimentos»), E-42 tonifica y regula profundamente el Jiao Medio. Deadman destaca además que la pulsación de la arteria dorsal del pie en Chōngyáng es uno de los pulsos diagnósticos clásicos para evaluar la fuerza vital del qi de Estómago.'
       },
       {
         title: 'Tonifica el Jiao Medio · fortalece qi de Estómago y Bazo (acción principal)',
-        text: 'Función principal derivada de su clasificación como Yuán-Fuente del canal de la Tierra. El Estómago y el Bazo son la raíz de toda la energía y sangre adquiridas (Qi Postnatal). Cuando este sistema está débil, la transformación de alimentos y la producción de qi fallan. E-42 atrae el Qi Original del Sanjiao para revitalizar el sistema de órganos del Estómago y el Bazo — «arranque» para el Jiao Medio que fortalece su qi fundamental para volver a recibir, madurar y transformar los alimentos tratando la raíz de la deficiencia sistémica. Indicado en falta de apetito y distensión abdominal postprandial por deficiencia (signos de qi de Estómago débil — tonifica la raíz del Jiao Medio); fatiga, lasitud y debilidad general (consecuencias directas de pobre producción de Qi Postnatal — fortalece la fuente de esta energía); anemia y complexión pálida (al fortalecer Bazo/Estómago se apoya la generación de sangre).'
+        text: 'Atrae el Qi Original del San Jiao para revitalizar la recepción, maduración y transformación digestiva: indicado en falta de apetito, distensión abdominal postprandial por deficiencia, fatiga, lasitud, debilidad general, anemia y complexión pálida (se combina clásicamente con B-3 como pareja Yuán+Yuán del Jiao Medio).'
       },
       {
         title: 'Aclara el Calor del Yang Ming · cara y cabeza',
-        text: 'Aunque E-42 tiene fuerte capacidad tonificante, sigue siendo un punto distal en el potente canal Yang Ming, propenso a acumular Calor y Fuego. Este Calor asciende por el canal hasta la cara y la cabeza. Como punto distal, E-42 «tira» de este Calor hacia abajo drenándolo desde el extremo opuesto. A diferencia de E-44 y E-45 (que aclaran Calor por exceso), E-42 es más adecuado cuando el Calor asciende sobre un fondo de deficiencia del Jiao Medio. Indicado en dolor de muelas (mandíbula superior), hinchazón facial y dolor de encías (drena el Calor del Yang Ming que causa la inflamación); cefalea frontal por ascenso de Calor o Yang por el canal del Estómago.'
+        text: 'A diferencia de E-44 y E-45 (más específicos para Calor por exceso), E-42 es ideal cuando el Calor asciende sobre un fondo de deficiencia del Jiao Medio: dolor de muelas (mandíbula superior), dolor de encías, hinchazón/parálisis facial y cefalea frontal.'
       },
       {
-        title: 'Calma el Shen · trastornos mentales',
-        text: 'El Fuego del Estómago (Yang Ming) puede ser tan intenso que asciende y «perturba» el Corazón agitando el Shen — común en síndromes de Flema-Fuego donde el Estómago es la fuente. Al aclarar este Calor del Yang Ming (la fuente de la perturbación), E-42 calma indirectamente el Corazón y estabiliza el Shen reduciendo la agitación mental causada por el Calor digestivo ascendente. Indicado en manía, agitación, delirio y habla incoherente (especialmente con signos de Fuego de Estómago: sed, halitosis, pulso fuerte); depresión tipo deficiencia (como Yuán-Fuente puede tonificar el qi del Jiao Medio ayudando a «elevar» el ánimo en pacientes apáticos y fatigados).'
+        title: 'Calma el Shen · exceso y deficiencia anímica',
+        text: 'Por un lado, al aclarar el Calor del Yang Ming que perturba al Corazón ayuda en manía, agitación, delirio y habla incoherente (sed, halitosis, pulso fuerte). Por otro, como Yuán-Fuente tonificante puede «elevar» el ánimo en depresión tipo deficiencia con apatía y fatiga.'
       },
       {
-        title: 'Activa el canal · síndrome Bi y Wei',
-        text: 'Punto local y distal clave para los trastornos del pie. Vigoriza el flujo de qi y sangre en el canal Yang Ming del pie, crucial para nutrir los músculos de la parte anterior de la pierna y el dorso del pie. Disipa el estancamiento (síndrome Bi) por Viento, Frío o Humedad, y nutre los músculos (síndrome Wei) al fortalecer el qi del canal. Indicado en dolor, hinchazón y rigidez del dorso del pie (punto local fundamental para artritis, gota o dolor por esguince en el mediopié); atrofia muscular, debilidad de la pierna y pie caído (al tonificar el Yang Ming rico en qi y sangre, ayuda a nutrir los músculos de pierna y pie).'
+        title: 'Activa el canal · síndrome Bi y Wei del pie',
+        text: 'Moviliza qi y sangre en el dorso del pie y la cara anterior de la pierna: dolor, hinchazón y rigidez del mediopié (artritis, gota, esguince), y atrofia muscular, debilidad de pierna o pie caído (síndrome Wei). ⚠ Precaución: evitar punzar la arteria dorsal del pie (insertar lateralmente).'
       },
       {
-        title: 'Diagnóstico del qi de Estómago',
-        text: 'La pulsación palpable en E-42 refleja el estado del qi de Estómago: pulso fuerte indica buen pronóstico; pulso débil o ausente indica deficiencia grave del qi adquirido.'
+        title: 'Diagnóstico del qi de Estómago (pulso pedio)',
+        text: 'La pulsación palpable en E-42 tiene valor pronóstico clásico: pulso fuerte indica buen pronóstico y reservas digestivas sólidas; pulso débil o ausente indica deficiencia grave o colapso del qi adquirido.'
+      },
+      {
+        title: 'Diferencial en el canal · E-42 vs. E-36 y E-41',
+        text: 'Frente a E-36 (punto maestro sistémico para tonificar Qi/Sangre e inmunidad y regular abdomen), E-42 es más distal y aporta el valor diagnóstico del pulso pedio y la pareja Yuán–Yuán con B-3. Frente a E-41 (Punto Madre de Fuego en el tobillo), E-42 se enfoca más en el dorso del pie y la nutrición directa del Yuan Qi.'
       }
     ]
   },
@@ -2181,24 +2209,28 @@ window.POINT_DETAILS = {
       'En la cara anterolateral de la pierna, a 8 cun distal a E-35 (o a medio camino entre E-35 y la punta del maléolo lateral), a dos dedos lateral a la cresta tibial.',
     functions: [
       {
-        title: 'Luo · puente Estómago ↔ Bazo · armoniza el Jiao Medio',
-        text: 'Como Luo, conecta el canal del Estómago (Yang Ming) con el canal del Bazo (Tai Yin). Dado que el Bazo es la «fuente de generación de la Flema» (al fallar en transformar la Humedad) y el Estómago es su pareja Yang, E-40 tiene capacidad inigualable para armonizar el Jiao Medio y transformar la Flema en su origen. Es universalmente reconocido como el punto distal más importante y efectivo del cuerpo para eliminar la Flema, tanto física como intangible.'
+        title: 'Luo · trayecto anatómico Estómago ↔ Bazo, garganta y cabeza',
+        text: 'Deadman describe la doble ruta del vaso Luo que nace en E-40: internamente se conecta con el canal acoplado del Bazo (Tai Yin), y superficialmente asciende por el canal hacia el cuello/garganta y la cabeza (nuca y vértex). Este único recorrido anatómico explica por qué un punto de la pierna resuelve a la vez flema pulmonar, «qi de hueso de ciruela» en la garganta, vértigo y manía.'
       },
       {
         title: 'Transforma la Flema (Tan) en todo el cuerpo (acción principal · más famosa)',
-        text: 'La Flema (Tan) es una sustancia patológica densa que se forma cuando los fluidos corporales no se transforman ni transportan adecuadamente, principalmente por deficiencia del Bazo. Puede acumularse en cualquier parte del cuerpo, obstruyendo canales y órganos. Como Luo que conecta el Estómago (Yang Ming) con el Bazo (Tai Yin), E-40 reactiva la función de transformación y transporte del Jiao Medio: «seca» la Humedad y «disuelve» la Flema en su raíz (el Bazo) y la elimina a través del canal Yang Ming. Trata tanto Flema sustancial (mucosidad física en los Pulmones, que la «almacenan» generada por el Bazo; Flema en el Estómago) como Flema insustancial (intangible, que «nubla los orificios del Corazón» causando trastornos mentales). Indicado en tos con expectoración abundante (especialmente flema espesa y fácil de expectorar — trata la raíz en el Bazo secando la fuente de la flema que asciende a los Pulmones); asma y opresión en el pecho (cuando la Flema obstruye las vías respiratorias y el Jiao Superior); mareos, vértigo y sensación de cabeza pesada por Viento-Flema o Flema-Humedad que obstruyen la cabeza e impiden que el Yang claro ascienda; nódulos, bocio y lipomas (acumulaciones físicas de Flema en el cuerpo).'
+        text: 'Bajo la máxima «el Bazo es la fuente de la Flema y el Pulmón la almacena», E-40 reactiva la transformación del Jiao Medio para secar la Humedad y disolver la Flema en su raíz. Trata tanto Flema sustancial como insustancial: tos con expectoración abundante (espesa y fácil de expectorar), asma y opresión torácica, mareos/vértigo y cabeza pesada por Viento-Flema o Flema-Humedad, y acumulaciones físicas (nódulos, bocio, lipomas y obesidad por humedad-flema).'
       },
       {
         title: 'Calma el Shen · trastornos mentales por Flema',
-        text: 'Extensión directa de la función anterior. La Flema insustancial, a menudo combinada con Calor (Flema-Calor), es un patógeno clave que puede «acosar» al Corazón (donde reside el Shen). La Flema «nubla los orificios del Corazón» bloqueando la claridad mental y la conciencia: confusión, agitación, comportamiento errático o manía. E-40 es el punto distal principal para eliminar la Flema que obstruye la mente. Indicado en manía, comportamiento psicótico, risa inapropiada y epilepsia (punto fundamental cuando la Flema es el factor principal); depresión tipo Flema (apatía, embotamiento mental, incapacidad para pensar con claridad); insomnio especialmente por Flema-Calor que agita el Corazón.'
+        text: 'La Flema insustancial (a menudo como Flema-Calor) «nubla los orificios del Corazón» bloqueando la claridad del Shen. E-40 es el punto distal principal para despejarla: manía, comportamiento psicótico, risa inapropiada, epilepsia, depresión tipo Flema (apatía y embotamiento mental) e insomnio por Flema-Calor (combinado con C-7).'
       },
       {
-        title: 'Armoniza el Estómago · alivia el estancamiento',
-        text: 'Como Luo del canal del Estómago, fuerte capacidad para regular el qi en su propio canal y en su órgano. El Estómago debe descender el qi; cuando el estancamiento (por alimentos, Humedad o Flema) bloquea el Jiao Medio, esta función se altera. E-40 restablece el flujo descendente al disolver el estancamiento y la Flema. Su conexión Luo con el Bazo (Taiyin) le permite armonizar toda la esfera del Jiao Medio. Indicado en distensión abdominal, plenitud y náuseas (al mover el estancamiento de Flema y alimentos); constipación por estancamiento de Flema o qi en el canal Yang Ming (Intestinos); dolor de garganta por Flema (qi de hueso de ciruela — sensación de obstrucción en la garganta).'
+        title: 'Armoniza el Estómago · garganta y estancamiento',
+        text: 'Restablece el descenso del Estómago y la fluidez del Jiao Medio: distensión abdominal, plenitud, náuseas, constipación por estancamiento de Flema o qi en el Yang Ming, y dolor o sensación de obstrucción en garganta por Flema («qi de hueso de ciruela»). '
       },
       {
-        title: 'Activa el canal · trata síndrome Bi y Wei',
-        text: 'El canal del Estómago desciende por la pierna. La Humedad y la Flema son factores patógenos pesados y obstructivos que bloquean el flujo de qi y sangre en los canales causando síndrome Bi (dolor, pesadez, hinchazón) o síndrome Wei (atrofia, debilidad, parálisis). Como punto más potente para eliminar Humedad y Flema de los canales, E-40 «seca» el canal, reduce la hinchazón y elimina la obstrucción permitiendo que el qi y la sangre nutritiva vuelvan a fluir hacia músculos y articulaciones. Indicado en dolor, hinchazón y pesadez en rodilla y pierna (especialmente cuando el dolor es sordo, pesado y empeora con la humedad — síndrome Bi por Humedad); atrofia muscular y debilidad de las piernas (síndrome Wei) cuando la debilidad se debe a Humedad que impide al qi del Bazo/Estómago nutrir los músculos.'
+        title: 'Activa el canal · síndrome Bi y Wei por Humedad',
+        text: 'Al drenar la Humedad y la Flema pesadas y obstructivas del canal Yang Ming, permite que qi y sangre nutritiva regresen a músculos y articulaciones: dolor, hinchazón y pesadez en rodilla y pierna (Bi por Humedad) y atrofia/debilidad muscular de las piernas (Wei).'
+      },
+      {
+        title: 'Diferencial en el canal · E-40 vs. E-36 y B-9',
+        text: 'E-40 es el especialista absoluto en Flema (sustancial en pulmón/nódulos e insustancial en cabeza/Shen). Frente a E-36 (que tonifica la Tierra y el Zheng Qi general), E-40 drena con mayor fuerza la turbidez ya formada. Frente a B-9 (líder en drenar Humedad acuosa/edema sobre todo del Jiao Inferior), E-40 transforma la Flema más densa y alta (pecho, garganta y mente).'
       }
     ]
   },
@@ -6007,20 +6039,24 @@ window.POINT_DETAILS = {
       'En la línea media anterior, 4 cun por encima del ombligo, en el punto medio entre el ángulo esternocostal y el ombligo.',
     functions: [
       {
-        title: 'Mu del Estómago · armoniza el Jiao Medio',
-        text: 'Como punto de Alarma del Estómago, es el punto principal para regular y armonizar el Estómago y el Jiao Medio. Indicado en prácticamente todos los trastornos gástricos: dolor y distensión epigástrica, náuseas, vómitos, reflujo, hipo, eructos, falta de apetito e indigestión.'
+        title: 'Mu del Estómago · cruce de canales y armonización del Jiao Medio',
+        text: 'Además de ser el Mu-Frontal del Estómago, Deadman resalta que Ren-12 es punto de cruce con los canales de Intestino Delgado, San Jiao y Estómago. Su versatilidad clínica permite tanto dispersar plenitud o retención alimentaria (aguja) como calentar Frío o vacío digestivo (moxa): indicado en dolor y distensión epigástrica, plenitud, náuseas, vómitos, reflujo ácido, hipo, eructos, falta de apetito e indigestión.'
       },
       {
         title: 'Hui-Reunión de los Fu · trata todas las vísceras',
-        text: 'Es el punto de reunión (Hui) de las seis vísceras (Fu). Por ello su acción se extiende más allá del Estómago a todo el sistema digestivo y de transporte: Intestinos, Vesícula Biliar, Vejiga. Punto de elección para fortalecer la función de los Fu en su conjunto.'
+        text: 'Es el punto de reunión (Hui) de las seis vísceras (Fu). Por ello su influencia se extiende más allá del Estómago a todo el sistema digestivo, biliar y urinario (Intestinos, Vesícula Biliar y Vejiga), fortaleciendo la función de transporte y descenso de los Fu en conjunto.'
       },
       {
         title: 'Tonifica el Bazo · transforma Humedad y Flema',
-        text: 'Fortalece el qi del Bazo y del Estómago, fuente del qi y la sangre postnatales. Al reforzar la transformación y el transporte, resuelve la acumulación de Humedad y Flema: pesadez, distensión, esputo, mucosidad y heces blandas.'
+        text: 'Fortalece el qi del Bazo y del Estómago, fuente del qi y la sangre postnatales. Al reactivar la transformación y el transporte, resuelve Humedad y Flema: pesadez, distensión, esputo, mucosidad, heces blandas y diarrea o estreñimiento por debilidad digestiva.'
       },
       {
         title: 'Calma el Shen por la vía del Estómago',
-        text: '«Cuando el Estómago está en desarmonía, el sueño se altera». Al armonizar el Jiao Medio, Ren-12 calma indirectamente la mente: útil en ansiedad e insomnio asociados a trastornos digestivos.'
+        text: 'Según el clásico «cuando el Estómago está en desarmonía, el sueño se altera». Al armonizar el Jiao Medio y descender el qi rebelde, Ren-12 calma indirectamente la mente en ansiedad e insomnio asociados a trastornos digestivos.'
+      },
+      {
+        title: 'Diferencial clínico · Ren-12 vs. V-21 y E-36',
+        text: 'Frente a V-21 (Shu dorsal en T12, preferente en vacío crónico, frío dorsal o lumbodorsalgia), Ren-12 es más versátil y directo en el epigastrio tanto para plenitud/retención como para deficiencia y para regular todas las vísceras Fu. Frente a E-36 (gran tónico sistémico de Qi/Sangre e inmunidad), Ren-12 actúa localmente en el centro del Jiao Medio.'
       }
     ]
   },
@@ -6913,16 +6949,20 @@ window.POINT_DETAILS = {
       'A 1,5 cun lateral al borde inferior de la apófisis espinosa de la 12.ª vértebra dorsal (T12).',
     functions: [
       {
-        title: 'Shu del Estómago · armoniza y desciende',
-        text: 'Regula el Estómago desde el dorso y hace descender su qi: dolor y distensión epigástrica, náuseas, vómitos, regurgitación y eructos.'
+        title: 'Shu Dorsal del Estómago · acceso directo por T12',
+        text: 'Situado a 1,5 cun lateral al borde inferior de T12, V-21 lleva el qi directamente al Estómago desde la espalda: resulta especialmente eficaz en cuadros crónicos o fríos de deficiencia (excelente con moxa) y restaura el descenso del qi en dolor y distensión epigástrica, náuseas, vómitos, regurgitación y eructos, además de aliviar dolor dorsal a la altura epigástrica.'
       },
       {
-        title: 'Tonifica el Jiao Medio',
-        text: 'Junto con V-20 (Bazo), fortalece la digestión en estados de deficiencia: falta de apetito, indigestión, cansancio y heces irregulares.'
+        title: 'Tonifica el Jiao Medio (junto con V-20)',
+        text: 'Deadman subraya su sinergia fundamental con V-20 (Shu del Bazo): juntos constituyen la base dorsal para fortalecer la digestión en estados de deficiencia crónica con falta de apetito, indigestión, cansancio y heces irregulares.'
       },
       {
         title: 'Resuelve Humedad · regula los intestinos',
-        text: 'Transforma la Humedad del Jiao Medio y normaliza el tránsito: borborigmos, distensión y diarrea.'
+        text: 'Al fortalecer la función gástrica y su pareja de Tierra, ayuda a transformar la Humedad del Jiao Medio y normalizar el tránsito intestinal: borborigmos, distensión y diarrea.'
+      },
+      {
+        title: 'Diferencial clínico · V-21 vs. Ren-12 y V-20',
+        text: 'Frente a Ren-12 (Mu anterior, más potente en plenitud aguda, retención alimentaria y armonización de los seis Fu), V-21 brilla en debilidad crónica y frío del Estómago; combinados (V-21 + Ren-12) forman la pareja clásica Shu-Mu del Estómago. Frente a V-20 (T11, enfocado en transformación de Humedad y contención de Sangre/Qi del Bazo), V-21 (T12) se centra en recepción y descenso gástrico.'
       }
     ]
   },
