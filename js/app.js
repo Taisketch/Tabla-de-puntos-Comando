@@ -436,75 +436,77 @@ function resolvePointCode(code){
 function buildExtraVesselSVG(v, uid){
   const isRen = v.code === 'Ren';
   const strokeMain = v.accent;
-  const softFill = isRen ? 'rgba(53,84,140,0.08)' : 'rgba(168,106,24,0.08)';
-  const pathGlow = isRen ? 'rgba(92,138,224,0.38)' : 'rgba(224,162,48,0.42)';
-  const silhouette = isRen
-    ? `<g fill="${softFill}" stroke="#b89c6a" stroke-width="1.2" stroke-linejoin="round">
-         <ellipse cx="150" cy="36" rx="22" ry="26"/>
-         <path d="M138 60 L138 74 C112 78, 86 92, 74 114 L94 128 L104 112 L106 184 C104 206, 98 228, 96 248 L128 264 L172 264 L204 248 C202 228, 196 206, 194 184 L196 112 L206 128 L226 114 C214 92, 188 78, 162 74 L162 60"/>
-       </g>
-       <g stroke="#c6b186" stroke-width="0.8" stroke-dasharray="3 4" fill="none">
-         <path d="M108 118 Q150 132 192 118"/>
-         <path d="M108 164 Q150 172 192 164"/>
-         <path d="M102 220 Q150 228 198 220"/>
-       </g>
-       <path d="M150 258 L150 50" stroke="${pathGlow}" stroke-width="6" stroke-linecap="round"/>
-       <path d="M150 258 L150 50" stroke="${strokeMain}" stroke-width="2.2" stroke-linecap="round"/>
-       <text x="64" y="130" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">PECHO</text>
-       <text x="64" y="168" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">ABDOMEN</text>
-       <text x="64" y="226" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">PELVIS</text>
-       <text x="236" y="70" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">CUELLO</text>
-       <text x="236" y="256" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">PERINÉ</text>`
-    : `<g fill="${softFill}" stroke="#b89c6a" stroke-width="1.2" stroke-linejoin="round">
-         <ellipse cx="150" cy="36" rx="22" ry="25"/>
-         <path d="M138 60 L138 78 C110 82, 84 96, 74 118 L94 130 L106 114 L108 188 C104 208, 96 226, 98 250 L134 264 L166 264 L202 250 C204 226, 196 208, 192 188 L194 114 L206 130 L226 118 C216 96, 190 82, 162 78 L162 60"/>
-         <path d="M114 106 L132 146 L112 158 Z" fill="none" stroke="#c6b186" stroke-width="0.9"/>
-         <path d="M186 106 L168 146 L188 158 Z" fill="none" stroke="#c6b186" stroke-width="0.9"/>
-       </g>
-       <g stroke="#c6b186" stroke-width="0.8" stroke-dasharray="2 3" fill="none">
-         <line x1="126" y1="100" x2="174" y2="100"/>
-         <line x1="124" y1="150" x2="176" y2="150"/>
-         <line x1="122" y1="204" x2="178" y2="204"/>
-       </g>
-       <path d="M150 258 L150 18" stroke="${pathGlow}" stroke-width="6" stroke-linecap="round"/>
-       <path d="M150 258 L150 18" stroke="${strokeMain}" stroke-width="2.2" stroke-linecap="round"/>
-       <text x="64" y="24" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">VÉRTEX</text>
-       <text x="64" y="103" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">C7</text>
-       <text x="64" y="153" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">T7</text>
-       <text x="64" y="207" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">L2</text>
-       <text x="236" y="72" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">NUCA</text>
-       <text x="236" y="256" text-anchor="start" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#7a6a52">CÓCCIX</text>`;
+  const pathGlow = isRen ? 'rgba(92,138,224,0.36)' : 'rgba(218,158,48,0.40)';
+  const imgHref = isRen ? 'assets/img/vessels/ren-mai-body.jpg' : 'assets/img/vessels/du-mai-body.jpg';
+  const nodes = v.keyNodes || [];
+  const pathD = nodes.length > 1
+    ? 'M ' + nodes.slice().sort((a, b) => a.y - b.y).map(n => `${n.x} ${n.y}`).join(' L ')
+    : '';
+  const haloStyle = 'paint-order:stroke;stroke:rgba(247,238,215,0.92);stroke-width:3.2px;stroke-linejoin:round;';
+  const guideLabels = isRen
+    ? `<g font-family="JetBrains Mono, monospace" font-size="8" fill="#7a6242" letter-spacing="0.06em" opacity="0.88">
+         <text x="14" y="74" text-anchor="start">ROSTRO</text>
+         <text x="286" y="101" text-anchor="end">CUELLO</text>
+         <text x="14" y="138" text-anchor="start">PECHO</text>
+         <text x="286" y="176" text-anchor="end">ABDOMEN</text>
+         <text x="14" y="207" text-anchor="start">OMBLIGO</text>
+         <text x="286" y="237" text-anchor="end">PELVIS</text>
+         <text x="14" y="269" text-anchor="start">PERINÉ</text>
+       </g>`
+    : `<g font-family="JetBrains Mono, monospace" font-size="8" fill="#7a6242" letter-spacing="0.06em" opacity="0.88">
+         <text x="14" y="24" text-anchor="start">VÉRTEX</text>
+         <text x="14" y="72" text-anchor="start">NUCA</text>
+         <text x="286" y="98" text-anchor="end">C7</text>
+         <text x="14" y="148" text-anchor="start">T7</text>
+         <text x="286" y="208" text-anchor="end">L2</text>
+         <text x="14" y="263" text-anchor="start">CÓCCIX</text>
+       </g>`;
 
-  const nodesHTML = (v.keyNodes || []).map((n, idx) => {
+  const guideLines = nodes.map(n =>
+    `<line x1="62" y1="${n.y}" x2="238" y2="${n.y}" stroke="rgba(166,128,70,0.22)" stroke-width="0.7" stroke-dasharray="2.5 4"/>`
+  ).join('');
+
+  const nodesHTML = nodes.map((n, idx) => {
     const resolved = resolvePointCode(n.code);
-    const side = isRen ? (idx % 2 === 0 ? 1 : -1) : (n.code === 'Du-26' ? 1 : (idx % 2 === 0 ? 1 : -1));
-    const tx = n.x + side * 19;
+    const side = typeof n.side === 'number' ? n.side : (idx % 2 === 0 ? 1 : -1);
+    const tx = n.x + side * 14;
     const anchor = side > 0 ? 'start' : 'end';
-    const ty = n.code === 'Du-20' ? n.y + 4 : n.y + 3.5;
+    const ty = n.y + 3.2;
     return `
       <g class="${resolved ? 'clickable' : ''}" ${resolved ? `data-point="${resolved}"` : ''} data-ev-mode="complete">
-        <circle cx="${n.x}" cy="${n.y}" r="11" fill="${strokeMain}" opacity="0.16"/>
-        <circle class="ring" cx="${n.x}" cy="${n.y}" r="6.8" fill="url(#ev-node-${uid})" stroke="${darkenColor(strokeMain, 0.35)}" stroke-width="0.9"/>
-        <ellipse cx="${n.x - 1.8}" cy="${n.y - 2.1}" rx="2.3" ry="1.3" fill="rgba(255,255,255,0.55)"/>
-        <text x="${tx}" y="${ty}" text-anchor="${anchor}" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" fill="${strokeMain}">${n.code}</text>
+        <circle cx="${n.x}" cy="${n.y}" r="10.5" fill="${strokeMain}" opacity="0.16"/>
+        <circle class="ring" cx="${n.x}" cy="${n.y}" r="6.2" fill="url(#ev-node-${uid})" stroke="${darkenColor(strokeMain, 0.35)}" stroke-width="0.9"/>
+        <ellipse cx="${n.x - 1.6}" cy="${n.y - 1.9}" rx="2.1" ry="1.2" fill="rgba(255,255,255,0.58)"/>
+        <text x="${tx}" y="${ty}" text-anchor="${anchor}" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="700" fill="${strokeMain}" style="${haloStyle}">${n.code}</text>
       </g>`;
   }).join('');
 
   return `
-    <svg viewBox="0 0 300 280" aria-label="Recorrido de ${v.name}">
+    <svg viewBox="0 0 300 300" aria-label="Recorrido anatómico de ${v.name}">
       <defs>
         <radialGradient id="ev-bg-${uid}" cx="50%" cy="48%" r="54%">
-          <stop offset="0%" stop-color="rgba(255,255,255,0.72)"/>
-          <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+          <stop offset="0%" stop-color="${isRen ? 'rgba(130,162,214,0.16)' : 'rgba(214,174,98,0.18)'}"/>
+          <stop offset="100%" stop-color="rgba(247,238,215,0)"/>
         </radialGradient>
         <radialGradient id="ev-node-${uid}" cx="35%" cy="30%" r="75%">
           <stop offset="0%" stop-color="${lightenColor(strokeMain, 0.58)}"/>
           <stop offset="55%" stop-color="${strokeMain}"/>
           <stop offset="100%" stop-color="${darkenColor(strokeMain, 0.36)}"/>
         </radialGradient>
+        <radialGradient id="ev-fade-g-${uid}" cx="50%" cy="47%" r="52%">
+          <stop offset="68%" stop-color="#fff"/>
+          <stop offset="100%" stop-color="#000"/>
+        </radialGradient>
+        <mask id="ev-fade-${uid}">
+          <rect x="0" y="0" width="300" height="300" fill="url(#ev-fade-g-${uid})"/>
+        </mask>
       </defs>
-      <rect x="0" y="0" width="300" height="280" rx="10" fill="url(#ev-bg-${uid})"/>
-      ${silhouette}
+      <rect x="0" y="0" width="300" height="300" rx="10" fill="url(#ev-bg-${uid})"/>
+      <image class="ev-anatomy-img" href="${imgHref}" x="0" y="0" width="300" height="300" preserveAspectRatio="xMidYMid meet" mask="url(#ev-fade-${uid})"/>
+      ${guideLines}
+      ${pathD ? `<path d="${pathD}" fill="none" stroke="${pathGlow}" stroke-width="5.2" stroke-linecap="round"/>` : ''}
+      ${pathD ? `<path d="${pathD}" fill="none" stroke="${strokeMain}" stroke-width="1.9" stroke-linecap="round"/>` : ''}
+      ${guideLabels}
       ${nodesHTML}
     </svg>`;
 }

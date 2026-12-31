@@ -1895,14 +1895,15 @@
   .ev-key-chip:disabled:hover { transform: none; border-color: rgba(184, 156, 106, .62); background: rgba(252, 244, 224, .82); }
   .ev-diagram {
     width: 100%;
-    max-width: 310px;
+    max-width: 320px;
     margin: 0 auto;
     border: 1px solid rgba(166, 128, 70, .42);
     border-radius: 8px;
-    background: linear-gradient(180deg, rgba(251, 241, 216, .54), rgba(234, 215, 176, .46));
+    background: linear-gradient(180deg, rgba(251, 241, 216, .48), rgba(236, 219, 182, .42));
     overflow: hidden;
   }
   .ev-diagram svg { display: block; width: 100%; height: auto; }
+  .ev-anatomy-img { mix-blend-mode: multiply; opacity: .95; pointer-events: none; }
   .ev-tabs {
     display: flex;
     flex-wrap: wrap;

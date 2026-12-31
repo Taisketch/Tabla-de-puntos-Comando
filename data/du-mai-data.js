@@ -1697,13 +1697,12 @@ window.EXTRAORDINARY_VESSELS.Du = {
     glowSoft: 'rgba(232,174,62,0.28)'
   },
   keyNodes: [
-    { code: 'Du-26', x: 150, y: 46,  lbl: '26' },
-    { code: 'Du-20', x: 150, y: 20,  lbl: '20' },
-    { code: 'Du-16', x: 150, y: 68,  lbl: '16' },
-    { code: 'Du-14', x: 150, y: 100, lbl: '14' },
-    { code: 'Du-9',  x: 150, y: 150, lbl: '9'  },
-    { code: 'Du-4',  x: 150, y: 204, lbl: '4'  },
-    { code: 'Du-1',  x: 150, y: 256, lbl: '1'  }
+    { code: 'Du-20', x: 151, y: 21,  lbl: '20', side: 1  },
+    { code: 'Du-16', x: 151, y: 69,  lbl: '16', side: 1  },
+    { code: 'Du-14', x: 151, y: 95,  lbl: '14', side: -1 },
+    { code: 'Du-9',  x: 151, y: 145, lbl: '9',  side: 1  },
+    { code: 'Du-4',  x: 151, y: 205, lbl: '4',  side: -1 },
+    { code: 'Du-1',  x: 151, y: 260, lbl: '1',  side: 1  }
   ],
   regions: [
     {

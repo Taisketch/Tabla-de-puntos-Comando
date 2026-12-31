@@ -1154,13 +1154,13 @@ window.EXTRAORDINARY_VESSELS.Ren = {
     glowSoft: 'rgba(130,170,255,0.26)'
   },
   keyNodes: [
-    { code: 'Ren-24', x: 150, y: 52,  lbl: '24' },
-    { code: 'Ren-22', x: 150, y: 80,  lbl: '22' },
-    { code: 'Ren-17', x: 150, y: 120, lbl: '17' },
-    { code: 'Ren-12', x: 150, y: 162, lbl: '12' },
-    { code: 'Ren-8',  x: 150, y: 196, lbl: '8'  },
-    { code: 'Ren-4',  x: 150, y: 222, lbl: '4'  },
-    { code: 'Ren-1',  x: 150, y: 256, lbl: '1'  }
+    { code: 'Ren-24', x: 152, y: 71,  lbl: '24', side: 1  },
+    { code: 'Ren-22', x: 152, y: 98,  lbl: '22', side: -1 },
+    { code: 'Ren-17', x: 152, y: 135, lbl: '17', side: 1  },
+    { code: 'Ren-12', x: 152, y: 173, lbl: '12', side: -1 },
+    { code: 'Ren-8',  x: 153, y: 204, lbl: '8',  side: 1  },
+    { code: 'Ren-4',  x: 152, y: 234, lbl: '4',  side: -1 },
+    { code: 'Ren-1',  x: 152, y: 266, lbl: '1',  side: 1  }
   ],
   regions: [
     {
