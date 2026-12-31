@@ -304,7 +304,7 @@ function buildSyndromesBack(m, _borderColor, _accent){
   const details = window.POINT_DETAILS || {};
   if(!data || !Array.isArray(data.syndromes) || !data.syndromes.length){
     return `
-      <div class="meridian meridian-face meridian-back" style="border:2px solid ${_borderColor};box-shadow:0 0 0 1px ${lightenColor(_borderColor,0.7)} inset;--card-accent:${_accent};">
+      <div class="meridian meridian-face meridian-back" style="--card-border:${_borderColor};--card-border-hi:${lightenColor(_borderColor,0.58)};--card-accent:${_accent};">
         <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
         <div class="meridian-head syn-head">
           <span class="meridian-name">${m.name} <small class="syn-ch">${m.org||''}</small></span>
@@ -364,7 +364,7 @@ function buildSyndromesBack(m, _borderColor, _accent){
       </div>`;
   }).join('');
   return `
-    <div class="meridian meridian-face meridian-back" style="border:2px solid ${_borderColor};box-shadow:0 0 0 1px ${lightenColor(_borderColor,0.7)} inset;--card-accent:${_accent};">
+    <div class="meridian meridian-face meridian-back" style="--card-border:${_borderColor};--card-border-hi:${lightenColor(_borderColor,0.58)};--card-accent:${_accent};">
       <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
       <div class="meridian-head syn-head">
         <span class="meridian-name">${data.organ} <small class="syn-ch">${data.chinese}</small></span>
@@ -383,7 +383,7 @@ function buildMeridianCard(m, uid){
   return `
     <div class="meridian-flip" data-meridian="${m.code}">
       <div class="meridian-flip-inner">
-        <div class="meridian meridian-face meridian-front" style="border:2px solid ${_borderColor};box-shadow:0 0 0 1px ${lightenColor(_borderColor,0.7)} inset;--card-accent:${_accent};">
+        <div class="meridian meridian-face meridian-front" style="--card-border:${_borderColor};--card-border-hi:${lightenColor(_borderColor,0.58)};--card-accent:${_accent};">
           <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
           <div class="meridian-head">
             <span class="meridian-name">${m.name}</span>
@@ -575,7 +575,7 @@ function buildExtraVesselBack(v, borderColor, accent){
   }).join('');
 
   return `
-    <div class="meridian meridian-face meridian-back" style="border:2px solid ${borderColor};box-shadow:0 0 0 1px ${lightenColor(borderColor,0.7)} inset;--card-accent:${accent};">
+    <div class="meridian meridian-face meridian-back" style="--card-border:${borderColor};--card-border-hi:${lightenColor(borderColor,0.58)};--card-accent:${accent};">
       <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
       <div class="meridian-head syn-head">
         <span class="meridian-name">${v.name} <small class="syn-ch">${v.chinese}</small></span>
@@ -612,7 +612,7 @@ function buildExtraVesselCard(v, uid){
   return `
     <div class="meridian-flip ev-card ev-${v.code.toLowerCase()}" data-vessel="${v.code}" style="--ev-accent:${accent};--ev-hi:${v.orbPalette.hi};--ev-mid:${v.orbPalette.mid};--ev-deep:${v.orbPalette.deep};">
       <div class="meridian-flip-inner">
-        <div class="meridian meridian-face meridian-front" style="border:2px solid ${borderColor};box-shadow:0 0 0 1px ${lightenColor(borderColor,0.7)} inset;--card-accent:${accent};">
+        <div class="meridian meridian-face meridian-front" style="--card-border:${borderColor};--card-border-hi:${lightenColor(borderColor,0.58)};--card-accent:${accent};">
           <span class="meridian-tri-tl"></span><span class="meridian-tri-tr"></span><span class="meridian-tri-bl"></span><span class="meridian-tri-br"></span>
           <div class="meridian-head">
             <span class="meridian-name">${v.name} <small class="ev-zh-head">${v.chinese}</small></span>
