@@ -4574,6 +4574,7 @@ window.POINT_DETAILS = {
     name: 'Zhōngchōng',
     spanish: 'Asalto Central',
     chinese: '中衝',
+    audio: 'assets/audio/points/Pc-9.mp3',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Madera</b> del Pericardio. Distal en el <em>centro de la punta del dedo medio</em>. Punto de emergencia: <em>restaura la conciencia</em> y abre los orificios del Corazón bloqueados por Calor o Flema.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia arriba</b>.',
@@ -4638,6 +4639,7 @@ window.POINT_DETAILS = {
     name: 'Láogōng',
     spanish: 'Palacio del Trabajo',
     chinese: '勞宮',
+    audio: 'assets/audio/points/Pc-8.mp3',
     clinicalKey: '<b>Ying-Manantial</b> y <b>Fuego</b> (Punto Raíz) del Pericardio — Fuego dentro de Fuego. Uno de los <em>13 Puntos Fantasma</em>. Drena potentemente el <em>Fuego del Corazón</em>.',
     locationSteps: [
       'Pedir al paciente que <b>cierre el puño suavemente</b>.',
@@ -4698,6 +4700,7 @@ window.POINT_DETAILS = {
     name: 'Dàlíng',
     spanish: 'Gran Montículo',
     chinese: '大陵',
+    audio: 'assets/audio/points/Pc-7.mp3',
     clinicalKey: '<b>Shu-Arroyo</b>, <b>Tierra</b>, <b>Yuán-Fuente</b> y <em>Punto Hijo</em> del Pericardio. Drena y seda el <em>Fuego del Corazón</em>; punto local del síndrome del túnel carpiano.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia arriba</b>.',
@@ -4762,6 +4765,7 @@ window.POINT_DETAILS = {
     name: 'Jiānshǐ',
     spanish: 'Mensajero Intermediario',
     chinese: '間使',
+    audio: 'assets/audio/points/Pc-5.mp3',
     clinicalKey: '<b>Jing-Río</b> y <b>Metal</b> del Pericardio. Acción distintiva: <em>transformar la Flema que obstruye el Corazón y la mente</em>. También trata fiebres intermitentes (tipo malaria).',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia arriba</b>.',
@@ -4826,6 +4830,7 @@ window.POINT_DETAILS = {
     name: 'Qūzé',
     spanish: 'Manantial en la Curva',
     chinese: '曲澤',
+    audio: 'assets/audio/points/Pc-3.mp3',
     clinicalKey: '<b>He-Mar</b> y <b>Agua</b> del Pericardio. Aclara Calor de los niveles <em>Qi, Ying y Xue</em> (incluso Calor profundo en sangre). Punto de <em>sangrado</em> para fiebre alta y golpe de calor.',
     locationSteps: [
       'Pedir al paciente que <b>flexione ligeramente el codo</b>.',
@@ -4890,6 +4895,7 @@ window.POINT_DETAILS = {
     name: 'Nèiguān',
     spanish: 'Barrera Interna',
     chinese: '內關',
+    audio: 'assets/audio/points/Pc-6.mp3',
     clinicalKey: '<b>Luo</b> del Pericardio y <em>Punto Maestro del Yin Wei Mài</em>. Uno de los puntos más usados del cuerpo. <em>Antiemético supremo</em>; calma el Corazón y el Shen; abre el pecho.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia arriba</b>.',
@@ -4954,6 +4960,7 @@ window.POINT_DETAILS = {
     name: 'Xìmén',
     spanish: 'Puerta de la Hendidura',
     chinese: '郄門',
+    audio: 'assets/audio/points/Pc-4.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> del Pericardio. Válvula de emergencia para <em>dolor agudo de Corazón por estasis de sangre</em> (angina). Como Xi de canal yin, trata hemorragias por Calor.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia arriba</b>.',
@@ -5016,6 +5023,7 @@ window.POINT_DETAILS = {
     name: 'Guānchōng',
     spanish: 'Asalto de la Barrera',
     chinese: '關衝',
+    audio: 'assets/audio/points/SJ-1.mp3',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Metal</b> del San Jiao. Distal en el ángulo ungueal <em>cubital</em> del <b>4.º dedo</b> (anular). Punto de emergencia para Calor del Jiao Superior; técnica preferente <em>sangrado</em>.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia abajo</b>.',
@@ -5084,6 +5092,7 @@ window.POINT_DETAILS = {
     name: 'Yèmén',
     spanish: 'Puerta del Fluido',
     chinese: '液門',
+    audio: 'assets/audio/points/SJ-2.mp3',
     clinicalKey: '<b>Ying-Manantial</b> y <b>Agua</b> del San Jiao — Agua que controla el Fuego Ministerial. Punto distal de primera línea para <em>trastornos auditivos agudos por Calor</em>.',
     locationSteps: [
       'Pedir al paciente que cierre ligeramente el puño, dorso de la mano hacia arriba.',
@@ -5144,6 +5153,7 @@ window.POINT_DETAILS = {
     name: 'Zhōngzhǔ',
     spanish: 'Islote Central',
     chinese: '中渚',
+    audio: 'assets/audio/points/SJ-3.mp3',
     clinicalKey: '<b>Shu-Arroyo</b> y <b>Madera</b> del San Jiao. <em>El punto más importante del canal para los trastornos del oído</em> (Wang Yu-Yi). Pareja clásica con VB-41.',
     locationSteps: [
       'Pedir al paciente que cierre el puño, dorso de la mano hacia arriba.',
@@ -5204,6 +5214,7 @@ window.POINT_DETAILS = {
     name: 'Zhīgōu',
     spanish: 'Zanja Ramificada',
     chinese: '支溝',
+    audio: 'assets/audio/points/SJ-6.mp3',
     clinicalKey: '<b>Jing-Río</b> y <b>Fuego</b> (Punto Raíz) del San Jiao. Acción más usada: <em>mover el qi estancado del Shao Yang y el Hígado</em> — punto cardinal para el <b>estreñimiento por estancamiento de qi</b>.',
     locationSteps: [
       'Pedir al paciente que apoye el antebrazo con el <b>dorso hacia arriba</b>.',
@@ -5264,6 +5275,7 @@ window.POINT_DETAILS = {
     name: 'Tiānjǐng',
     spanish: 'Pozo Celestial',
     chinese: '天井',
+    audio: 'assets/audio/points/SJ-10.mp3',
     clinicalKey: '<b>He-Mar</b>, <b>Tierra</b> y <em>Punto Hijo</em> del San Jiao. Acción única: <em>transforma la Flema y disipa nódulos</em> (escrófula, bocio). Sedación principal del canal.',
     locationSteps: [
       'Pedir al paciente que <b>flexione el codo</b>.',
@@ -5324,6 +5336,7 @@ window.POINT_DETAILS = {
     name: 'Wàiguān',
     spanish: 'Barrera Externa',
     chinese: '外關',
+    audio: 'assets/audio/points/SJ-5.mp3',
     clinicalKey: '<b>Luo</b> del San Jiao y <em>Punto Maestro del Yang Wei Mài</em>. «Interruptor maestro» del Yang exterior. Libera el exterior y trata la <em>cefalea temporal</em> (migraña).',
     locationSteps: [
       'Pedir al paciente que apoye el antebrazo con el <b>dorso hacia arriba</b>.',
@@ -5384,6 +5397,7 @@ window.POINT_DETAILS = {
     name: 'Huìzōng',
     spanish: 'Encuentro de los Ancestros',
     chinese: '會宗',
+    audio: 'assets/audio/points/SJ-7.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> del San Jiao. Válvula de emergencia para <em>sordera y tinnitus agudos</em> y dolor agudo del canal Shao Yang.',
     locationSteps: [
       'Localizar primero <b>SJ-6</b> (3 cun sobre el pliegue dorsal de la muñeca, entre radio y cúbito).',
@@ -5444,6 +5458,7 @@ window.POINT_DETAILS = {
     name: 'Yángchí',
     spanish: 'Estanque Yang',
     chinese: '陽池',
+    audio: 'assets/audio/points/SJ-4.mp3',
     clinicalKey: '<b>Yuán-Fuente</b> del San Jiao. Acción distintiva: <em>tonificar el Yang Qi y calentar el cuerpo</em> movilizando el Yuan Qi a través de los tres calentadores. Punto local de la muñeca.',
     locationSteps: [
       'Pedir al paciente que apoye el antebrazo con el <b>dorso de la mano hacia arriba</b>.',
@@ -5506,6 +5521,7 @@ window.POINT_DETAILS = {
     name: 'Zúqiàoyīn',
     spanish: 'Orificio Yin del Pie',
     chinese: '足竅陰',
+    audio: 'assets/audio/points/VB-44.mp3',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Metal</b> de la VB. Distal en el ángulo ungueal <em>lateral</em> del <b>4.º dedo</b> del pie. Indicación distintiva: <em>pesadillas</em> y Fuego de VB que asciende a la cabeza.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b>.',
@@ -5574,6 +5590,7 @@ window.POINT_DETAILS = {
     name: 'Xiáxī',
     spanish: 'Arroyo Sujetado',
     chinese: '俠溪',
+    audio: 'assets/audio/points/VB-43.mp3',
     clinicalKey: '<b>Ying-Manantial</b>, <b>Agua</b> y <b>Punto Madre</b> de la VB. En la práctica se usa para <em>drenar</em> el Fuego de VB/Hígado que asciende a cabeza, oídos y ojos.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el dorso hacia arriba.',
@@ -5634,6 +5651,7 @@ window.POINT_DETAILS = {
     name: 'Zúlínqì',
     spanish: 'Gobernador de las Lágrimas del Pie',
     chinese: '足臨泣',
+    audio: 'assets/audio/points/VB-41.mp3',
     clinicalKey: '<b>Shu-Arroyo</b>, <b>Madera</b> (Punto Raíz) y <em>Punto Maestro del Dài Mài</em>. Regula la cintura, los costados y los ojos. Pareja clásica con SJ-5.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el dorso hacia arriba.',
@@ -5702,6 +5720,7 @@ window.POINT_DETAILS = {
     name: 'Yángfǔ',
     spanish: 'Auxiliar del Yang',
     chinese: '陽輔',
+    audio: 'assets/audio/points/VB-38.mp3',
     clinicalKey: '<b>Jing-Río</b>, <b>Fuego</b> y <em>Punto Hijo</em> de la VB. Sedación principal del canal: drena el Fuego y el Yang de Hígado/VB — punto cardinal para la <b>migraña unilateral</b>.',
     locationSteps: [
       'Pedir al paciente que apoye la pierna con la <b>cara lateral visible</b>.',
@@ -5762,6 +5781,7 @@ window.POINT_DETAILS = {
     name: 'Yánglíngquán',
     spanish: 'Fuente de la Colina Yang',
     chinese: '陽陵泉',
+    audio: 'assets/audio/points/VB-34.mp3',
     clinicalKey: '<b>He-Mar</b>, <b>Tierra</b> y <em>Punto de Reunión de los Tendones</em> (Huì). <em>Punto rey de tendones y articulaciones</em> de todo el cuerpo. Draga el Shao Yang con SJ-6.',
     locationSteps: [
       'Pedir al paciente que <b>flexione la rodilla</b>.',
@@ -5826,6 +5846,7 @@ window.POINT_DETAILS = {
     name: 'Guāngmíng',
     spanish: 'Claridad Brillante',
     chinese: '光明',
+    audio: 'assets/audio/points/VB-37.mp3',
     clinicalKey: '<b>Luo</b> de la VB — conecta con el Hígado. Su nombre «Claridad Brillante» refleja su acción cardinal: <em>beneficiar los ojos y la visión</em> (nutrir o aclarar).',
     locationSteps: [
       'Pedir al paciente que apoye la pierna con la <b>cara lateral visible</b>.',
@@ -5890,6 +5911,7 @@ window.POINT_DETAILS = {
     name: 'Wàiqiū',
     spanish: 'Colina Externa',
     chinese: '外丘',
+    audio: 'assets/audio/points/VB-36.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> de la VB. Válvula de emergencia para <em>dolor agudo del canal Shao Yang</em> y atrofia/dolor de la pierna lateral. Drena Fuego y toxinas.',
     locationSteps: [
       'Pedir al paciente que apoye la pierna con la <b>cara lateral visible</b>.',
@@ -5950,6 +5972,7 @@ window.POINT_DETAILS = {
     name: 'Qiūxū',
     spanish: 'Montículo de las Ruinas',
     chinese: '丘墟',
+    audio: 'assets/audio/points/VB-40.mp3',
     clinicalKey: '<b>Yuán-Fuente</b> de la VB con conexión directa al órgano. Punto principal para <em>dispersar el Hígado, drenar Humedad-Calor y tratar la Vesícula Biliar</em>. Punto local del tobillo.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el tobillo externo visible.',
@@ -6016,6 +6039,7 @@ window.POINT_DETAILS = {
     name: 'Dàdūn',
     spanish: 'Gran Acumulación',
     chinese: '大敦',
+    audio: 'assets/audio/points/H-1.mp3',
     clinicalKey: '<b>Jing-Pozo</b>, <b>Madera</b> (Punto Raíz) del Hígado. Distal en el ángulo ungueal <em>lateral</em> del <b>dedo gordo</b> del pie. Indicación cardinal: <em>hernias (Shan)</em> y sangrado uterino.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b>.',
@@ -6080,6 +6104,7 @@ window.POINT_DETAILS = {
     name: 'Xíngjiān',
     spanish: 'Pasaje Intermedio',
     chinese: '行間',
+    audio: 'assets/audio/points/H-2.mp3',
     clinicalKey: '<b>Ying-Manantial</b>, <b>Fuego</b> y <em>Punto Hijo</em> del Hígado. Sedación principal del canal: <em>drena el Fuego del Hígado y somete el Yang ascendente</em>.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el dorso hacia arriba.',
@@ -6144,6 +6169,7 @@ window.POINT_DETAILS = {
     name: 'Tàichōng',
     spanish: 'Gran Oleada',
     chinese: '太衝',
+    audio: 'assets/audio/points/H-3.mp3',
     clinicalKey: '<b>Shu-Arroyo</b>, <b>Tierra</b> y <b>Yuán-Fuente</b> del Hígado — <em>el gran desatascador del qi</em>. Regulador maestro del Hígado. Con IG-4 forma <em>Las Cuatro Puertas</em>.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el dorso hacia arriba.',
@@ -6208,6 +6234,7 @@ window.POINT_DETAILS = {
     name: 'Zhōngfēng',
     spanish: 'Sello del Centro',
     chinese: '中封',
+    audio: 'assets/audio/points/H-4.mp3',
     clinicalKey: '<b>Jing-Río</b> y <b>Metal</b> del Hígado. Como Metal sobre Madera, actúa como <em>freno regulador</em>: restringe el qi del Hígado rebelde en el Jiao Inferior. Punto local del tobillo.',
     locationSteps: [
       'Pedir al paciente que <b>flexione el pie</b> dorsalmente.',
@@ -6268,6 +6295,7 @@ window.POINT_DETAILS = {
     name: 'Qūquán',
     spanish: 'Manantial en la Curva',
     chinese: '曲泉',
+    audio: 'assets/audio/points/H-8.mp3',
     clinicalKey: '<b>He-Mar</b>, <b>Agua</b> y <b>Punto Madre</b> del Hígado. <em>Punto principal para nutrir la Sangre y el yin del Hígado</em> (y del Riñón). Punto local de la rodilla medial.',
     locationSteps: [
       'Pedir al paciente que <b>flexione la rodilla</b>.',
@@ -6328,6 +6356,7 @@ window.POINT_DETAILS = {
     name: 'Lígōu',
     spanish: 'Drenaje Interior · Canal Carcomido',
     chinese: '蠡溝',
+    audio: 'assets/audio/points/H-5.mp3',
     clinicalKey: '<b>Luo</b> del Hígado — conecta con la VB. Acción distintiva: <em>elimina Humedad-Calor del Jiao Inferior</em> (genitales). También usado para el túnel carpiano (resonancia Jueyin-Jueyin).',
     locationSteps: [
       'Pedir al paciente que apoye la pierna con la <b>cara medial visible</b>.',
@@ -6388,6 +6417,7 @@ window.POINT_DETAILS = {
     name: 'Zhōngdū',
     spanish: 'Capital Central',
     chinese: '中都',
+    audio: 'assets/audio/points/H-6.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> del Hígado. Como Xi de canal yin, trata <em>trastornos de la sangre en condiciones agudas</em>. Acción cardinal: <em>detener el sangrado uterino (metrorragia)</em> y dolor agudo.',
     locationSteps: [
       'Pedir al paciente que apoye la pierna con la <b>cara medial visible</b>.',
@@ -6512,6 +6542,7 @@ window.POINT_DETAILS = {
     name: 'Zhāngmén',
     spanish: 'Puerta del Ordenamiento',
     chinese: '章門',
+    audio: 'assets/audio/points/H-13.mp3',
     clinicalKey: '<b>Mu-Frontal del Bazo</b> y <b>Hui-Reunión de los Zang (órganos)</b>. Punto principal para <em>tonificar el Bazo, armonizar Hígado y Bazo</em> y disolver masas abdominales. Reunión de los canales del Hígado y la Vesícula Biliar.',
     locationSteps: [
       'Pedir al paciente que se recueste de lado o flexione el brazo sobre el costado.',
@@ -6785,6 +6816,7 @@ window.POINT_DETAILS = {
     name: 'Jīngmén',
     spanish: 'Puerta de la Capital',
     chinese: '京門',
+    audio: 'assets/audio/points/VB-25.mp3',
     clinicalKey: '<b>Mu-Frontal del Riñón</b>. Punto principal para <em>tonificar el Riñón, regular las vías del agua</em> y fortalecer la región lumbar. Situado sobre el canal de la Vesícula Biliar.',
     locationSteps: [
       'Pedir al paciente que se recueste de lado.',
@@ -6980,6 +7012,7 @@ window.POINT_DETAILS = {
     name: 'Rìyuè',
     spanish: 'Sol y Luna',
     chinese: '日月',
+    audio: 'assets/audio/points/VB-24.mp3',
     clinicalKey: '<b>Mu-Frontal de la Vesícula Biliar</b>. Punto principal para <em>resolver la Humedad-Calor del Hígado y la Vesícula</em>, tratar la ictericia y armonizar el Jiao Medio. Situado sobre el canal de la VB.',
     locationSteps: [
       'Localizar el <b>pezón</b> (en el varón) y descender por la línea mamilar.',
@@ -7042,6 +7075,7 @@ window.POINT_DETAILS = {
     name: 'Qīmén',
     spanish: 'Puerta del Ciclo',
     chinese: '期門',
+    audio: 'assets/audio/points/H-14.mp3',
     clinicalKey: '<b>Mu-Frontal del Hígado</b>. Punto principal para <em>dispersar el qi estancado del Hígado, armonizar Hígado-Estómago/Bazo</em> y movilizar la sangre en el pecho e hipocondrio. Reunión con el Bazo y el Yin Wei Mai.',
     locationSteps: [
       'Localizar el <b>pezón</b> (en el varón) y descender por la línea mamilar.',
