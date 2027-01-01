@@ -1000,6 +1000,68 @@
     font-size: 30px;
     color: var(--cinnabar);
   }
+  .pm-audio-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    align-self: center;
+    padding: 5px 11px 5px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: linear-gradient(180deg, #fcf4e2 0%, #eddcb8 100%);
+    color: var(--cinnabar-deep);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    line-height: 1.1;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(74, 52, 26, .10), inset 0 1px 0 rgba(255, 255, 255, .75);
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .1s ease, box-shadow .15s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .pm-audio-btn svg {
+    width: 14px;
+    height: 14px;
+    flex: none;
+    overflow: visible;
+  }
+  .pm-audio-btn .spk-body { fill: currentColor; }
+  .pm-audio-btn .spk-w1,
+  .pm-audio-btn .spk-w2 {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    opacity: .72;
+  }
+  .pm-audio-btn:hover {
+    border-color: var(--cinnabar);
+    background: linear-gradient(180deg, #fff9ec 0%, #f2dfc0 100%);
+    color: var(--cinnabar);
+    box-shadow: 0 3px 9px rgba(125, 32, 24, .16), inset 0 1px 0 rgba(255, 255, 255, .85);
+  }
+  .pm-audio-btn:active { transform: scale(.96); }
+  .pm-audio-btn.is-playing {
+    border-color: var(--cinnabar-deep);
+    background: linear-gradient(180deg, #bc3e34 0%, #96261e 100%);
+    color: #fff8ea;
+    box-shadow: 0 3px 10px rgba(150, 38, 30, .32), inset 0 1px 0 rgba(255, 255, 255, .24);
+  }
+  @keyframes pmWavePulse {
+    0%, 100% { opacity: .28; }
+    50% { opacity: 1; }
+  }
+  .pm-audio-btn.is-playing .spk-w1 { animation: pmWavePulse .7s ease-in-out infinite; }
+  .pm-audio-btn.is-playing .spk-w2 { animation: pmWavePulse .7s ease-in-out .18s infinite; }
+  @media (prefers-reduced-motion: reduce) {
+    .pm-audio-btn.is-playing .spk-w1,
+    .pm-audio-btn.is-playing .spk-w2 { animation: none; opacity: 1; }
+  }
+  @media (max-width: 560px) {
+    .pm-audio-btn { font-size: 9.5px; padding: 5px 10px 5px 8px; }
+  }
   .pm-subtitle {
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
