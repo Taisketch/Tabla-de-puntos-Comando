@@ -566,6 +566,7 @@ window.POINT_DETAILS = {
     spanish: 'Pequeña Nota Shang Yang',
     image: 'assets/img/points/IG-1.jpg',
     chinese: '商陽',
+    audio: 'assets/audio/points/IG-1.mp3',
     clinicalKey: 'Punto <b>Jing-Pozo</b> y <b>Metal</b> del Intestino Grueso. Distal en el ángulo ungueal <em>radial</em> del índice (lado del pulgar). Punto de emergencia: técnica preferente <em>sangrado</em> con aguja de tres filos para liberar Calor agudo en garganta y dientes.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia abajo</b>.',
@@ -646,6 +647,7 @@ window.POINT_DETAILS = {
     spanish: 'Segundo Espacio',
     image: 'assets/img/points/IG-2.jpg',
     chinese: '二間',
+    audio: 'assets/audio/points/IG-2.mp3',
     clinicalKey: 'Punto <b>Ying-Manantial</b> y <b>Agua</b> del IG: punto <em>Hijo</em>, drena el exceso de Fuego Yang Ming. Érjiān significa <em>«segundo espacio»</em>: el segundo intervalo articular del índice contando desde la punta.',
     locationSteps: [
       'Pedir al paciente que cierre ligeramente el puño.',
@@ -718,6 +720,7 @@ window.POINT_DETAILS = {
     spanish: 'Tercer Espacio',
     image: 'assets/img/points/IG-3.jpg',
     chinese: '三間',
+    audio: 'assets/audio/points/IG-3.mp3',
     clinicalKey: 'Punto <b>Shu-Arroyo</b> y <b>Madera</b> del IG. <em>«Tercer espacio»</em>: la depresión <em>proximal</em> a la cabeza del segundo metacarpiano. Como Shu-Arroyo trata <em>«pesadez corporal y dolor articular»</em>.',
     locationSteps: [
       'Pedir al paciente que cierre ligeramente el puño.',
@@ -790,6 +793,7 @@ window.POINT_DETAILS = {
     spanish: 'Arroyo Yang',
     image: 'assets/img/points/IG-5.jpg',
     chinese: '陽溪',
+    audio: 'assets/audio/points/IG-5.mp3',
     clinicalKey: 'Punto <b>Jing-Río</b> y <b>Fuego</b> del IG. Se aloja en el centro de la <em>«tabaquera anatómica»</em>: la depresión triangular que se forma al extender el pulgar.',
     locationSteps: [
       'Pedir al paciente que <b>extienda y separe el pulgar</b> al máximo.',
@@ -866,6 +870,7 @@ window.POINT_DETAILS = {
     spanish: 'Curva del Estanque',
     image: 'assets/img/points/IG-11.jpg',
     chinese: '曲池',
+    audio: 'assets/audio/points/IG-11.mp3',
     clinicalKey: '<b>He-Mar</b> y <b>Tierra</b> del IG — <em>punto antipirético más importante de la acupuntura</em>. Localización: extremo <em>lateral</em> del pliegue del codo flexionado, entre el epícondilo y el pliegue.',
     locationSteps: [
       'Pedir al paciente que <b>flexione el codo a 90°</b> con la mano sobre el pecho contrario.',
@@ -937,6 +942,7 @@ window.POINT_DETAILS = {
     name: 'Piānlì',
     spanish: 'Pasaje Lateral',
     chinese: '偏歷',
+    audio: 'assets/audio/points/IG-6.mp3',
     clinicalKey: 'Punto <b>Luo</b> del IG — conecta con el canal del Pulmón. A <b>3 cun proximal</b> al pliegue de la muñeca sobre la línea IG-5 → IG-11. Punto distintivo para <em>edema agudo</em> y <em>tinnitus</em>.',
     locationSteps: [
       'Localizar primero <b>IG-5</b> (centro de la tabaquera anatómica) e <b>IG-11</b> (extremo lateral del pliegue del codo).',
@@ -1008,6 +1014,7 @@ window.POINT_DETAILS = {
     name: 'Wēnliū',
     spanish: 'Flujo Caliente · Acumulación Tibia',
     chinese: '溫溜',
+    audio: 'assets/audio/points/IG-7.mp3',
     clinicalKey: 'Punto <b>Xi-Hendidura</b> del IG. A <b>5 cun proximal</b> al pliegue de la muñeca sobre la línea IG-5 → IG-11. La palpación de <em>nódulos sensibles entre IG-7 e IG-10</em> es signo clínico de faringitis crónica.',
     locationSteps: [
       'Localizar <b>IG-5</b> (tabaquera anatómica) e <b>IG-11</b> (extremo lateral del pliegue del codo).',
@@ -1075,6 +1082,7 @@ window.POINT_DETAILS = {
     name: 'Hégǔ',
     spanish: 'Valle de Unión',
     chinese: '合谷',
+    audio: 'assets/audio/points/IG-4.mp3',
     clinicalKey: '<b>Yuán-Fuente</b> del IG y <em>Punto de Comando de la cara y la boca</em>. Punto más usado del cuerpo. Combinado con H-3 (Tàichōng) forma <em>«Las Cuatro Puertas»</em>. ⚠ <b>Contraindicado en embarazo</b>.',
     locationSteps: [
       'Pedir al paciente que <b>separe</b> el pulgar y el índice formando una «L».',
@@ -1230,6 +1238,7 @@ window.POINT_DETAILS = {
     spanish: 'Intercambio Severo',
     image: 'assets/img/points/E-45.jpg',
     chinese: '厲兌',
+    audio: 'assets/audio/points/E-45.mp3',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Metal</b> (Hijo) del Estómago. Distal en el ángulo ungueal <em>lateral</em> del <b>2.º dedo</b> del pie. Punto de emergencia para fiebres altas y trastornos del Shen; técnica preferente <em>sangrado</em>.',
     locationSteps: [
       'Pedir al paciente que se acueste o se siente con el <b>pie apoyado</b>.',
@@ -1302,6 +1311,7 @@ window.POINT_DETAILS = {
     spanish: 'Patio Interior',
     image: 'assets/img/points/E-44.jpg',
     chinese: '內庭',
+    audio: 'assets/audio/points/E-44.mp3',
     clinicalKey: '<b>Ying-Manantial</b> y <b>Agua</b> del Estómago: el punto <em>«agua sobre tierra ardiente»</em>. Apaga el Fuego de Estómago como echar agua sobre brasas — más eficaz que E-45 para <em>Calor</em> en lugar de Fuego ardiente puro.',
     locationSteps: [
       'Pedir al paciente que extienda los <b>dedos del pie</b>.',
@@ -1374,6 +1384,7 @@ window.POINT_DETAILS = {
     spanish: 'Valle Hundido',
     image: 'assets/img/points/E-43.jpg',
     chinese: '陷谷',
+    audio: 'assets/audio/points/E-43.mp3',
     clinicalKey: '<b>Shu-Arroyo</b> y <b>Madera</b> del Estómago. Como Madera sobre Tierra, <em>restringe la hiperactividad</em> del Estómago. Acción distintiva: <em>elimina edema facial</em> como punto distal del canal que recorre toda la cara.',
     locationSteps: [
       'Localizar primero <b>E-44</b> (entre el 2.º y 3.er dedo).',
@@ -1446,6 +1457,7 @@ window.POINT_DETAILS = {
     spanish: 'Valle Liberado',
     image: 'assets/img/points/E-41.jpg',
     chinese: '解溪',
+    audio: 'assets/audio/points/E-41.mp3',
     clinicalKey: '<b>Jing-Río</b>, <b>Fuego</b> y <b>Punto Madre</b> del Estómago. Único punto distal del canal que <em>tonifica</em> (añade leña al fuego digestivo). Punto local cardinal para el <b>tobillo</b>.',
     locationSteps: [
       'Pedir al paciente que <b>flexione el pie</b> dorsalmente (hacia arriba): se marcan dos tendones largos en el centro del tobillo anterior.',
@@ -1522,6 +1534,7 @@ window.POINT_DETAILS = {
     spanish: 'Tres Distancias del Pie',
     image: 'assets/img/points/E-36.jpg',
     chinese: '足三里',
+    audio: 'assets/audio/points/E-36.mp3',
     clinicalKey: '<b>He-Mar</b>, <b>Tierra</b> y <em>Punto de Comando del Abdomen</em>. El <em>punto más importante del cuerpo para tonificar qi y sangre</em>. Estrella Celestial de Mǎ Dān-yáng — «doce veces eficaz y nunca erróneo».',
     locationSteps: [
       'Pedir al paciente que <b>flexione la rodilla</b>.',
@@ -1598,6 +1611,7 @@ window.POINT_DETAILS = {
     name: 'Liángqiū',
     spanish: 'Colina de la Viga',
     chinese: '梁丘',
+    audio: 'assets/audio/points/E-34.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> del Estómago — válvula de emergencia para <em>gastralgia aguda</em>. Distal en la <b>colina del cuádriceps</b> contraído, 2 cun por encima de la rótula. También punto distal para <em>mastitis aguda</em>.',
     locationSteps: [
       'Pedir al paciente que <b>contraiga el cuádriceps</b> (extender la rodilla con fuerza): se eleva una colina muscular sobre la rótula.',
@@ -1661,6 +1675,7 @@ window.POINT_DETAILS = {
     name: 'Chōngyáng',
     spanish: 'Asalto Yang',
     chinese: '衝陽',
+    audio: 'assets/audio/points/E-42.mp3',
     clinicalKey: '<b>Yuán-Fuente</b> del Estómago. La referencia palpable es el <em>latido</em> de la arteria dorsal del pie. La pulsología clásica evalúa aquí el qi del Estómago: <b>pulso fuerte</b> = buen pronóstico; <b>ausente</b> = deficiencia grave.',
     locationSteps: [
       'Acostar al paciente con el <b>tobillo extendido</b>.',
@@ -1736,6 +1751,7 @@ window.POINT_DETAILS = {
     name: 'Tiānshū',
     spanish: 'Pivote Celeste',
     chinese: '天樞',
+    audio: 'assets/audio/points/E-25.mp3',
     clinicalKey: '<b>Mu del Intestino Grueso</b> — punto principal del cuerpo para regular las funciones intestinales. <em>Bidireccional</em>: trata tanto diarrea como estreñimiento. A <b>2 cun lateral al ombligo</b>.',
     locationSteps: [
       'Acostar al paciente boca arriba, el abdomen relajado y descubierto.',
@@ -1810,6 +1826,7 @@ window.POINT_DETAILS = {
     spanish: 'Blanco Oculto',
     image: 'assets/img/points/B-1.jpg',
     chinese: '隱白',
+    audio: 'assets/audio/points/B-1.mp3',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Madera</b> del Bazo. Distal en el ángulo ungueal <em>medial</em> del <b>dedo gordo</b> del pie. Uno de los <em>Trece Puntos Fantasma</em>. Indicación cardinal: <em>metrorragia</em> y sangrado uterino disfuncional.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie en la camilla</b>.',
@@ -1882,6 +1899,7 @@ window.POINT_DETAILS = {
     spanish: 'Gran Capital',
     image: 'assets/img/points/B-2.jpg',
     chinese: '大都',
+    audio: 'assets/audio/points/B-2.mp3',
     clinicalKey: '<b>Ying-Manantial</b>, <b>Fuego</b> y <b>Punto Madre</b> del Bazo. Punto tonificante distal: el Fuego genera Tierra. Indicado en <em>frío de contracorriente reverso</em> de las cuatro extremidades.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el lado medial visible.',
@@ -1954,6 +1972,7 @@ window.POINT_DETAILS = {
     spanish: 'Gran Blanco',
     image: 'assets/img/points/B-3.jpg',
     chinese: '太白',
+    audio: 'assets/audio/points/B-3.mp3',
     clinicalKey: '<b>Shu-Arroyo</b>, <b>Tierra</b> y <b>Yuán-Fuente</b> del Bazo — punto representativo del canal para el Yuan Qi. Verdadero punto Tierra. Trata <em>tanto exceso como deficiencia</em>.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el lado medial visible.',
@@ -2026,6 +2045,7 @@ window.POINT_DETAILS = {
     spanish: 'Montículo del Comerciante',
     image: 'assets/img/points/B-5.jpg',
     chinese: '商丘',
+    audio: 'assets/audio/points/B-5.mp3',
     clinicalKey: '<b>Jing-Río</b>, <b>Metal</b> y <b>Punto Hijo</b> del Bazo. Drena el exceso de la Tierra. Indicado en <em>Calor-Humedad</em> con pesadez corporal, distensión, ictericia, y obstrucción dolorosa por Humedad.',
     locationSteps: [
       'Localizar el <b>maléolo medial</b> (la protuberancia interna del tobillo).',
@@ -2098,6 +2118,7 @@ window.POINT_DETAILS = {
     spanish: 'Fuente de la Colina Yin',
     image: 'assets/img/points/B-9.jpg',
     chinese: '陰陵泉',
+    audio: 'assets/audio/points/B-9.mp3',
     clinicalKey: '<b>He-Mar</b> y <b>Agua</b> del Bazo — verdadero punto Agua del canal. <em>Punto esencial para todos los trastornos de Humedad</em> y enfermedades del agua. La máxima: <em>«para enfermedades que son altas y en el interior, trátalas con B-9»</em>.',
     locationSteps: [
       'Pedir al paciente que <b>flexione la rodilla</b>.',
@@ -2174,6 +2195,7 @@ window.POINT_DETAILS = {
     name: 'Gōngsūn',
     spanish: 'Nieto y Abuelo',
     chinese: '公孫',
+    audio: 'assets/audio/points/B-4.mp3',
     clinicalKey: '<b>Luo</b> del Bazo y <b>Punto Maestro del Chōng Mài</b> (Mar de Sangre). Pareja clásica con Pc-6 (Maestro del Yin Wei Mài): trata cualquier trastorno del <em>tronco anterior</em> (pecho, abdomen, útero).',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el lado medial visible.',
@@ -2249,6 +2271,7 @@ window.POINT_DETAILS = {
     name: 'Dìjī',
     spanish: 'Pivote de la Tierra',
     chinese: '地機',
+    audio: 'assets/audio/points/B-8.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> del Bazo — válvula de emergencia para <em>dismenorrea aguda</em> y trastornos menstruales con estasis de sangre. «No hay trastorno de la región inferior que no pueda tratarse con Dìjī» (Yan Zhen-shi).',
     locationSteps: [
       'Localizar primero <b>B-9</b> (anteroinferior al cóndilo medial de la tibia).',
@@ -2320,6 +2343,7 @@ window.POINT_DETAILS = {
     name: 'Fēnglóng',
     spanish: 'Abundancia Exuberante',
     chinese: '豐隆',
+    audio: 'assets/audio/points/E-40.mp3',
     clinicalKey: '<b>Luo</b> del Estómago — conecta con el Bazo. <em>Punto distal más importante del cuerpo para eliminar la Flema</em>, tanto sustancial (mucosidad) como insustancial (que nubla la mente).',
     locationSteps: [
       'Localizar primero <b>E-35</b> (borde inferolateral de la rótula) y la <b>punta del maléolo externo</b>.',
