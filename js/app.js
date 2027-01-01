@@ -1075,7 +1075,6 @@ document.getElementById('meridians').addEventListener('click', e => {
   const starCanvas = document.getElementById('maStarfield');
   const nameEl     = document.getElementById('maActiveName');
   const orgEl      = document.getElementById('maActiveOrg');
-  const pillEl     = document.getElementById('maActivePill');
   const enterBtn   = document.getElementById('maEnterBtn');
   const prevBtn    = document.getElementById('maPrevBtn');
   const nextBtn    = document.getElementById('maNextBtn');
@@ -1344,10 +1343,8 @@ document.getElementById('meridians').addEventListener('click', e => {
   function updateHUD(idx){
     const m = meridians[idx];
     const p = getPalette(m);
-    const pol = m.polarity === 'yin' ? 'Yin' : 'Yang';
     if(nameEl) nameEl.textContent = m.name;
     if(orgEl)  orgEl.textContent  = m.org;
-    if(pillEl) pillEl.textContent = `${m.elem} ${pol} · ${m.hour} h`;
     if(app){
       app.style.setProperty('--active-accent', p.accent);
       app.style.setProperty('--active-glow', p.glow);
