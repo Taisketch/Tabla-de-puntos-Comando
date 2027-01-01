@@ -166,73 +166,22 @@ const ORGAN_ICONS = {
   // Bazo — bean shape with hilum
   // Bazo — real illustration, radial fade
   B:  (uid) => `<image href="assets/img/organs/organ-B.png" x="-24" y="-14" width="108" height="108" preserveAspectRatio="xMidYMid meet"/>`,
-  // Corazón — anatomical with vessels
-  C:  `<g fill="none" stroke="${ICON_STROKE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M20 6 C 22 12, 20 18, 18 22"/>
-        <path d="M28 6 C 28 12, 30 16, 32 20"/>
-        <path d="M36 6 C 38 10, 40 14, 42 20"/>
-        <path d="M44 8 C 44 14, 44 20, 46 24"/>
-        <path d="M14 24 C 8 32, 10 46, 22 52 C 34 56, 46 50, 50 40 C 54 30, 50 22, 44 20 C 38 18, 32 22, 32 28 C 32 22, 26 18, 20 20 C 17 21, 15 22, 14 24 Z" fill="${ICON_FILL}"/>
-        <path d="M24 30 C 26 36, 28 42, 30 48" stroke="${ICON_SOFT}" stroke-width="1"/>
-        <path d="M40 30 C 38 36, 36 42, 34 48" stroke="${ICON_SOFT}" stroke-width="1"/>
-       </g>`,
-  // Intestino Delgado — coiled loops
-  ID: `<g fill="none" stroke="${ICON_STROKE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M14 12 L 46 12 C 50 12, 50 16, 46 18 C 14 18, 14 24, 46 24 C 50 24, 50 28, 46 28 C 14 28, 14 34, 46 34 C 50 34, 50 38, 46 38 C 14 38, 14 44, 46 44 C 50 44, 50 48, 46 48 L 14 48"/>
-        <path d="M14 12 C 10 12, 10 50, 14 48" stroke-width="1.2"/>
-       </g>`,
-  // Vejiga — bladder with ureters
-  V:  `<g fill="none" stroke="${ICON_STROKE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M22 8 L 24 18" stroke-width="1.2"/>
-        <path d="M38 8 L 36 18" stroke-width="1.2"/>
-        <path d="M30 50 L 30 56"/>
-        <path d="M16 22 C 10 30, 10 44, 18 50 C 28 56, 42 54, 48 46 C 52 38, 50 26, 42 22 C 36 18, 24 18, 18 20 C 17 21, 16 21, 16 22 Z" fill="${ICON_FILL}"/>
-        <path d="M22 32 C 26 34, 30 32, 32 28" stroke="${ICON_SOFT}" stroke-width="1"/>
-        <path d="M40 36 C 36 38, 34 42, 34 46" stroke="${ICON_SOFT}" stroke-width="1"/>
-       </g>`,
-  // Riñón — kidney with renal artery and vein
-  R:  `<g fill="none" stroke="${ICON_STROKE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M28 12 C 14 12, 8 22, 8 32 C 8 44, 16 52, 26 52 C 32 52, 36 50, 36 46 C 36 42, 32 40, 30 38 C 28 36, 28 32, 30 30 C 32 28, 36 28, 40 28 C 48 28, 52 24, 52 18 C 52 14, 46 12, 38 12 C 34 12, 30 12, 28 12 Z" fill="${ICON_FILL}"/>
-        <path d="M52 18 L 58 16" stroke-width="1.2"/>
-        <path d="M52 22 L 58 24" stroke-width="1.2"/>
-        <path d="M40 28 L 56 30" stroke-width="1.2" stroke="${ICON_SOFT}"/>
-        <path d="M18 28 C 22 30, 26 32, 26 36" stroke="${ICON_SOFT}" stroke-width="1"/>
-        <path d="M14 36 C 18 38, 22 40, 22 44" stroke="${ICON_SOFT}" stroke-width="1"/>
-       </g>`,
-  // Pericardio — heart enveloped by pericardial sac
-  Pc: `<g fill="none" stroke="${ICON_STROKE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M8 18 C 6 32, 10 50, 24 56 C 40 60, 54 52, 56 38 C 58 24, 50 14, 40 12" stroke-dasharray="2.5 2" stroke="${ICON_SOFT}" stroke-width="1.2"/>
-        <path d="M22 14 C 22 18, 22 22, 24 24"/>
-        <path d="M34 14 C 34 18, 36 22, 38 24"/>
-        <path d="M16 26 C 12 32, 14 44, 24 50 C 34 54, 44 50, 48 42 C 52 32, 46 24, 40 24 C 34 24, 30 28, 30 32 C 30 28, 26 24, 20 24 C 18 24, 17 25, 16 26 Z" fill="${ICON_FILL}"/>
-       </g>`,
-  // San Jiao — three burners stacked
-  SJ: `<g fill="none" stroke="${ICON_STROKE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="12" y="10" width="36" height="14" rx="3" fill="${ICON_FILL}"/>
-        <rect x="12" y="26" width="36" height="14" rx="3" fill="${ICON_FILL}"/>
-        <rect x="12" y="42" width="36" height="14" rx="3" fill="${ICON_FILL}"/>
-        <path d="M18 17 L 42 17" stroke="${ICON_SOFT}" stroke-width="1"/>
-        <path d="M18 33 L 42 33" stroke="${ICON_SOFT}" stroke-width="1"/>
-        <path d="M18 49 L 42 49" stroke="${ICON_SOFT}" stroke-width="1"/>
-        <text x="30" y="20" text-anchor="middle" font-family="Noto Serif, serif" font-size="6" fill="${ICON_STROKE}" font-weight="600">上</text>
-        <text x="30" y="36" text-anchor="middle" font-family="Noto Serif, serif" font-size="6" fill="${ICON_STROKE}" font-weight="600">中</text>
-        <text x="30" y="52" text-anchor="middle" font-family="Noto Serif, serif" font-size="6" fill="${ICON_STROKE}" font-weight="600">下</text>
-       </g>`,
-  // Vesícula Biliar — pear-shaped
-  VB: `<g fill="none" stroke="${ICON_STROKE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M28 6 L 28 12" stroke-width="1.5"/>
-        <path d="M30 12 C 32 14, 32 18, 30 20" stroke="${ICON_SOFT}" stroke-width="1.2"/>
-        <path d="M22 22 C 14 26, 10 38, 16 48 C 22 56, 38 56, 44 48 C 50 38, 46 26, 38 22 C 34 20, 26 20, 22 22 Z" fill="${ICON_FILL}"/>
-        <path d="M28 34 C 32 36, 36 40, 36 44" stroke="${ICON_SOFT}" stroke-width="1"/>
-       </g>`,
-  // Hígado — large lobed organ with falciform ligament
-  H:  `<g fill="none" stroke="${ICON_STROKE}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 22 C 6 16, 12 14, 22 14 L 50 14 C 56 14, 56 22, 54 30 C 50 42, 38 52, 24 52 C 12 52, 6 44, 6 32 Z" fill="${ICON_FILL}"/>
-        <path d="M30 14 C 30 26, 28 38, 22 50" stroke-width="1.4"/>
-        <path d="M34 22 C 40 22, 46 22, 50 24" stroke="${ICON_SOFT}" stroke-width="1"/>
-        <path d="M36 32 C 42 32, 48 30, 50 28" stroke="${ICON_SOFT}" stroke-width="1"/>
-        <path d="M14 28 C 18 32, 22 34, 26 32" stroke="${ICON_SOFT}" stroke-width="1"/>
-       </g>`,
+  // Corazón — real illustration, transparent PNG
+  C:  (uid) => `<image href="assets/img/organs/organ-C.png" x="-24" y="-14" width="108" height="108" preserveAspectRatio="xMidYMid meet"/>`,
+  // Intestino Delgado — real illustration, transparent PNG
+  ID: (uid) => `<image href="assets/img/organs/organ-ID.png" x="-24" y="-14" width="108" height="108" preserveAspectRatio="xMidYMid meet"/>`,
+  // Vejiga — real illustration, transparent PNG
+  V:  (uid) => `<image href="assets/img/organs/organ-V.png" x="-24" y="-14" width="108" height="108" preserveAspectRatio="xMidYMid meet"/>`,
+  // Riñón — real illustration, transparent PNG
+  R:  (uid) => `<image href="assets/img/organs/organ-R.png" x="-24" y="-14" width="108" height="108" preserveAspectRatio="xMidYMid meet"/>`,
+  // Pericardio — real illustration, transparent PNG
+  Pc: (uid) => `<image href="assets/img/organs/organ-Pc.png" x="-24" y="-14" width="108" height="108" preserveAspectRatio="xMidYMid meet"/>`,
+  // San Jiao — real illustration, transparent PNG
+  SJ: (uid) => `<image href="assets/img/organs/organ-SJ.png" x="-24" y="-14" width="108" height="108" preserveAspectRatio="xMidYMid meet"/>`,
+  // Vesícula Biliar — real illustration, transparent PNG
+  VB: (uid) => `<image href="assets/img/organs/organ-VB.png" x="-24" y="-14" width="108" height="108" preserveAspectRatio="xMidYMid meet"/>`,
+  // Hígado — real illustration, transparent PNG
+  H:  (uid) => `<image href="assets/img/organs/organ-H.png" x="-24" y="-14" width="108" height="108" preserveAspectRatio="xMidYMid meet"/>`,
 };
 
 function buildCircle(m, uid){
