@@ -11,6 +11,7 @@ window.POINT_DETAILS = {
     name: 'Shàoshāng',
     spanish: 'Pequeña Nota Shang',
     chinese: '少商',
+    audio: 'assets/audio/points/P-11.mp3',
     image: 'assets/img/points/P-11.jpg',
     clinicalKey: 'Punto <b>Jing-Pozo</b> y <b>Madera</b> del canal Pulmón. Localización distal en el ángulo ungueal radial del pulgar — la <em>esquina exterior</em> de la uña. Como punto de emergencia, se usa con frecuencia mediante <em>sangrado</em> para liberar Calor y Viento agudos en garganta y mente.',
     locationSteps: [
@@ -83,6 +84,7 @@ window.POINT_DETAILS = {
     name: 'Yújì',
     spanish: 'Borde del Pez',
     chinese: '魚際',
+    audio: 'assets/audio/points/P-10.mp3',
     image: 'assets/img/points/P-10.jpg',
     clinicalKey: 'La referencia más fiable es el <b>cambio de color de la piel</b>: la línea que separa la palma del dorso señala el punto al nivel del <b>punto medio del 1er metacarpiano</b>. El nombre <em>«borde del pez»</em> alude a la forma abultada de la eminencia tenar, que recuerda al vientre de un pez.',
     locationSteps: [
@@ -159,6 +161,7 @@ window.POINT_DETAILS = {
     name: 'Tàiyuān',
     spanish: 'Gran Abismo',
     chinese: '太淵',
+    audio: 'assets/audio/points/P-9.mp3',
     image: 'assets/img/points/P-9.jpg',
     clinicalKey: 'Punto <b>Yuán-Fuente</b> y <b>Reunión de los Vasos</b> (Huì). La referencia palpable es la <em>arteria radial</em>: el punto se aloja justo en el <b>lado radial</b> de la pulsación, en el pliegue de la muñeca. Tener cuidado al insertar la aguja para <b>no perforar la arteria</b>.',
     locationSteps: [
@@ -231,6 +234,7 @@ window.POINT_DETAILS = {
     name: 'Jīngqú',
     spanish: 'Zanja del Canal',
     chinese: '經渠',
+    audio: 'assets/audio/points/P-8.mp3',
     image: 'assets/img/points/P-8.jpg',
     clinicalKey: 'Punto <b>Jing-Río</b> y verdadero punto <b>Metal</b> del canal. Se localiza <b>1 cun proximal a P-9</b> (Gran Abismo) sobre el surco entre el radio y la arteria radial. Indicación clásica: <em>«tos y jadeo con escalofríos o fiebre»</em>.',
     locationSteps: [
@@ -295,6 +299,7 @@ window.POINT_DETAILS = {
     name: 'Chǐzé',
     spanish: 'Pantano de un Pie de Longitud',
     chinese: '尺澤',
+    audio: 'assets/audio/points/P-5.mp3',
     image: 'assets/img/points/P-5.jpg',
     clinicalKey: 'Punto <b>He-Mar</b> y <b>Agua</b> (Hijo) del Pulmón: <em>drena</em> los patrones de exceso. La referencia palpable clave es el <b>tendón del bíceps braquial</b> con el codo ligeramente flexionado — el punto se aloja en su <em>lado radial</em>, no medial.',
     locationSteps: [
@@ -367,6 +372,7 @@ window.POINT_DETAILS = {
     name: 'Kǒngzuì',
     spanish: 'Hendidura Máxima',
     chinese: '孔最',
+    audio: 'assets/audio/points/P-6.mp3',
     clinicalKey: 'Punto <b>Xi-Hendidura</b> del Pulmón. Se localiza a <b>7 cun proximal al pliegue de la muñeca</b>, sobre la línea P-9 → P-5. Punto de elección para <em>condiciones agudas y hemorragias pulmonares</em>.',
     locationSteps: [
       'Marcar mentalmente la línea recta entre <b>P-9</b> (muñeca) y <b>P-5</b> (pliegue del codo) — esta línea mide <b>12 cun</b>.',
@@ -430,6 +436,7 @@ window.POINT_DETAILS = {
     name: 'Zhōngfǔ',
     spanish: 'Palacio Central',
     chinese: '中府',
+    audio: 'assets/audio/points/P-1.mp3',
     clinicalKey: 'Punto <b>Mu-Frontal del Pulmón</b> y <em>reunión de los canales del Pulmón y del Bazo</em>. Punto principal para <b>descender y regular el qi del Pulmón</b> en plenitud, y para tonificar Pulmón y Bazo a la vez. Punto de diagnóstico (sensibilidad) en patologías pulmonares.',
     locationSteps: [
       'Localizar primero <b>P-2</b> (Yúnmén): en la depresión bajo el extremo lateral de la clavícula, a 6 cun de la línea media.',
@@ -1143,6 +1150,7 @@ window.POINT_DETAILS = {
     name: 'Lièquē',
     spanish: 'Secuencia Rota',
     chinese: '列缺',
+    audio: 'assets/audio/points/P-7.mp3',
     clinicalKey: 'Punto <b>Luo</b> del Pulmón y <b>Confluente del Ren Mai</b>. Uno de los <em>Cuatro Puntos de Comando</em>: <b>cabeza y nuca</b>. Localización clásica: el truco de los <em>«dedos cruzados»</em> — cruzar las manos del paciente con los pulgares entrelazados, el índice cae sobre P-7.',
     locationSteps: [
       'Pedir al paciente que <b>cruce los pulgares con los dedos entrelazados</b>: el índice de una mano cae sobre el antebrazo de la otra.',

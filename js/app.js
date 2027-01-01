@@ -691,6 +691,66 @@ const modalClose = document.getElementById('pointModalClose');
 const modalPrev = document.getElementById('pointModalPrev');
 const modalNext = document.getElementById('pointModalNext');
 let pmCurrentMode = 'full';
+let pmAudio = null;
+let pmAudioBtn = null;
+
+function stopPointAudio(){
+  if(pmAudio){
+    try { pmAudio.pause(); pmAudio.currentTime = 0; } catch(_){}
+    pmAudio = null;
+  }
+  if(window.speechSynthesis){
+    try { window.speechSynthesis.cancel(); } catch(_){}
+  }
+  if(pmAudioBtn){
+    pmAudioBtn.classList.remove('is-playing');
+    pmAudioBtn.setAttribute('aria-pressed', 'false');
+    pmAudioBtn = null;
+  }
+}
+
+function playPointAudio(src, fallbackText, btn){
+  const samePlaying = pmAudioBtn === btn && btn.classList.contains('is-playing');
+  stopPointAudio();
+  if(samePlaying) return;
+  pmAudioBtn = btn;
+  btn.classList.add('is-playing');
+  btn.setAttribute('aria-pressed', 'true');
+
+  const clearState = () => {
+    if(pmAudioBtn === btn){
+      btn.classList.remove('is-playing');
+      btn.setAttribute('aria-pressed', 'false');
+      pmAudioBtn = null;
+    }
+    pmAudio = null;
+  };
+
+  const fallbackTTS = () => {
+    if(!window.speechSynthesis || !fallbackText){ clearState(); return; }
+    try {
+      const u = new SpeechSynthesisUtterance(fallbackText);
+      u.lang = 'zh-CN';
+      u.rate = 0.82;
+      u.onend = clearState;
+      u.onerror = clearState;
+      window.speechSynthesis.speak(u);
+    } catch(_){ clearState(); }
+  };
+
+  try {
+    const a = new Audio(src);
+    pmAudio = a;
+    a.addEventListener('ended', clearState);
+    a.addEventListener('error', fallbackTTS);
+    const p = a.play();
+    if(p && typeof p.catch === 'function'){
+      p.catch(() => fallbackTTS());
+    }
+  } catch(_){
+    fallbackTTS();
+  }
+}
 
 function getMeridianSeries(meridianName){
   const details = window.POINT_DETAILS || {};
@@ -704,6 +764,7 @@ function getMeridianSeries(meridianName){
 }
 
 function openPointModal(code, mode){
+  stopPointAudio();
   const resolvedCode = resolvePointCode(code);
   const d = resolvedCode ? (window.POINT_DETAILS||{})[resolvedCode] : null;
   if(!d) return;
@@ -736,6 +797,7 @@ function openPointModal(code, mode){
         <span>${d.name}</span>
         <span class="ch">${d.chinese||''}</span>
         <span class="code">${code}</span>
+        ${d.audio ? `<button type="button" class="pm-audio-btn" data-audio="${d.audio}" data-ch="${d.chinese||''}" aria-pressed="false" aria-label="Escuchar pronunciación en chino de ${d.name} (${d.chinese||''})" title="Escuchar pronunciación en chino mandarín"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="spk-body" d="M3 9v6h4l5 4V5L7 9H3z"/><path class="spk-w1" d="M15.5 8.5a5 5 0 0 1 0 7"/><path class="spk-w2" d="M18.5 5.5a9 9 0 0 1 0 13"/></svg><span>Escuchar</span></button>` : ''}
       </div>
       <div class="pm-subtitle">«${d.spanish}»</div>
       <div class="pm-types">${(d.types||[]).map(t=>`<span>${t}</span>`).join('')}</div>
@@ -838,6 +900,12 @@ function openPointModal(code, mode){
       </div>
     </div>` : ''}
   `;
+  const audioBtn = modalBody.querySelector('.pm-audio-btn');
+  if(audioBtn){
+    audioBtn.addEventListener('click', () => {
+      playPointAudio(audioBtn.getAttribute('data-audio'), audioBtn.getAttribute('data-ch'), audioBtn);
+    });
+  }
   modal.classList.add('open');
   modal.setAttribute('aria-hidden','false');
   modal.scrollTop = 0;
@@ -845,6 +913,7 @@ function openPointModal(code, mode){
   document.body.style.overflow = 'hidden';
 }
 function closePointModal(){
+  stopPointAudio();
   modal.classList.remove('open');
   modal.setAttribute('aria-hidden','true');
   document.body.style.overflow = '';
