@@ -500,6 +500,7 @@ window.POINT_DETAILS = {
     name: 'Fèishū',
     spanish: 'Asentimiento del Pulmón',
     chinese: '肺俞',
+    audio: 'assets/audio/points/V-13.mp3',
     clinicalKey: 'Punto <b>Shu-Dorsal (Back-Shu) del Pulmón</b>. Punto cardinal para <b>tonificar el qi y el yin del Pulmón</b> y para <em>regular su función de difusión y descenso</em>. Trata tanto plenitud (Viento externo) como deficiencia (consunción) del Pulmón.',
     locationSteps: [
       'Localizar la apófisis espinosa de la <b>3.ª vértebra dorsal (T3)</b> — a la altura aproximada del borde interno de la espina de la escápula.',
@@ -2417,6 +2418,7 @@ window.POINT_DETAILS = {
     name: 'Shàochōng',
     spanish: 'Pequeño Salto',
     chinese: '少衝',
+    audio: 'assets/audio/points/C-9.mp3',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Madera</b> del Corazón. Distal en el ángulo ungueal <em>radial</em> del <b>meñique</b> (lado del anular). Punto de emergencia para reanimación y trastornos agudos del Shen.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia arriba</b>.',
@@ -2492,6 +2494,7 @@ window.POINT_DETAILS = {
     name: 'Shàofǔ',
     spanish: 'Pequeño Palacio',
     chinese: '少府',
+    audio: 'assets/audio/points/C-8.mp3',
     clinicalKey: '<b>Ying-Manantial</b> y <b>Fuego</b> (Punto Raíz) del Corazón — <em>Fuego dentro de Fuego</em>. Su acción principal: aclarar Fuego del Corazón que <em>desciende</em> al Intestino Delgado y la Vejiga (síntomas urogenitales).',
     locationSteps: [
       'Pedir al paciente que <b>cierre el puño suavemente</b>.',
@@ -2563,6 +2566,7 @@ window.POINT_DETAILS = {
     name: 'Shénmén',
     spanish: 'Puerta del Espíritu',
     chinese: '神門',
+    audio: 'assets/audio/points/C-7.mp3',
     clinicalKey: '<b>Shu-Arroyo</b>, <b>Tierra</b> y <b>Yuán-Fuente</b> del Corazón. <em>Punto más importante del cuerpo para tratar el Shen</em>. La «puerta del espíritu»: por aquí se accede directamente al Shen para calmarlo, nutrirlo o despertarlo.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia arriba</b>.',
@@ -2646,6 +2650,7 @@ window.POINT_DETAILS = {
     name: 'Língdào',
     spanish: 'Camino del Espíritu',
     chinese: '靈道',
+    audio: 'assets/audio/points/C-4.mp3',
     clinicalKey: '<b>Jing-Río</b> y <b>Metal</b> del Corazón. Indicado cuando hay <em>enfermedad mental con jadeo o tos</em>. Clásico para <em>pérdida súbita de la voz</em> y «trastorno de inquietud» (neurosis histérica).',
     locationSteps: [
       'Localizar primero <b>C-7</b> (extremo cubital del pliegue de la muñeca, lado radial del tendón del flexor cubital del carpo).',
@@ -2717,6 +2722,7 @@ window.POINT_DETAILS = {
     name: 'Shàohǎi',
     spanish: 'Mar Inferior',
     chinese: '少海',
+    audio: 'assets/audio/points/C-3.mp3',
     clinicalKey: '<b>He-Mar</b> y <b>Agua</b> del Corazón. Por su naturaleza Agua dentro de canal Fuego, restaura la <em>interacción Corazón-Riñón</em> (Shao Yin). Principal aplicación clínica: <em>trastornos del miembro superior</em> (codo, brazo, mano).',
     locationSteps: [
       'Pedir al paciente que <b>flexione el codo a 90°</b>.',
@@ -2792,6 +2798,7 @@ window.POINT_DETAILS = {
     name: 'Tōnglǐ',
     spanish: 'Comunicación con el Interior',
     chinese: '通里',
+    audio: 'assets/audio/points/C-5.mp3',
     clinicalKey: '<b>Luo</b> del Corazón. Su acción distintiva: <em>regular el qi del Corazón para arritmias y palpitaciones</em>, y tratar <em>trastornos de la lengua</em> (rigidez, pérdida de habla por ACV).',
     locationSteps: [
       'Localizar primero <b>C-7</b> en el extremo cubital del pliegue de la muñeca.',
@@ -2863,6 +2870,7 @@ window.POINT_DETAILS = {
     name: 'Yīnxī',
     spanish: 'Grieta del Yin',
     chinese: '陰郄',
+    audio: 'assets/audio/points/C-6.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> del Corazón. Su fortaleza distintiva: <em>tratar los fluidos yin del Corazón</em>. Punto esencial para <b>sudoración nocturna</b> por deficiencia de yin o sangre del Corazón.',
     locationSteps: [
       'Localizar primero <b>C-7</b> en el extremo cubital del pliegue de la muñeca.',
@@ -2936,6 +2944,7 @@ window.POINT_DETAILS = {
     name: 'Shàozé',
     spanish: 'Pequeño Pantano',
     chinese: '少澤',
+    audio: 'assets/audio/points/ID-1.mp3',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Metal</b> del ID. Distal en el ángulo ungueal <em>cubital</em> del <b>meñique</b>. Indicación cardinal: <em>insuficiencia de lactancia</em> y mastitis aguda.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con la <b>palma hacia arriba</b>.',
@@ -3007,6 +3016,7 @@ window.POINT_DETAILS = {
     name: 'Qiángǔ',
     spanish: 'Valle Anterior',
     chinese: '前谷',
+    audio: 'assets/audio/points/ID-2.mp3',
     clinicalKey: '<b>Ying-Manantial</b> y <b>Agua</b> del ID. <em>Agua que controla el Fuego Ministerial</em> del Tai Yang. Pareja topográfica con ID-3 («Valle anterior» / «Arroyo posterior» del nudillo del meñique).',
     locationSteps: [
       'Pedir al paciente que cierre ligeramente el puño.',
@@ -3074,6 +3084,7 @@ window.POINT_DETAILS = {
     name: 'Hòuxī',
     spanish: 'Arroyo Posterior',
     chinese: '後溪',
+    audio: 'assets/audio/points/ID-3.mp3',
     clinicalKey: '<b>Shu-Arroyo</b>, <b>Madera</b> y <em>Confluente del Du Mài</em>. <b>Llave del Mar del Yang</b>: regula toda la columna y el cerebro. Pareja clásica con V-62 para dolor de espalda, cuello y ciática.',
     locationSteps: [
       'Pedir al paciente que <b>cierre el puño suavemente</b>.',
@@ -3149,6 +3160,7 @@ window.POINT_DETAILS = {
     name: 'Yánggǔ',
     spanish: 'Valle Yang',
     chinese: '陽谷',
+    audio: 'assets/audio/points/ID-5.mp3',
     clinicalKey: '<b>Jing-Río</b>, <b>Fuego</b> y <em>Punto Raíz</em> del ID — Fuego dentro de Fuego. Drena potentemente el Fuego del Tai Yang que asciende a cabeza, cuello y mandíbula.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con el <b>borde cubital</b> de la muñeca hacia arriba.',
@@ -3216,6 +3228,7 @@ window.POINT_DETAILS = {
     name: 'Xiǎohǎi',
     spanish: 'Pequeño Mar',
     chinese: '小海',
+    audio: 'assets/audio/points/ID-8.mp3',
     clinicalKey: '<b>He-Mar</b>, <b>Tierra</b> y <em>Punto Hijo</em> del ID. Sedación principal del canal: drena Fuego del Corazón acoplado. Punto local sobre el <em>nervio cubital</em> («hueso de la risa»).',
     locationSteps: [
       'Pedir al paciente que <b>flexione el codo</b>.',
@@ -3283,6 +3296,7 @@ window.POINT_DETAILS = {
     name: 'Zhīzhèng',
     spanish: 'Rama de la Corrección',
     chinese: '支正',
+    audio: 'assets/audio/points/ID-7.mp3',
     clinicalKey: '<b>Luo</b> del ID — conecta con el Corazón. Por esta conexión, su acción distintiva es <em>calmar el Shen</em> a través del canal yang acoplado (en lugar de tratar directamente el zang).',
     locationSteps: [
       'Localizar primero <b>ID-5</b> (depresión cubital de la muñeca) e <b>ID-8</b> (entre el olécranon y el epicóndilo medial del codo).',
@@ -3354,6 +3368,7 @@ window.POINT_DETAILS = {
     name: 'Yǎnglǎo',
     spanish: 'Sostén del Anciano',
     chinese: '養老',
+    audio: 'assets/audio/points/ID-6.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> del ID. Punto distintivo para <em>vista cansada</em> (cataratas, presbicia) y <em>hombro congelado</em>. Localización requiere posicionar la palma <b>hacia el pecho</b> para que la hendidura ósea se abra.',
     locationSteps: [
       'Pedir al paciente que apoye la palma <b>contra el pecho</b> (gesto de «llevarse la mano al corazón»).',
@@ -3421,6 +3436,7 @@ window.POINT_DETAILS = {
     name: 'Wàngǔ',
     spanish: 'Hueso de la Muñeca',
     chinese: '腕骨',
+    audio: 'assets/audio/points/ID-4.mp3',
     clinicalKey: '<b>Yuán-Fuente</b> del ID. Indicación clásica y específica: <em>ictericia</em> por Humedad-Calor. Nombre puramente anatómico («hueso de la muñeca») anclado a referencias óseas claras.',
     locationSteps: [
       'Pedir al paciente que apoye la mano con el <b>borde cubital</b> hacia arriba.',
@@ -3490,6 +3506,7 @@ window.POINT_DETAILS = {
     name: 'Zhìyīn',
     spanish: 'Llegada del Yin',
     chinese: '至陰',
+    audio: 'assets/audio/points/V-67.mp3',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Metal</b> del canal más largo del cuerpo. Distal en el ángulo ungueal <em>lateral</em> del <b>5.º dedo</b> del pie. Indicación cardinal y única: <em>corregir la malposición fetal</em> con moxa.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie en la camilla</b>.',
@@ -3561,6 +3578,7 @@ window.POINT_DETAILS = {
     name: 'Zú Tōnggǔ',
     spanish: 'Valle de Paso del Pie',
     chinese: '足通谷',
+    audio: 'assets/audio/points/V-66.mp3',
     clinicalKey: '<b>Ying-Manantial</b> y <b>Agua</b> (Punto Raíz) del canal Vejiga — Agua dentro de Agua. Aclara Calor del Tai Yang en cabeza y cuello; trata el <em>miedo</em> (emoción del Agua).',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el borde lateral visible.',
@@ -3629,6 +3647,7 @@ window.POINT_DETAILS = {
     name: 'Shùgǔ',
     spanish: 'Hueso Atado',
     chinese: '束骨',
+    audio: 'assets/audio/points/V-65.mp3',
     clinicalKey: '<b>Shu-Arroyo</b>, <b>Madera</b> y <em>Punto Hijo</em> del Vejiga. Sedación principal del canal: drena el exceso de Yang, Calor y Viento del Tai Yang que asciende a la cabeza.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el borde lateral visible.',
@@ -3696,6 +3715,7 @@ window.POINT_DETAILS = {
     name: 'Kūnlún',
     spanish: 'Montañas Kunlun',
     chinese: '崑崙',
+    audio: 'assets/audio/points/V-60.mp3',
     clinicalKey: '<b>Jing-Río</b> y <b>Fuego</b> del Vejiga — <em>«la Aspirina de la acupuntura»</em>. Ancla descendente del canal más largo: punto cardinal para <b>dolor lumbar y ciática</b>. Punto local del tobillo externo.',
     locationSteps: [
       'Pedir al paciente que apoye el pie con el <b>tobillo externo visible</b>.',
@@ -3767,6 +3787,7 @@ window.POINT_DETAILS = {
     name: 'Wěizhōng',
     spanish: 'Medio del Pliegue',
     chinese: '委中',
+    audio: 'assets/audio/points/V-40.mp3',
     clinicalKey: '<b>He-Mar</b>, <b>Tierra</b> y <em>Punto de Comando de la espalda baja</em>. Punto clásico de <em>sangrado</em>. Máxima: <em>«el dolor lumbar busca a Wěizhōng»</em>.',
     locationSteps: [
       'Pedir al paciente que se acueste boca abajo o <b>flexione ligeramente la rodilla</b>.',
@@ -3838,6 +3859,7 @@ window.POINT_DETAILS = {
     name: 'Fēiyáng',
     spanish: 'Volando hacia Arriba · Vuelo del Yang',
     chinese: '飛揚',
+    audio: 'assets/audio/points/V-58.mp3',
     clinicalKey: '<b>Luo</b> del Vejiga — puente al Riñón acoplado. Trata el dolor lumbar con <em>componente de deficiencia de Riñón</em> subyacente. También libera el exterior (cefaleas) y trata hemorroides.',
     locationSteps: [
       'Localizar primero <b>V-60</b> (entre el maléolo externo y el tendón de Aquiles).',
@@ -3909,6 +3931,7 @@ window.POINT_DETAILS = {
     name: 'Jīnmén',
     spanish: 'Puerta Dorada',
     chinese: '金門',
+    audio: 'assets/audio/points/V-63.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> del Vejiga y reunión con el <em>Yang Wei Mài</em>. Válvula de emergencia para <em>lumbalgia aguda</em> y epilepsia (especialmente convulsiones diurnas).',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el borde lateral visible.',
@@ -3980,6 +4003,7 @@ window.POINT_DETAILS = {
     name: 'Jīnggǔ',
     spanish: 'Hueso Capital',
     chinese: '京骨',
+    audio: 'assets/audio/points/V-64.mp3',
     clinicalKey: '<b>Yuán-Fuente</b> del Vejiga — único Yuán de canal Yang que se aloja junto a una gran prominencia ósea. Aclara Calor y Viento del Tai Yang; trata el miedo (emoción del Agua).',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el borde lateral visible.',
@@ -4049,6 +4073,7 @@ window.POINT_DETAILS = {
     name: 'Yǒngquán',
     spanish: 'Manantial Burbujeante',
     chinese: '湧泉',
+    audio: 'assets/audio/points/R-1.mp3',
     clinicalKey: '<b>Jing-Pozo</b> y <b>Madera</b> del Riñón — único punto del canal en la <em>planta del pie</em>. Punto de emergencia y de descenso: <em>ancla el Yang ascendente</em> y restaura la conciencia.',
     locationSteps: [
       'Pedir al paciente que apoye el pie o se acueste boca abajo.',
@@ -4125,6 +4150,7 @@ window.POINT_DETAILS = {
     name: 'Rángǔ',
     spanish: 'Valle de Fuego',
     chinese: '然谷',
+    audio: 'assets/audio/points/R-2.mp3',
     clinicalKey: '<b>Ying-Manantial</b> y <b>Fuego</b> del Riñón. Su nombre «Valle de Fuego» refleja su acción cardinal: <em>aclarar el Calor por deficiencia de yin</em> y el fuego deficiente del Ming Men.',
     locationSteps: [
       'Pedir al paciente que apoye el <b>pie</b> con el lado medial visible.',
@@ -4193,6 +4219,7 @@ window.POINT_DETAILS = {
     name: 'Tàixī',
     spanish: 'Arroyo Supremo',
     chinese: '太溪',
+    audio: 'assets/audio/points/R-3.mp3',
     clinicalKey: '<b>Shu-Arroyo</b>, <b>Tierra</b> y <b>Yuán-Fuente</b> del Riñón — <em>punto representativo del qi congénito</em>. Trata tanto deficiencia de yin como de yang del Riñón. Uno de los puntos más importantes del cuerpo.',
     locationSteps: [
       'Pedir al paciente que apoye el pie con el <b>tobillo interno visible</b>.',
@@ -4277,6 +4304,7 @@ window.POINT_DETAILS = {
     name: 'Fùliū',
     spanish: 'Corriente de Retorno',
     chinese: '復溜',
+    audio: 'assets/audio/points/R-7.mp3',
     clinicalKey: '<b>Jing-Río</b>, <b>Metal</b> y <b>Punto Madre</b> del Riñón. Su acción especial y distintiva: <em>regular la sudoración</em> (falta de sudor, sudoración profusa o sudores nocturnos).',
     locationSteps: [
       'Localizar primero <b>R-3</b> (entre el maléolo medial y el tendón de Aquiles).',
@@ -4353,6 +4381,7 @@ window.POINT_DETAILS = {
     name: 'Yīngǔ',
     spanish: 'Valle del Yin',
     chinese: '陰谷',
+    audio: 'assets/audio/points/R-10.mp3',
     clinicalKey: '<b>He-Mar</b> y <b>Agua</b> del Riñón — verdadero punto Agua del canal. <em>Mayor capacidad del canal para promover la micción</em>. Drena Calor-Humedad del sistema genitourinario.',
     locationSteps: [
       'Pedir al paciente que <b>flexione la rodilla</b>.',
@@ -4425,6 +4454,7 @@ window.POINT_DETAILS = {
     name: 'Dàzhōng',
     spanish: 'Gran Campana',
     chinese: '大鐘',
+    audio: 'assets/audio/points/R-4.mp3',
     clinicalKey: '<b>Luo</b> del Riñón — conecta con la Vejiga. Acciones distintivas: armoniza la relación <em>Riñón-Pulmón</em> (recepción del qi) y trata el <em>miedo y la falta de voluntad</em> (incluso agorafobia).',
     locationSteps: [
       'Localizar primero <b>R-3</b> (entre el maléolo medial y el tendón de Aquiles).',
@@ -4485,6 +4515,7 @@ window.POINT_DETAILS = {
     name: 'Shuǐquán',
     spanish: 'Fuente del Agua',
     chinese: '水泉',
+    audio: 'assets/audio/points/R-5.mp3',
     clinicalKey: '<b>Xi-Hendidura</b> del Riñón. Como Xi de canal yin, trata <em>trastornos de la sangre en condiciones agudas</em>. Acción cardinal: regular el útero, el Ren Mai y el Chong Mai en <em>trastornos menstruales</em>.',
     locationSteps: [
       'Localizar primero <b>R-3</b> (entre el maléolo medial y el tendón de Aquiles).',
@@ -7079,6 +7110,7 @@ window.POINT_DETAILS = {
     name: 'Juéyīnshū',
     spanish: 'Asentimiento del Jueyin',
     chinese: '厥陰俞',
+    audio: 'assets/audio/points/V-14.mp3',
     clinicalKey: '<b>Shu-Dorsal del Pericardio</b>. Punto para <em>regular el Corazón y el Pericardio, desbloquear el pecho</em> y calmar el Shen. Llamado «Shu del Jueyin» (el Pericardio es el Jueyin de la mano).',
     locationSteps: [
       'Localizar la apófisis espinosa de la <b>4.ª vértebra dorsal (T4)</b> — un nivel por debajo de V-13.',
@@ -7141,6 +7173,7 @@ window.POINT_DETAILS = {
     name: 'Xīnshū',
     spanish: 'Asentimiento del Corazón',
     chinese: '心俞',
+    audio: 'assets/audio/points/V-15.mp3',
     clinicalKey: '<b>Shu-Dorsal del Corazón</b>. Punto cardinal para <em>tonificar y regular el Corazón, calmar el Shen y nutrir la sangre y el yin del Corazón</em>. Trata trastornos mentales y emocionales desde el dorso.',
     locationSteps: [
       'Localizar la apófisis espinosa de la <b>5.ª vértebra dorsal (T5)</b>.',
@@ -7207,6 +7240,7 @@ window.POINT_DETAILS = {
     name: 'Gānshū',
     spanish: 'Asentimiento del Hígado',
     chinese: '肝俞',
+    audio: 'assets/audio/points/V-18.mp3',
     clinicalKey: '<b>Shu-Dorsal del Hígado</b>. Punto cardinal para <em>regular el Hígado, dispersar el qi estancado, nutrir la sangre del Hígado</em> y beneficiar los ojos y los tendones. Trata trastornos de la sangre y de las emociones.',
     locationSteps: [
       'Localizar la apófisis espinosa de la <b>9.ª vértebra dorsal (T9)</b>.',
@@ -7269,6 +7303,7 @@ window.POINT_DETAILS = {
     name: 'Dǎnshū',
     spanish: 'Asentimiento de la Vesícula Biliar',
     chinese: '膽俞',
+    audio: 'assets/audio/points/V-19.mp3',
     clinicalKey: '<b>Shu-Dorsal de la Vesícula Biliar</b>. Punto para <em>resolver la Humedad-Calor de Hígado y Vesícula, armonizar el Shaoyang</em> y tratar la ictericia desde el dorso.',
     locationSteps: [
       'Localizar la apófisis espinosa de la <b>10.ª vértebra dorsal (T10)</b> — un nivel bajo V-18.',
@@ -7331,6 +7366,7 @@ window.POINT_DETAILS = {
     name: 'Píshū',
     spanish: 'Asentimiento del Bazo',
     chinese: '脾俞',
+    audio: 'assets/audio/points/V-20.mp3',
     clinicalKey: '<b>Shu-Dorsal del Bazo</b>. Punto cardinal para <em>tonificar el Bazo y el Estómago, resolver la Humedad y nutrir la sangre</em>. Uno de los puntos más importantes para el Jiao Medio y la deficiencia de qi.',
     locationSteps: [
       'Localizar la apófisis espinosa de la <b>11.ª vértebra dorsal (T11)</b>.',
@@ -7401,6 +7437,7 @@ window.POINT_DETAILS = {
     name: 'Wèishū',
     spanish: 'Asentimiento del Estómago',
     chinese: '胃俞',
+    audio: 'assets/audio/points/V-21.mp3',
     clinicalKey: '<b>Shu-Dorsal del Estómago</b>. Punto para <em>armonizar el Estómago, tonificar el Jiao Medio y resolver la Humedad</em>. Junto con V-20 forma la pareja dorsal para la digestión.',
     locationSteps: [
       'Localizar la apófisis espinosa de la <b>12.ª vértebra dorsal (T12)</b> — un nivel bajo V-20.',
@@ -7463,6 +7500,7 @@ window.POINT_DETAILS = {
     name: 'Sānjiāoshū',
     spanish: 'Asentimiento del San Jiao',
     chinese: '三焦俞',
+    audio: 'assets/audio/points/V-22.mp3',
     clinicalKey: '<b>Shu-Dorsal del San Jiao (Triple Calentador)</b>. Punto para <em>regular las vías del agua, beneficiar el Jiao Inferior</em> y tratar el edema, los trastornos urinarios y el lumbago.',
     locationSteps: [
       'Localizar la apófisis espinosa de la <b>1.ª vértebra lumbar (L1)</b> — un nivel bajo V-21.',
@@ -7525,6 +7563,7 @@ window.POINT_DETAILS = {
     name: 'Shènshū',
     spanish: 'Asentimiento del Riñón',
     chinese: '腎俞',
+    audio: 'assets/audio/points/V-23.mp3',
     clinicalKey: '<b>Shu-Dorsal del Riñón</b>. Punto cardinal para <em>tonificar el Riñón (yin y yang), fortalecer la región lumbar y los huesos, beneficiar la esencia</em> y los oídos. Uno de los puntos de tonificación más importantes del cuerpo.',
     locationSteps: [
       'Localizar la apófisis espinosa de la <b>2.ª vértebra lumbar (L2)</b>.',
@@ -7591,6 +7630,7 @@ window.POINT_DETAILS = {
     name: 'Dàchángshū',
     spanish: 'Asentimiento del Intestino Grueso',
     chinese: '大腸俞',
+    audio: 'assets/audio/points/V-25.mp3',
     clinicalKey: '<b>Shu-Dorsal del Intestino Grueso</b>. Punto para <em>regular los intestinos, eliminar el estancamiento</em> y tratar el lumbago y la ciática. Importante punto local de la región lumbar baja.',
     locationSteps: [
       'Localizar la <b>línea que une los puntos más altos de ambas crestas ilíacas</b>: cruza la columna a la altura de la apófisis espinosa de <b>L4</b>.',
@@ -7653,6 +7693,7 @@ window.POINT_DETAILS = {
     name: 'Xiǎochángshū',
     spanish: 'Asentimiento del Intestino Delgado',
     chinese: '小腸俞',
+    audio: 'assets/audio/points/V-27.mp3',
     clinicalKey: '<b>Shu-Dorsal del Intestino Delgado</b>. Punto para <em>regular el Intestino Delgado y el Jiao Inferior, separar lo claro de lo turbio</em> y drenar Humedad-Calor. Punto local del sacro.',
     locationSteps: [
       'Localizar el <b>1.er agujero sacro posterior</b> (al nivel de S1, justo bajo la cresta ilíaca posterosuperior).',
@@ -7715,6 +7756,7 @@ window.POINT_DETAILS = {
     name: 'Pángguāngshū',
     spanish: 'Asentimiento de la Vejiga',
     chinese: '膀胱俞',
+    audio: 'assets/audio/points/V-28.mp3',
     clinicalKey: '<b>Shu-Dorsal de la Vejiga</b>. Punto para <em>regular la Vejiga y la micción, beneficiar el Jiao Inferior</em> y drenar la Humedad-Calor. Punto local del sacro.',
     locationSteps: [
       'Localizar el <b>2.º agujero sacro posterior</b> (al nivel de S2, un nivel bajo V-27).',
